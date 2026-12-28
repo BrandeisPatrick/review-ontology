@@ -1,6 +1,6 @@
 # Handoff
 
-**Last change:** December 28, 2026, 01:28 New York time. Update this page in the same commit as the work.
+**Last change:** December 28, 2026, 10:01 New York time. Update this page in the same commit as the work.
 
 ## Where we are
 
@@ -56,11 +56,7 @@ A yes to the checkpoints and the stop rule was reported from another chat, but t
 
 ## What still runs
 
-| What | Until |
-|---|---|
-| An hourly check by the owner's current Claude chat for this project. It starts no work | December 28, 2026, 10 AM New York time |
-
-No machine is rented and no job is running.
+Nothing. The hourly check ended on December 28, 2026, at 10 AM New York time and was removed. No machine is rented and no job is running.
 
 ## Access, by name only
 
