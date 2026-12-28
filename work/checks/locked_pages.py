@@ -5,7 +5,8 @@
   python3 work/checks/locked_pages.py --lock PAGE --why "owner's words, date"    lock a page the owner has approved
 
 A checkpoint page is locked from "## Question" down to its LOCK LINE; every other page as a whole.
-The locks stand in locks.json. Entries are only added. To change a locked goal, write the next version as a new file."""
+The locks stand in locks.json. A locked text must stay in the repository word for word. It may move to another
+file name if its entry in locks.json names the new place. A changed goal is a new text with a lock of its own."""
 import hashlib, json, subprocess, sys
 from datetime import date
 from pathlib import Path
@@ -46,11 +47,12 @@ def past(path):
 def check():
     bad, locks = [], json.loads(read(LOCKS) or "[]")
     now = {(e["page"], e["sha256"]) for e in locks}
+    kept = {e["sha256"] for e in locks}
     for commit, old in past(LOCKS):
         for e in json.loads(old):
-            if (e["page"], e["sha256"]) not in now:
+            if e["sha256"] not in kept:
                 bad.append(f"A lock was removed or changed: {e['page']} (it stood in {commit})")
-                now.add((e["page"], e["sha256"]))
+                kept.add(e["sha256"])
     for page, sha in sorted(now):
         text = read(page)
         if text is None:

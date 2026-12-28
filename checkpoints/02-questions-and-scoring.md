@@ -55,4 +55,4 @@ Empty. Later: go on, change or stop, with the date, the reason and who decided.
 
 ## Next
 
-First step, after the owner's word to start: clean the draft records (S2 in `plan/design.md`), then write the questions with their proofs before any AI answers one. On "go on": checkpoint 3.
+First step, after the owner's word to start: clean the draft records (S2 in `plan/DESIGN.md`), then write the questions with their proofs before any AI answers one. On "go on": checkpoint 3.

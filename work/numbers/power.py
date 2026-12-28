@@ -1,6 +1,6 @@
 """Chance of a clear verdict, by simulation with guessed noise (no model called). Paired questions; each framework is compared with one opponent.
 Two question sets: all 200, and the 95 that link two to four records. Five frameworks x two sets = ten comparisons, so 2.72 instead of 1.96 (Dunnett).
-sd = spread of the per-question difference between two systems (published sample sizes imply 0.36 to 0.52, paper/notes/v2/14); b = how much a rebuild moves a score;
+sd = spread of the per-question difference between two systems (published sample sizes imply 0.36 to 0.52, paper/14); b = how much a rebuild moves a score;
 deff = extra variance because several questions can share a supplier or a contract (guess: 10%, 25%, 50%)."""
 import numpy as np
 rng=np.random.default_rng(20261228); N=80000; Zc=2.72; Zt=2.73; Z90=1.645

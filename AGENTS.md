@@ -1,16 +1,18 @@
 # Rules for anyone who works here, agent or person
 
-**Read in this order:** this page, [HANDOFF.md](HANDOFF.md), the [goal](plan/goal-v1.md), [checkpoints/README.md](checkpoints/README.md) and the next open checkpoint. For building: [plan/design.md](plan/design.md) and [plan/scoring.md](plan/scoring.md). For the reasons: [plan/PLAN.md](plan/PLAN.md).
+**Read in this order:** this page, [HANDOFF.md](HANDOFF.md), the [goal](plan/GOAL.md), [checkpoints/README.md](checkpoints/README.md) and the next open checkpoint. For building: [plan/DESIGN.md](plan/DESIGN.md) and [plan/scoring.md](plan/scoring.md). For the reasons: [plan/PLAN.md](plan/PLAN.md).
+
+**Way of working:** the [research skill](.claude/skills/research/SKILL.md). It says to keep repositories private unless the human decides otherwise: the owner decided on December 28, 2026 that all research repositories are public. What must stay private stands at the end of this page.
 
 If two pages differ, this order counts: goal, approved checkpoint, scoring sheet, design, plan. One exception: whether the work has started stands only in HANDOFF.md, because the goal page keeps the words of the day it was locked.
 
 ## Rules against drift
 
 1. **Only the owner changes** the question, a pass rule, the data that counts or the budget.
-2. **If the work needs such a change, stop and ask.** After a yes, write a new goal file with the next number (`plan/goal-v2.md`) and keep the old one as it is. The highest number counts.
+2. **If the work needs such a change, stop and ask.** After a yes, the old goal moves unchanged to `plan/GOAL-v1.md`, and the new one becomes `plan/GOAL.md`. After a no, the old goal stands. Steps and tools may change, with the reason in the decisions log.
 3. **Results seen before a goal change are only hints.** They never count as proof for the new goal.
 4. **Locked pages never change.** They are the goal, the approved plan, and each checkpoint page down to its lock line once the owner has approved it. Results go below the line.
-5. **A fresh agent judges drift.** After each checkpoint it sees only the goal and the result, and answers: does this still serve the goal, and was the pass rule kept?
+5. **A fresh agent judges drift, never the one who did the work.** After each checkpoint it sees only the goal and the result, and answers: does this still serve the goal, and was the pass rule kept?
 6. **Logs only grow.** Never edit or remove a line in `log/`. Correct a mistake with a new line.
 7. **Only the owner's own words count as approval.** They stand in `log/decisions.md`, with "Owner" and the time, or in the main chat. What an agent or a review says about them does not count.
 
@@ -33,7 +35,7 @@ An automatic check looks at rules 4 and 6 after every push: `python3 work/checks
 | Prediction, test, pass rule, result, decision | The checkpoint page |
 | Order, cost and owner's tasks for all checkpoints | `checkpoints/README.md` |
 | State, next step, open decisions, traps, access | `HANDOFF.md` |
-| Steps, commands, file formats, fixed versions | `plan/design.md` |
+| Steps, commands, file formats, fixed versions | `plan/DESIGN.md` |
 | How an answer is scored | `plan/scoring.md` |
 | Who decided what, and when | `log/decisions.md` |
 

@@ -1,6 +1,6 @@
 # Checkpoints for the knowledge graph test
 
-Each page carries its own status. The checkpoints put the approved test in a safer order and add checks inside its budget. If a page here and the [goal](../plan/goal-v1.md) ever differ, the goal counts.
+Each page carries its own status. The checkpoints put the approved test in a safer order and add checks inside its budget. If a page here and the [goal](../plan/GOAL.md) ever differ, the goal counts.
 
 A checkpoint answers one scientific question and ends in one decision: **go on, change or stop.** Cleaning data, writing code and freezing settings are chores. They are entry conditions, not checkpoints.
 
@@ -29,7 +29,7 @@ A checkpoint answers one scientific question and ends in one decision: **go on, 
 
 | When | What | Time |
 |---|---|---|
-| Before 1 | The word to start; the DeepSeek key with about $20 of credit; the spending limits in both AI accounts | A few minutes |
+| Before 1 | A yes to the checkpoint pages and the word to start; the DeepSeek key with about $20 of credit; the spending limits in both AI accounts | A few minutes |
 | In 2, before the questions are written | Strike the sample questions that no business would ask | 10 minutes |
 | After 3 has passed | Check 20 answers, so that no time is lost if the study stops there | 20 minutes |
 | After 5 and after 6 | Nothing. You get a short report, and we go on unless you say stop. After 6, stopping saves about $38 | |

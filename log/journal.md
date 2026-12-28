@@ -14,3 +14,5 @@ One line for each piece of work, newest at the end. New York time. Only add, nev
 - 2026-12-28 01:28. Work on hold until the owner has reviewed the decisions again. Nothing started.
 - 2026-12-28 10:01. Hourly check ended and removed. Still on hold, nothing started.
 - 2026-12-28 15:46. Checked for the owner's review: plan, design, checkpoints and logs are complete and pushed. Nothing started.
+- 2026-12-28 15:56. Repository cleaned at the owner's word. Removed by an ordinary commit: notes 01 to 11, their scripts, trial search and ontology licences, and a generated page. They stay in the history, last in commit `7a943b6`. New names, same words: `plan/goal-v1.md` is `plan/GOAL.md`, `plan/design.md` is `plan/DESIGN.md`, notes 12 to 17 and the data licences are directly in `paper/`. The research skill was added.
+- 2026-12-28 15:59. A fresh agent took over from the tidied repository. It understood goal, status and limits. Gaps closed: the list of input files for the draft records, one still needed script brought back, old numbers in the size table of note 16.

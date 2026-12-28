@@ -1,6 +1,6 @@
 # Handoff
 
-**Last change:** December 28, 2026, 15:46 New York time. Update this page in the same commit as the work.
+**Last change:** December 28, 2026, 15:59 New York time. Update this page in the same commit as the work.
 
 ## Where we are
 
@@ -40,7 +40,7 @@ A yes to the checkpoints and the stop rule was reported from another chat, but t
 | Trap | What to do |
 |---|---|
 | Saved AI replies make every repeat look perfectly consistent | Clear or switch off each framework's reply cache before a repeat |
-| Claude Haiku 5.5 refuses a randomness setting ("temperature"); LinearRAG's code sends 0 | The gateway takes it out for all |
+| Claude Haiku 5.5 refuses a randomness setting ("temperature"); LinearRAG's code sends 0 | The gateway, a program that all AI calls will pass through (not built yet), takes it out for all |
 | Claude Haiku 5.5 costs five times more above 100,000 word pieces | Cap Wikontic at 90,000 per question |
 | Lightfoot's code calls one AI service directly | Point it to the gateway |
 | Wikontic's advised database needs Docker, which does not run here | Use its built-in memory mode |
@@ -68,5 +68,7 @@ Nothing. The hourly check ended on December 28, 2026, at 10 AM New York time and
 | Claude API key for this project. Its name stands in the private log, `private/LOG.md` | Building and answering | Seems to be set, not tested |
 | `DEEPSEEK_API_KEY`, with about $20 of credit | A few cents in checkpoint 1, the rest in 8 | Missing, the owner adds it |
 | Spending limits in both AI accounts | Second lock on the budget | The owner sets them |
+
+**Keep it clean.** Drafts, duplicates and notes that no page needs leave the repository. Logs and old goals stay.
 
 **Two copies.** The full project lives in the private data set: `git clone project_full_history.bundle ontology-review`. `private/tools/build_public.py` there makes this public copy. A change made only here must be copied into the private project, or the next build removes it. Without access to the private data set you can improve pages here; say so in the commit message.
