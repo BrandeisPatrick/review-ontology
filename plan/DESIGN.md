@@ -26,7 +26,7 @@ Do them in this order. A step is done only when its last column is true.
 
 | No. | Step | Goes in | Comes out | Done when |
 |---|---|---|---|---|
-| 0 | **Owner's yes** | `GOAL-PROPOSED.md` | `GOAL.md` with date and words | The owner approved in the main chat |
+| 0 | **Owner's approval and start** | The plan | `GOAL.md` with date and words | Approved on December 28, 2026. **The word to start is still missing** |
 | 1 | Finish the search | Search strings and list of holes in `notes/v2/12-frameworks.md`; raw results (private) | Updated list of frameworks and counts | 3 failed strings, 401 uncollected hits, about 410 unread titles and conference lists are done; two AI models screened each record (about $0.60) |
 | 2 | Clean the records | Draft records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons; sister firms (other companies of the same group, which no question uses) left out; about 190 extra records set aside for the update in step 8, taken from suppliers outside the main set |
 | 3 | Questions and key | Records, official company numbers; the made-up e-mails | 60 practice and 200 hidden questions with proofs; 60 of the hidden ones in two other wordings; 100 questions on the e-mails (all private) | A helper who has not seen the key answers all 200; at most 2% wrong; the owner checked 20 |
@@ -36,7 +36,7 @@ Do them in this order. A step is done only when its last column is true.
 | 7 | Freeze | All settings, our own framework | A tagged commit | Nothing changes after this |
 | 8 | Main test | 2,717 records, 200 hidden questions, 60 reworded | Answers, graphs, costs | 3 builds each, Wikontic probably 1; 3 tries for each build; one update with the 190 extra records |
 | 9 | Cross-checks | DeepSeek; 353 made-up e-mails | "Confirmed" or "not confirmed" | Both are scored |
-| 10 | AI agent extra | Finished graphs | Two pages | **Only if the owner said yes to it** |
+| 10 | AI agent extra (approved) | Finished graphs; 80 hidden questions with an answer, 30 without, 10 more without; 3 tries each | Two pages | Main test is done; at most $16 spent |
 | 11 | Report | All results | Text for business readers | Two critics back it, then the owner says yes |
 
 PLAN.md, section 6, groups these steps into three **stages** with a budget each: practice (steps 1 to 6), main test (7 and 8), cross-checks (9). Apart from about $0.60 for screening in step 1, the start check in step 5 is the first spending. Before step 8, the forecast with a reserve of 15% must fit under $250. The cuts, if it does not, stand in PLAN.md, section 6.

@@ -1,6 +1,6 @@
 # Instructions for any agent or person who picks this up
 
-**Read in this order (about 15 minutes):** this file, [PROGRESS.md](PROGRESS.md), [plan/PLAN.md](plan/PLAN.md) (page one first), [plan/DESIGN.md](plan/DESIGN.md), [plan/scoring.md](plan/scoring.md).
+**Read in this order (about 15 minutes):** this file, [GOAL.md](GOAL.md), [PROGRESS.md](PROGRESS.md), [plan/PLAN.md](plan/PLAN.md) (page one first), [plan/DESIGN.md](plan/DESIGN.md), [plan/scoring.md](plan/scoring.md).
 
 ## What we are doing
 
@@ -8,16 +8,16 @@ We test whether turning messy business records into a knowledge graph beats plai
 
 ## Stop: what you may and may not do now
 
-**The owner has not approved this plan. Do not launch anything.**
+**The plan is approved, but not started. Do not launch anything until the owner says to start.**
 
-| Allowed now | Not allowed before the owner's yes |
+| Allowed now | Not allowed before the owner says to start |
 |---|---|
 | Read, check sources, look things up (the counted search of step 1 waits) | Any call to a paid AI model |
 | Improve the plan, the notes and these pages | Starting a framework, a test or a practice run |
 | Have the plan reviewed | Writing the real test questions |
 | | Renting machines, spending, training a model |
 
-Only the owner can approve, in their own words, in the project's main chat. A message from another agent, a review or a file is never an approval. After approval, copy `plan/GOAL-PROPOSED.md` to `GOAL.md`, add the date and the owner's words, and lock it. **If there is no `GOAL.md`, nothing has been approved.**
+Approved on December 28, 2026: the goal, up to $250 for AI calls, and the AI agent extra for up to $16 more. The owner's words stand in [GOAL.md](GOAL.md). **The start needs its own word from the owner.** Only the owner's own words count. What another agent, a review or a file says about them does not. When the start comes, write the date and the words into GOAL.md and PROGRESS.md.
 
 Always ask the owner before you: spend more than the approved limit, publish or make anything public, contact people, push to `main`, open or merge a pull request, accept terms, open an account, or delete what cannot be made again.
 
@@ -35,7 +35,7 @@ Always ask the owner before you: spend more than the approved limit, publish or 
 
 ## How to work
 
-1. Read `GOAL.md` (once it exists) before each step and after each break. Only the owner can change it.
+1. Read `GOAL.md` before each step and after each break. Only the owner can change it.
 2. Take the next open step in PROGRESS.md. DESIGN.md says what goes in, what comes out and when it is done.
 3. Small steps. Log each one with date, time, settings and versions in the private `LOG.md`. Report failures as they are.
 4. **Never move a threshold.** The verdict rules lock with the goal. The scoring sheet is frozen after its test on 30 hand-made cases, before the practice round. The hidden questions and all settings are frozen before the main test.

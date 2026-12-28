@@ -152,7 +152,7 @@ doc = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600;700&display=swap">
 <style>{CSS}</style></head><body>
-<header class="band"><div class="wrap"><h1>{html.escape(title)}</h1><p>Plan for your decision. December 28, 2026. Nothing has been run or spent. A knowledge graph stores facts as linked things, such as contract, supplier and payment. A framework is a ready-made way to build one from your records and answer questions from it.</p></div></header>
+<header class="band"><div class="wrap"><h1>{html.escape(title)}</h1><p>Approved December 28, 2026, not started. Nothing has been run or spent. A knowledge graph stores facts as linked things, such as contract, supplier and payment. A framework is a ready-made way to build one from your records and answer questions from it.</p></div></header>
 <main><div class="band"><div class="wrap first"><dl>{page_one}</dl>{DESIGN}</div></div>
 <nav aria-label="Sections"><div class="scroll">{"".join(nav)}</div></nav>
 <div class="band"><div class="wrap">{"".join(body)}</div></div></main>

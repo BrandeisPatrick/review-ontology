@@ -1,6 +1,6 @@
 # Which knowledge graph framework is worth it for messy business records?
 
-Plan for a review and a side-by-side test. Written December 28, 2026. **Proposed, not yet approved.** Nothing has been run or spent. The sample questions stay private until the test is finished, so that no tested model can have seen them.
+Plan for a review and a side-by-side test. Written December 28, 2026. **Approved by the owner on December 28, 2026, not started.** Nothing has been run or spent. The sample questions stay private until the test is finished, so that no tested model can have seen them.
 
 # Page one
 
@@ -49,7 +49,7 @@ We searched arXiv and OpenAlex on December 27: 977 different records, 584 of the
 - An **ontology** is an agreed list of things and relations, such as customer, contract and "belongs to". Only Wikontic brings one. GraphRAG, HippoRAG 2 and Lightfoot let the AI name things as it goes; LinearRAG names no links at all.
 - **Reserves:** LightRAG (2410.05779), the name we saw most often in recent papers, but weak in several outside tests; and RAGU (2607.11683). If a framework does not run after five separate repairs, a reserve takes its place before the hidden questions are opened. We report the failure, because a business would meet it too.
 - **Wikontic is the most likely to be too slow.** Its own faster version speeds up work inside one text, and our texts are short, so that may not help much. If one build takes over 8 hours, we do what Samsung's team did: build in parts and join them, and call it "modified Wikontic". We expect to need this. Only if that fails too does RAGU replace it.
-- **After your yes** we finish the search: three search strings that failed, 401 more hits we have not collected yet, and conference lists. Two AI models screen each record; what stays unclear is kept in. If a clearly better candidate appears, we tell you before the main test.
+- **After your word to start** we finish the search: three search strings that failed, 401 more hits we have not collected yet, and conference lists. Two AI models screen each record; what stays unclear is kept in. If a clearly better candidate appears, we tell you before the main test.
 
 # 3. The test
 
@@ -215,7 +215,7 @@ It comes last in the report, but it is frozen before the hidden questions open, 
 2. When the fact is missing, does it say so, or make something up?
 3. How many moves does it waste, and does it take the same path twice?
 
-**Cost:** $16 at most, and no time from you. If it proves dearer (our high estimate is $36), we ask each question fewer times. It can only prove gaps of about 12 points or more. **Our advice:** yes, as two pages at the end: a check on real records, not a new discovery. We start it only after the main test. With several agents or planted false facts it becomes a paper of its own, and we would suggest that as a future study.
+**Cost:** $16 at most, and no time from you. If it proves dearer (our high estimate is $36), we ask each question fewer times. It can only prove gaps of about 12 points or more. **You approved it** on December 28. It fills two pages at the end: a check on real records, not a new discovery. We start it only after the main test. With several agents or planted false facts it becomes a paper of its own, and we would suggest that as a future study.
 
 # 6. Stages, cost and time
 
@@ -226,7 +226,7 @@ It comes last in the report, but it is frozen before the hidden questions open, 
 | 3. Cross-checks | DeepSeek; the made-up e-mails | $24 | $200 for stages 2 and 3 | The full report |
 | **Total** | | **$187** ($215 with a reserve of 15%) | **$250** | |
 | Two more Wikontic builds, if the money allows | Gives Wikontic a consistency score | $56 | inside the $250 | |
-| Extra, only with your yes | Agent on graphs and on plain search | $14 | $16 | |
+| Extra, approved | Agent on graphs and on plain search | $14 | $16 | |
 
 - **How sure is this?** Nobody has measured these frameworks on records like these. Our low and high estimates are $81 and $347, or $399 with the reserve. Wikontic is the hardest to guess: its makers claim that it builds cheaply, but Samsung's team measured 2.3 times as many word pieces as for GraphRAG. So the first dollar goes to a start check: 30 records and 10 questions for each framework, with every call counted.
 - **If practice looks dearer than $50** after the start check, we tune 5 times instead of 10 and ask each practice question once. If that is not enough, we stop and ask you.
@@ -235,7 +235,7 @@ It comes last in the report, but it is frozen before the hidden questions open, 
 - **A cap for Wikontic:** at most 90,000 word pieces per question, because the AI model costs five times more above 100,000.
 - **What a buyer would pay for AI,** one build of these records: about $20 each for GraphRAG and Wikontic, $2 for HippoRAG 2, $1 for Lightfoot, close to $0 for LinearRAG. 1,000 questions: about $11 for Wikontic, $1 to $2 for the others and for plain search. Set-up work costs far more than this.
 - **Not counted:** this chat's own work, which runs on your Claude plan. Runpod is not needed.
-- **First after your yes:** finish the search, clean the records, write the questions and the answer key, then the start check and the practice round. We give no end date yet: the start check measures the speed.
+- **First after your word to start:** finish the search, clean the records, write the questions and the answer key, then the start check and the practice round. We give no end date yet: the start check measures the speed.
 
 **Your time: about 30 minutes.** 10 minutes now for the 20 sample questions, and later 20 minutes to check 20 answers.
 

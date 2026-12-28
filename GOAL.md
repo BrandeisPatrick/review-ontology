@@ -1,4 +1,12 @@
-# PROPOSED goal (not locked; becomes GOAL.md only after the owner approves it in their own words)
+# Goal
+
+**Status: APPROVED, NOT STARTED.** Approved by the owner on December 28, 2026, at 12:51 AM New York time. Locked: only the owner can change it.
+
+> Question put to the owner: "Do you approve paper 4, knowledge graphs, to be recorded on GitHub but not started?" It named the question, the five frameworks and our own design, the data, the metrics, a cost of at most $250 starting with a practice round of at most $50, the weak spot, and the AI agent extra for at most $16 more. The full plan was linked just before.
+>
+> Answer: **"Approve with the extra"**
+
+**Nothing may start or be spent until the owner says to start, in the owner's own words.** That includes the practice round. The side test on ontologies (about $47) was not part of the question and stays undecided.
 
 **Question.** A knowledge graph is a map of things (firms, contracts, payments) and the links between them. Of five ready-made ways to build one from messy business records and answer questions from it, which gives the most right answers for the money, reaches the right record in the fewest hops (steps from one thing to the next), and gives the same answer every time? Is any of them worth it over plain search or a normal database? A reader should know at the end whether any is worth it, what it costs and when not to bother, with hints on which one to pick for which situation.
 
@@ -10,9 +18,9 @@
 - Opponents: keyword search; combined search (keywords plus meaning, best hits sorted again); a database with SQL; no records; the right records handed over.
 - At the end, one framework of our own, frozen before the hidden questions open.
 - Real, public, messy records about Trafford Council's suppliers: short records, mostly from tables, plus notices with free text. 200 hidden questions, 95 of them linked (facts from two to four records). A look at 353 made-up e-mails as a separate hint.
-- Only if the owner says yes: one AI agent (a helper that searches step by step) on the graphs against the same agent on plain search.
+- The approved extra: one AI agent (a helper that searches step by step) on the graphs against the same agent on plain search. It starts only after the main test.
 
-**Measures.** Right answers. Cost (build, update, 1,000 questions, and from how many questions a month it pays off). Found within the needed hops, and right evidence reached. Same answer 3 times, dependable (right 3 times), same but wrong. The exact rules stand in the scoring sheet (scoring.md). It is frozen after a test on 30 hand-made cases, before the practice round.
+**Measures.** Right answers. Cost (build, update, 1,000 questions, and from how many questions a month it pays off). Found within the needed hops, and right evidence reached. Same answer 3 times, dependable (right 3 times), same but wrong. The exact rules stand in the scoring sheet (plan/scoring.md). It is frozen after a test on 30 hand-made cases, before the practice round.
 
 **Verdict rules, fixed before any run.** A **gap** is a difference in right answers, in points out of 100. Each framework gets four verdicts by the same rules: against plain search and against the database, each on all 200 questions and on the 95 linked ones.
 
@@ -61,11 +69,11 @@ If the graph does not beat plain search, we only state the result: "Against a no
 2. plain search or the database already gets over 90% right in practice: that would itself be the answer, and the owner decides if a harder test is worth paying for;
 3. more than 2% of the 200 hidden answers are wrong at the source, even after one repair of the whole key;
 4. we cannot prove 150 hidden questions, or the linked ones rest on fewer than 50 suppliers;
-5. the forecast passes $250 after the cuts listed in the plan, section 6;
+5. the forecast passes $250 after the cuts listed in the plan (plan/PLAN.md, section 6);
 6. a new study already answers the question;
 7. the work can go on only by changing this goal.
 
-**Budget.** At most $250 for paid model calls: $50 practice, $200 main test and cross-checks. The main test starts only if its forecast fits after those cuts. If the owner approves only the practice round, the limit is $50, the work stops after it, and the rest needs a new yes. Agent test: at most $16 more, only with the owner's yes. Rented machines (Runpod): $0. No model training.
+**Budget.** At most $250 for paid model calls: $50 practice, $200 main test and cross-checks. The main test starts only if its forecast fits after those cuts. Agent test: at most $16 more, approved. Rented machines (Runpod): $0. No model training.
 
 **Limits.** No employer or client data. Licences written down. No vendor claim stands as a finding. Claude's role is stated. Thresholds never move.
 
