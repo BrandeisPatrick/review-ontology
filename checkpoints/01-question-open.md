@@ -12,7 +12,7 @@ Yes. The nearest study on real business pages (Samsung, 2605.27164) had no keywo
 
 ## Test
 
-Finish the search: the 3 search strings that failed (A1, A2, A5), the 401 hits not collected (B1), the unread titles (about 410 of the 665 set aside), and the lists of ACL, VLDB, ICLR, NeurIPS, KDD and WWW.
+Finish the search: the 3 search strings that failed (A1, A2, A5), the 401 hits not collected (B1), the unread titles (about 410 of the 665 set aside), and the 2025 and 2026 lists of ACL, VLDB, ICLR, NeurIPS, KDD and WWW. Two AI models from different makers check each title and abstract against the pass rule below. Where they disagree, the agent reads the paper. Every study that comes close is read in full.
 
 ## Pass rule
 

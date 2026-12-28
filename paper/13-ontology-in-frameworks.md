@@ -1,5 +1,7 @@
 # 13. Does the ontology question still earn a place in the framework comparison?
 
+*First proposal. The side test that is still open uses Wikontic: with its fixed list, with none, and with our own (section 8 of `plan/PLAN.md`).*
+
 *Notes 01 to 11 belong to the first question and were removed on December 28, 2026. They stand in the history, last in commit `7a943b6`.*
 
 Date: 2026-12-27. Reading only: no framework run, no model called, no account opened.

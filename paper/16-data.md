@@ -1,5 +1,7 @@
 # 16 - Data for the framework study
 
+*First proposal. What counts now stands in the goal (`plan/GOAL.md`) and the design (`plan/DESIGN.md`). One piece of advice below was not taken: we do not finish the link list first. Linked questions use only suppliers that already have a company number.*
+
 > **Final main set (December 28, 2026, after the first review):** 2,717 records, 620,972 tokens. The 641 slavery-register entries of sister firms were left out, because no question uses them. Where this note says 3,358 records or 834,571 tokens, it describes the draft before that cut. Counted again with `work/scripts/v2_data/count_supply.py`: 176 matched suppliers with a contract or a notice also have payments, a company record or a payment report (two-record questions); 59 can carry a question on three or more records. The smallest CorporateBench firm holds 353 made-up e-mails and nothing else.
 
 Date: 2026-12-27 (New York). No framework and no paid model was run. All sizes are our own counts.
@@ -156,7 +158,7 @@ Licences are as shown on each Hugging Face page, read today. The Narita and CEUR
 - **Payments:** redacted lines are removed. 718 supplier names with no business word and no company number were also left out, because they may be private people. This is a rough rule and also removes some real firms.
 - **Still to check by hand:** 88 of 326 register names and 74 of 416 notice names have no business word. We did not look at them one by one; sole traders may be among them.
 - **Officers' names:** contract managers, statement signers and notice contacts are not in the texts. Five notice texts still contain a titled name such as "Mr ...". Remove these before use.
-- **Raw downloads still hold public contact names and e-mails** (Find a Tender). Keep them in the temporary folder and do not publish them.
+- **Raw downloads still hold public contact names and e-mails** (Find a Tender). Do not publish them. The saved package `draft_inputs.tar.gz` holds them without those fields.
 - **Care contracts** can point to a small home by street name. Do not write questions about single homes.
 - **Licences:** Trafford, both notice sites, slavery register and payment reports: Open Government Licence v3.0, which does not cover personal data. Ownership: CC0. Company records: "Creative Commons Attribution"; the licence page itself was blocked, so confirm before publishing. Details: `paper/licences-data.md`.
 - **Our own set can be published** with source lines, after the checks above.
@@ -171,7 +173,7 @@ Licences are as shown on each Hugging Face page, read today. The Narita and CEUR
 
 ## Files
 - Build: `build_corpus.py`, then `measure_corpus.py`; link check: `check_links.py`; pulls: `pull_*.py`, `resume_fts.py`.
-- Draft texts: `draft_records/records.jsonl` in the private data set (temporary; the lists for each size are in `size_ids.json` beside it).
+- Draft texts: `draft_records/records.jsonl` in the private storage (see `work/DATA.md`; the lists for each size are in `size_ids.json` beside it).
 - The draft file also holds the hidden numbers. Remove that field before giving it to any framework.
 
 ## Sources

@@ -38,6 +38,7 @@ An automatic check looks at rules 4 and 6 after every push: `python3 work/checks
 | Steps, commands, file formats, fixed versions | `plan/DESIGN.md` |
 | How an answer is scored | `plan/scoring.md` |
 | Who decided what, and when | `log/decisions.md` |
+| Every data and result file, its place, size and checksum | `work/DATA.md` |
 
 `plan/PLAN.md` repeats some of these, because the owner approved it as one text. It is a record and stays as it was.
 
@@ -47,7 +48,8 @@ spend beyond the approved budget, rent machines, publish the report or make anyt
 
 ## Rules that protect the result
 
-- Test questions, answers, ratings and reviews never go into this repository, so that no tested AI model can have seen them.
+- Test questions, answers, ratings and reviews never go into this repository, so that no tested AI model can have seen them. They go to the private storage (see HANDOFF.md). Run its privacy check before every push.
+- Write "the owner" here, never a name or an e-mail address.
 - Only public data, or data made up for the test. Nothing from the owner's employer or its clients.
 - Write down the licence of every data set and tool. LinearRAG is GPL-3.0: run it, copy none of its code.
 - Mark a maker's own numbers as the maker's own claim.

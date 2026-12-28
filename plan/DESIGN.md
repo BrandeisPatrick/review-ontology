@@ -27,8 +27,8 @@ These are the chores behind the [checkpoints](../checkpoints/README.md). "For" n
 | Step | What | For | Goes in | Comes out | Done when |
 |---|---|---|---|---|---|
 | S1 | Finish the search | 1 | Search strings and list of holes in `paper/12-frameworks.md`; raw results (private) | Updated list of frameworks and counts | 3 failed strings, 401 uncollected hits, about 410 unread titles and conference lists are done; two AI models screened each record (about $0.60) |
-| S2 | Clean the records | 2 | Draft records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons; sister firms (other companies of the same group, which no question uses) left out; about 190 extra records set aside for the update in S8, taken from suppliers outside the main set |
-| S3 | Questions and key | 2 | Records, official company numbers; the made-up e-mails | 60 practice and 200 hidden questions with proofs; 60 of the hidden ones in two other wordings; 100 questions on the e-mails (all private) | A helper who has not seen the key answers all 200; at most 2% wrong; the owner checks 20, after checkpoint 3 has passed |
+| S2 | Clean the records | 2 | Draft records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons, and a name that is one replaced by a neutral label, so that the number of records stays the same; sister firms (other companies of the same group, which no question uses) left out; about 190 extra records set aside for the update in S8, taken from suppliers outside the main set |
+| S3 | Questions and key, written by a separate agent who neither tunes a system nor designs our own framework | 2 | Records, official company numbers; the made-up e-mails | 60 practice and 200 hidden questions with proofs; 60 of the hidden ones in two other wordings; 100 questions on the e-mails (all private) | A helper who has not seen the key answers all 200; at most 2% wrong; the owner checks 20, after checkpoint 3 has passed |
 | S4 | Gateway and scoring program | 2, 3 | `scoring.md` | Code and 30 hand-made cases | All 30 cases score as expected |
 | S5 | One adapter for each system, ours included (idea in PLAN.md, section 4) | 3, 4 | Framework code, fixed versions | Same four commands for all (below) | The mini company of checkpoint 4 (200 made-up texts) is written; each runs on it, on 30 records and 10 questions; real cost and speed known |
 | S6 | Practice round | 3, 5 | 1,242 records for all, then the full 2,717 for the opponents only; 60 questions; at most 10 tuning tries for each system | First picture, measured noise, forecast | At most $50 spent; stop rules checked; first two critics have read it |
@@ -55,7 +55,7 @@ Every framework and every opponent gets a small wrapper with the same four comma
 
 | File | One line holds | Where |
 |---|---|---|
-| `records.jsonl` | `id`, `part` (which source), `text`, `tok`, `hidden_numbers` (official company numbers; **never shown to any system**) | Draft: private data set |
+| `records.jsonl` | `id`, `part` (which source), `text`, `tok`, `hidden_numbers` (official company numbers; **never shown to any system**) | Draft: private storage |
 | `questions.jsonl` | `id`, `kind`, `text`, `start` (the thing meant), `needed_records`, `needed_values`, `answer`, `accepted`, `proof` | Private only |
 | `answers.jsonl` | `system`, `build` (A, B, C), `try` (1, 2, 3), `question`, `answer`, `evidence` | Private until the test is over |
 | `graph_things.jsonl`, `graph_links.jsonl` | Name, type, `records` | After the test |
@@ -72,18 +72,26 @@ Every framework and every opponent gets a small wrapper with the same four comma
 | Lightfoot | github.com/udayallu-ml/Lightfoot-GraphRAG at `fbba969` | MIT |
 | First reserve: LightRAG | Package version to be fixed at S5 | MIT |
 | Second reserve (first for Wikontic): RAGU | github.com/RaguTeam/RAGU at `abd3f29` | MIT |
-| Model for meaning search | **Not chosen yet.** Choose in S4: open licence, runs without a graphics card, works with all systems that let you choose. Write it here | |
+| Model for meaning search, and the one that sorts the best hits again | **Not chosen yet.** Choose both in S4: open licence, runs without a graphics card, works with all systems that let you choose. Write it here | |
 
 Main AI model: Claude Haiku 5.5. Second maker: DeepSeek. Machine: 4 processor cores, 15 GB of memory, no graphics card.
 
 ## Make the draft records again
 
-Scripts are in `work/scripts/v2_data/`; what each source is and its licence stands in `paper/16-data.md`. Order: `pull_cf_details.py` and `pull_fts_trafford.py` (notices), `build_corpus.py`, which also writes the list of company numbers, then `pull_company_records.py` and `pull_gleif_parents.py`, which need that list, then `measure_corpus.py` and `count_supply.py`. The first lines of each script say how to run it. `measure_corpus.py` makes three sizes: S (1,242, the practice set), M (3,358) and L (11,745). The main set of 2,717 is size M without the part `slavery_sister`, the sister firms. The finished draft is also in the private data set, so there is no need to download everything again.
+Scripts are in `work/scripts/v2_data/`; what each source is and its licence stands in `paper/16-data.md`. Order: `pull_cf_details.py` and `pull_fts_trafford.py` (notices), `build_corpus.py`, which also writes the list of company numbers, then `pull_company_records.py` and `pull_gleif_parents.py`, which need that list, then `measure_corpus.py` and `count_supply.py`. The first lines of each script say how to run it. `measure_corpus.py` makes three sizes: S (1,242, the practice set), M (3,358) and L (11,745). The main set of 2,717 is size M without the part `slavery_sister`, the sister firms. The finished draft is saved too, so there is no need to download everything again (see [work/DATA.md](../work/DATA.md)).
 
-`build_corpus.py` also needs these files. `make_uk_names.py` runs before it.
+**The short way**, tested on December 28 in about one minute with Python 3.13, pandas 3.1.2, pyarrow 27.0.0, rapidfuzz 4.0.1 and tiktoken 0.14.0. Unpack `draft_inputs.tar.gz` from the private storage into an empty folder `in/`, then:
+
+```
+python -I work/scripts/v2_data/build_corpus.py in/dl in/data in/names
+python -I work/scripts/v2_data/measure_corpus.py in/dl in/data work/scripts/v2_data
+```
+
+The records are then in `in/data/corpus/`. **From the sources again:** `build_corpus.py` also needs these files. `make_uk_names.py` runs before it.
 
 | File | Where it comes from |
 |---|---|
+| `search.json`, the input of `pull_cf_details.py` | Answer of Contracts Finder to a search for "Trafford": send `{"searchCriteria":{"keyword":"Trafford"},"size":1000}` as JSON to https://www.contractsfinder.service.gov.uk/api/rest/2/search_notices/json |
 | `tr/cr/*.csv` | Trafford contracts register, 8 quarters: https://www.trafford.gov.uk/council-data-and-democracy/transparency-and-accountability/contracts-register |
 | `tr/x/*.csv` | Trafford supplier payments, 3 years: https://www.data.gov.uk/dataset/expenditure-exceeding-500-gbp-supplier-spend |
 | `pp/pp.csv` | Payment reports, first 105 MB: https://check-payment-practices.service.gov.uk/export/csv/ |

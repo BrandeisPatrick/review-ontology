@@ -35,7 +35,7 @@ Read [AGENTS.md](AGENTS.md) for the rules, then [HANDOFF.md](HANDOFF.md) for the
 | `plan/` | `GOAL.md` (locked), `DESIGN.md`, `scoring.md`, and `PLAN.md` (the approved full plan, locked) |
 | `checkpoints/` | One page for each checkpoint |
 | `log/` | `journal.md`, `runs.md`, `decisions.md`. We only add to them |
-| `work/` | Code and data: record scripts, search scripts, cost and odds, the check on locked pages |
+| `work/` | Code and data: record scripts, search scripts, cost and odds, the check on locked pages. `DATA.md` lists every data file and where it lives |
 | `paper/` | Reading notes and data licences now, the report later |
 | `.claude/skills/research/` | The research skill |
 | `CLAUDE.md`, `.github/` | Pointer to the rules for Claude; the automatic check |

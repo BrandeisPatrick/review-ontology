@@ -15,3 +15,6 @@ Who decided what, newest at the end. New York time. Only add, never edit. "Owner
 | 2026-12-28 01:28 | Agent | The ten checkpoints and the suggested stop rule stay proposed. A yes was reported from another chat without the question it answered, so it is not counted. Goal version 1 stays locked and unchanged |
 | 2026-12-28 15:43 | Owner | "Again, we don't push forward. We clearly draft our plans in the repo, and we push them." The hold stays. No goal, checkpoint, stop rule or spending is approved by this |
 | 2026-12-28 15:52 | Owner | For all research repositories: "All public and delete old notes keep repo clean and organized have consistent organized format and skill included". No checkpoint, stop rule, run or spending is approved by this |
+| 2026-12-28 15:56 | Owner | "Prepare all research projects for handoff I will hand off and review on another agents" |
+| 2026-12-28 15:59 | Owner | "Keep one repo per research no separate private repo". "Use hugging face for private database or models" |
+| 2026-12-28 16:08 | Agent | This repository becomes the only source. The private copy it was built from is closed and archived in the private storage. A `main` branch waits for the owner: a yes was reported from another chat without the question it answered |
