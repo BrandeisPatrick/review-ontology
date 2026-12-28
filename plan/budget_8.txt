@@ -1,0 +1,11 @@
+part                                                      runs builds      low   middle     high
+1  Practice: 40 questions, 2 builds, all data, screening    560     22       22       37       92
+2a Main test: asking                                     12304      0       33      105      391
+2b Main test: building                                       0     88       60      106      275
+2d Reading 60 contracts, per set-up and build                0     48        5        6        7
+2c Fit test: 4 more ontologies                               0      8        5       10       25
+3a Second maker builds and asks (off-peak)                3960     30       13       39      145
+3b Same maps as a real graph (SPARQL)                     2416      0        6       21       77
+sum, with 15% spare                                                        144      323     1012
+optional: Sonnet 5.6 asks 132 questions, 3 set-ups, 2 builds: 792 runs {'low': 25, 'middle': 89, 'high': 393}
+one build Sonnet {'low': 0.59, 'middle': 1.05, 'high': 2.72} one question Haiku {'low': 0.0023, 'middle': 0.0074, 'high': 0.0276} DeepSeek peak {'low': 0.005, 'middle': 0.0159, 'high': 0.0605} Sonnet {'low': 0.028, 'middle': 0.097, 'high': 0.431}

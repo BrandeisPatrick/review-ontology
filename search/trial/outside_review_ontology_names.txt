@@ -1,0 +1,19 @@
+studies 174
+FIBO|Financial Industry Business 1 S48
+schema\.org 6 S48 S49 S80 S98 S129 S174
+GoodRelations 0 
+gist 0 
+BFO|Basic Formal 0 
+DOLCE 1 S172
+UFO|Unified Foundational 0 
+SUMO 0 
+IOF|Industrial Ontolog\w+ Foundry 1 S25
+GS1|EPCIS 0 
+REA 0 
+FIGI 0 
+ArchiMate 0 
+PROV|PROV-O 3 S97 S118 S150
+FOAF 1 S172
+SNOMED 16 S16 S35 S37 S61 S70 S94 S105 S107 S117 S126 S130 S135
+Gene Ontology|\bGO\b 7 S51 S86 S96 S99 S140 S151 S157
+IFC|BOT|Brick 11 S19 S22 S31 S38 S39 S63 S77 S100 S125 S134 S143

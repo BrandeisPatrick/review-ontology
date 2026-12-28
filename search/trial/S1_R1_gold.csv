@@ -1,0 +1,24 @@
+set,for,doi,title,why,found_by,found
+A,S2,10.48550/arxiv.2311.07509,A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases,named by owner,,0
+A,S2,10.48550/arxiv.2405.11706,Increasing the LLM Accuracy for Question Answering: Ontologies to the Rescue!,named in task,,0
+A,S2,10.48550/arxiv.2612.10226,"OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",named by owner,,0
+A,S2,10.1007/11926078_45,ONTOCOM: A Cost Estimation Model for Ontology Engineering,cost model,,0
+A,S2,10.1016/j.websem.2012.07.001,ONTOCOM: A reliable cost estimation method for ontology development projects,cost model,,0
+A,S2,,OQuaRE: A SQuaRE-based approach for evaluating the quality of ontologies,quality measure,,0
+A,S2,10.1016/j.datak.2009.02.002,Reusing ontologies on the Semantic Web: A feasibility study,reuse effort measured,,0
+A,S2,10.1007/978-3-642-21034-1_22,The Use of Foundational Ontologies in Ontology Development: An Empirical Assessment,upper ontology experiment,dblp;openalex,1
+A,S2,10.1016/j.is.2018.11.009,Comparing traditional conceptual modeling with ontology-driven conceptual modeling: An empirical study,controlled experiment,,0
+A,S2,10.1145/2060329.2060367,Conceptual modeling using domain ontologies: improving the domain-specific quality of conceptual schemas,controlled experiment (REA),,0
+A,S2,10.1016/j.websem.2017.05.005,Ontology Based Data Access in Statoil,industrial deployment,,0
+A,S2,10.5441/002/edbt.2015.62,The NPD Benchmark: Reality Check for OBDA Systems,benchmark,,0
+A,S2,10.48550/arxiv.2404.17723,Retrieval-Augmented Generation with Knowledge Graphs for Customer Service Question Answering,business deployment,,0
+A,S1,10.1007/978-3-540-87696-0_29,GoodRelations: An Ontology for Describing Products and Services Offers on the Web,ready-made ontology,dblp;openalex,1
+A,S1,10.1057/jbr.2013.13,The financial industry business ontology: Best practice for big data,ready-made ontology,openalex,1
+A,S1,10.1088/1742-6596/803/1/012116,Application of the Financial Industry Business Ontology (FIBO) for development of a financial organization ontology,ready-made ontology,openalex,1
+A,S1,10.1017/s0269888998001088,The Enterprise Ontology,ready-made ontology (1998),,0
+B,S2,10.48550/arxiv.2604.25149,Semantic Layers for Reliable LLM-Powered Data Analytics: A Paired Benchmark of Accuracy and Hallucination Across Three Frontier Models,web search,,0
+B,S2,10.48550/arxiv.2610.23317,AgentOnto: Ontology-Guided LLM Agents for Enterprise Data Analytics,web search,,0
+B,S2,10.48550/arxiv.2511.05991,Ontology Learning and Knowledge Graph Construction: A Comparison of Approaches and Their Impact on RAG Performance,web search,,0
+B,S2,10.48550/arxiv.2410.09244,Using off-the-shelf LLMs to query enterprise data by progressively revealing ontologies,web search,,0
+B,S2,10.1109/cloudsummit68932.2026.00049,Evaluating the Impact of a Semantic Layer on LLM-Based Text-to-SQL Accuracy for Enterprise Data Querying: An Empirical Study,web search,,0
+B,S2,10.48550/arxiv.2603.25152,"OMD-GraphRAG: Enhancing GraphRAG with Ontology-Guided Extraction, Multi-Dimensional Clustering and Dual-Channel Fusion",web search,,0

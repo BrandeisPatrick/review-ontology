@@ -1,0 +1,141 @@
+source,id,doi,title,year,type
+openalex,https://openalex.org/W7248824466,10.48550/arxiv.2612.10226,"OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",2026,preprint
+openalex,https://openalex.org/W7171959022,10.1109/cloudsummit68932.2026.00049,Evaluating the Impact of a Semantic Layer on LLM-Based Text-to-SQL Accuracy for Enterprise Data Querying: An Empirical Study,2026,conference-paper
+openalex,https://openalex.org/W7222969123,10.48550/arxiv.2610.23317,AgentOnto: Ontology-Guided LLM Agents for Enterprise Data Analytics,2026,preprint
+openalex,https://openalex.org/W7212187887,10.48550/arxiv.2609.10430,Glyph: A Multi-Strategy Agentic System for Column Description and Sensitivity-Ontology Tagging of Enterprise Data Catalogs,2026,preprint
+openalex,https://openalex.org/W2377244504,,Building-up of an enterprise data model supported by ontology,2006,article
+openalex,https://openalex.org/W7254633829,10.48550/arxiv.2612.40776,The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect,2026,preprint
+openalex,https://openalex.org/W7223268819,10.15680/ijctece.2025.0804024,AI-Ready Data Products: Extending Data Contracts and Semantic Layers for LLM and Agent Consumption,2025,article
+openalex,https://openalex.org/W7248828290,10.48550/arxiv.2612.11450,Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations,2026,preprint
+openalex,https://openalex.org/W7254144709,10.5281/zenodo.25555834,Governing Enterprise Data for AI Agents: A Metadata-First Operating Model (MFEA 2.0),2026,report
+openalex,https://openalex.org/W7214169441,10.48550/arxiv.2609.27257,UniDataAgent: An Ontology-Grounded Agent for Enterprise Question-to-Report Automation,2026,preprint
+openalex,https://openalex.org/W7155180848,10.2139/ssrn.7142878,Comparing Enterprise Data Analytics Capabilities of Databricks Genie versus Microsoft Copilot Agent: A Comprehensive Literature Review,2026,preprint
+openalex,https://openalex.org/W7221551961,10.66838/sauc.6509,"Evaluating the Business Value of Enterprise Data Protection: A Framework for Cost, Risk, and Operational Resilience",2025,article
+openalex,https://openalex.org/W2978996046,,Evaluating Ontology Matchers on Real-World Financial Services Data Models.,2019,conference-paper
+openalex,https://openalex.org/W4405955784,10.48550/arxiv.2412.20331,Mind the Data Gap: Bridging LLMs to Enterprise Data Integration,2024,preprint
+openalex,https://openalex.org/W7163577525,10.2139/ssrn.6816538,"From Semantic Layers to AI-Native Data Interfaces: Evolution, Challenges, and Governance",2026,preprint
+openalex,https://openalex.org/W7114998288,10.63282/3117-5481/aijcst-v7i4p108,Semantic Layer Construction in Data Warehouses Using GenAI for Contextualized Analytical Query Processing,2025,article
+openalex,https://openalex.org/W3045584075,,Strategies for Managing Linked Enterprise Data,2019,dissertation
+openalex,https://openalex.org/W2765350572,10.20532/cit.2017.1003477,LinkED: A Novel Methodology for Publishing Linked Enterprise Data,2017,article
+openalex,https://openalex.org/W7222975658,10.20944/preprints202610.1660.v1,A Bioinformatics Data Platform on Snowflake Using Life-Science Ontologies as Context for AI Agents,2026,preprint
+openalex,https://openalex.org/W7161483153,10.5281/zenodo.20252821,Knowledge Graph Architecture for Enterprise Data Integration,2021,article
+openalex,https://openalex.org/W4389393937,10.60063/gsu.fmi.110.25-36,Enterprise data and semantic modelling: conceptual model of information technology incident management,2023,article
+openalex,https://openalex.org/W2138425832,10.1136/amiajnl-2012-001376,"An ontology-driven, diagnostic modeling system",2013,article
+openalex,https://openalex.org/W7236728851,10.1007/978-3-032-45367-9_10,Isolating the Marginal Contribution of Semantic-Layer Components in LLM-Based Natural-Language-to-SQL on Constraint-Free Schemas,2026,conference-paper
+openalex,https://openalex.org/W191266118,10.17705/1jais.00115,How To Build Enterprise Data Models To Achieve Compliance To Standards Or Regulatory Requirements (and share data).,2007,article
+openalex,https://openalex.org/W4415428550,10.60087/jaigs.v8i02.419,Orgverse: A Temporal And Multidimensional LLM Framework for Enterprise Data Integration And Decision,2025,article
+openalex,https://openalex.org/W7203690146,10.64751/kbb3nk86,Knowledge Graph–Driven Enterprise Data Integration for Autonomous Decision Intelligence,2026,article
+openalex,https://openalex.org/W2896073000,10.1007/978-3-030-02671-4_22,Optimization of Queries Based on Foundational Ontologies,2018,conference-paper
+openalex,https://openalex.org/W7216023464,,Cloud-Based Enterprise Data Quality Optimization using Semantic Validation and DataOps Pipeline Automation,2025,article
+openalex,https://openalex.org/W7155525575,10.1109/icsc67292.2026.00044,LLM-Driven Ontology Construction for Enterprise Knowledge Graphs,2026,conference-paper
+openalex,https://openalex.org/W4385704262,10.1007/978-3-031-39141-5_3,GOLDCASE: A Generic Ontology Layer for Data Catalog Semantics,2023,conference-paper
+openalex,https://openalex.org/W4308627699,10.1145/3550356.3559576,ORM ontologies with executable derivation rules to support semantic search in large-scale data applications,2022,conference-paper
+openalex,https://openalex.org/W7213476105,,Semantic Heterogeneity in the Age of Foundation Models: Benchmarks and Systems for Opaque Enterprise Schemas,2026,dissertation
+openalex,https://openalex.org/W2394912414,,OntoBacen: A Modular Ontology for Risk Management in the Brazilian Financial System.,2015,conference-paper
+openalex,https://openalex.org/W1905767615,10.21936/si2014_v35.n4.708,Facebook crawler as software agent for business intelligence system,2014,article
+openalex,https://openalex.org/W2484345149,10.4018/978-1-59904-265-7.ch001,OABIS: An Ontology-Based Approach to Business Rules Sourcing in Supply Chain Management Systems,2007,book-chapter
+openalex,https://openalex.org/W7225254534,10.6084/m9.figshare.34908258,"Knowledge Layers for Analytics Agents: Architectures, Frameworks, and Open Challenges",2026,preprint
+openalex,https://openalex.org/W4413915056,10.3233/faia250500,Process Representation Meets Operational Realization: An Architecture for Data-Driven Process Ontology Application Through Process Mining,2025,book-chapter
+openalex,https://openalex.org/W7155546237,10.1109/icsc67292.2026.00070,A Problem-Centric Ontology-Driven Framework for Grounding Large Language Models in Enterprise Financial Knowledge,2026,conference-abstract
+openalex,https://openalex.org/W7212056341,10.67420/109319.1.3.4,Cross-enterprise dataset modeling for scalable AI in Workday ERP environments: a multi-domain benchmark study,2026,article
+openalex,https://openalex.org/W7233645661,,A Gap Analysis of Existing Database Management Practices and Ontology Development for UDOT Tier 1 Safety Assets,2026,report
+openalex,https://openalex.org/W7202271338,10.1007/978-3-032-35043-5_17,A Bounded-Autonomy Multi-agent Architecture for Policy-Constrained Data Governance,2026,conference-paper
+openalex,https://openalex.org/W7163886207,10.3389/fdata.2026.1785710,Democratizing cloud data lake analytics: natural language access to Apache Iceberg via LLM agents,2026,article
+openalex,https://openalex.org/W7254205547,10.48550/arxiv.2612.41280,Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era,2026,preprint
+openalex,https://openalex.org/W7153327100,10.63282/3050-922x.ijeret-v5i2p115,Semantic Automation of Basel III Liquidity Reporting: Utilizing Ontological Knowledge Graphs for Real-Time Regulatory Compliance and Auditability,2024,article
+openalex,https://openalex.org/W7204588433,10.2139/ssrn.7358500,"Ontology as the Semantic Foundation of Enterprise AI An Enterprise Semantic Architecture for Manufacturing Intelligence through a Comprehensive Review, Conceptual Framework, and Future Research Agenda",2026,preprint
+openalex,https://openalex.org/W7171968477,10.1109/cloudsummit68932.2026.00027,"Semantic Control Plane for Enterprise Generative AI in Cloud Environments: Architecture, Governance, and Production-Domain Evaluation",2026,conference-paper
+openalex,https://openalex.org/W7171733716,10.2139/ssrn.6868099,Bridging Conventional Data Warehouse and BI Infrastructure to AI-ready Environments via the Model Context Protocol,2026,preprint
+openalex,https://openalex.org/W7163552577,10.56155/978-81-975670-2-5-3,LLM-Orchestrated Cloud Data Architecture: Leveraging Generative AI for Automated Data Engineering and Knowledge-Driven Databases,2026,book-chapter
+openalex,https://openalex.org/W7172444968,10.1109/icdcsw72724.2026.00029,Silent Data Corruption in Distributed Genai-Augmented Data Pipelines: An Empirical Study of Hallucination-Induced Failure Propagation,2026,conference-paper
+openalex,https://openalex.org/W7172430280,10.1109/icdcsw72724.2026.00034,Silent Data Corruption in Distributed Genai-Augmented Data Pipelines: an Empirical Study of Hallucination-Induced Failure Propagation,2026,conference-paper
+openalex,https://openalex.org/W4415516104,10.1007/978-3-032-07373-0_32,Automated Data Classification and Metadata Management Using Machine Learning in Python,2025,conference-paper
+openalex,https://openalex.org/W7133361481,10.65521/ijaece.v14i1.881,Semantic Data Lakes: Integrating Big Data and Knowledge Graphs for Enterprise Decision Support,2025,article
+openalex,https://openalex.org/W7163195294,10.5281/zenodo.20503597,The Living Knowledge Layer: Knowledge-as-Code for Governed LLM-Driven Enterprise Analytics,2026,preprint
+openalex,https://openalex.org/W1906077198,,Semantic Enterprise Optimizer and Coexistence of Data Models,2012,article
+openalex,https://openalex.org/W2163559782,10.1145/1772690.1772709,Graph-based concept identification and disambiguation for enterprise search,2010,conference-paper
+openalex,https://openalex.org/W4361199054,10.1117/12.2671364,Research on semantic-based data integration,2023,conference-paper
+openalex,https://openalex.org/W7213887828,10.58812/esiscs.v1i03.1226,Semantic Customer 360: A Context-Preserving Architecture for Unifying Heterogeneous Enterprise Customer Data,2024,article
+openalex,https://openalex.org/W4309563570,10.1016/j.websem.2022.100761,From tabular data to knowledge graphs: A survey of semantic table interpretation tasks and methods,2022,article
+openalex,https://openalex.org/W2561800832,,"i3MAGE: Incremental, Interactive, Inter-Model Mapping Generation",2016,dissertation
+openalex,https://openalex.org/W2121734445,10.1007/978-3-662-43459-8_17,A Mechanism-Based Explanation of the Institutionalization of Semantic Technologies in the Financial Industry,2014,conference-paper
+openalex,https://openalex.org/W4415560407,10.1007/978-981-95-1581-3_13,KE4RDB: A Domain Knowledge Extraction Approach for Relational Databases,2025,conference-paper
+openalex,https://openalex.org/W152406466,10.1007/978-3-540-92913-0_7,Storing the Semantic Web: Repositories,2011,book-chapter
+openalex,https://openalex.org/W7160039662,10.3791/70045,An AI Workflow Combining Bidirectional Encoder Representations from Transformers (BERT) and Graph Neural Networks (GNNs) for Knowledge Retrieval in Digital Enterprises,2026,article
+openalex,https://openalex.org/W7197032106,10.2139/ssrn.7235359,GROUND: Reducing Hallucinations in LLM-Based Enterprise Analytics Through Governed Semantic Definitions,2026,preprint
+openalex,https://openalex.org/W2808616297,10.1007/978-3-319-93375-7_20,Enabling Semantics in Enterprises,2018,conference-paper
+openalex,https://openalex.org/W7155556877,10.63282/3050-922x.ijeret-v6i3p118,"Natural Language Interfaces for Self-Service Analytics on Data Lakes: Design Patterns, Governance, and Lessons from a Production Deployment",2025,article
+openalex,https://openalex.org/W7239552587,,KM4ESG: BPMN and AI-powered Knowledge Management platform for ESG analysis and reporting,2025,conference-paper
+openalex,https://openalex.org/W7219934868,,Development of a Knowledge-Enhanced Neural Network Decision Support System for Strategic Planning in Semiconductor Firms,2025,article
+openalex,https://openalex.org/W7213356011,10.5281/zenodo.22679721,A Claim-Support Validation Model for AI-Assisted ESRS E1 Disclosure in the Built Environment,2026,conference-paper
+openalex,https://openalex.org/W7213746862,10.70593/978-81-6632-038-5_4,Semantic Modeling and Enterprise Knowledge Foundations,2026,book-chapter
+openalex,https://openalex.org/W7151404663,10.1201/9781003541318-23,Uses of Generative AI for SAP HANA Data Management,2026,book-chapter
+openalex,https://openalex.org/W2996970580,10.1109/edoc.2019.00030,A Method for Automated Transformation and Validation of Online Datasets,2019,conference-paper
+openalex,https://openalex.org/W2240478558,,Enabling Automated and Efficient Personalization Systems,2015,dissertation
+openalex,https://openalex.org/W7213463101,10.5220/0014942200005024,Knowledge Graph–Driven Automated Data Validation Framework for Enterprise Pipelines,2025,conference-paper
+openalex,https://openalex.org/W789858437,10.1007/978-3-319-20052-1_7,Advanced Business Simulations: Incorporating Business and Process Execution Data,2015,conference-paper
+openalex,https://openalex.org/W2257733172,10.1007/978-3-319-27869-8_24,Sustainable Enterprise Interoperability in Dynamic Collaborative Environments: A Knowledge Link Approach,2015,conference-paper
+openalex,https://openalex.org/W7213952020,10.5281/zenodo.22877616,"Structured PREreview of ""Automating Business Intelligence Requirements with Generative AI and Semantic Search""",2026,peer-review
+openalex,https://openalex.org/W2001259817,10.5220/0005369605970607,Enabling Sustainable Interoperability for Enterprise Applications with Knowledge Links,2015,conference-paper
+openalex,https://openalex.org/W7250297288,,Let's Talk to Knowledge Graph as a Platform (KGaaP) : Bridging AI and Large Language Models Embedding with Federated Semantic Knowledge Lake Framework,2025,conference-paper
+openalex,https://openalex.org/W7223745200,10.2139/ssrn.7396398,"The Crisis of Entity Resolution in Heterogeneous AI Environments: Data, Financial, and Semantic Dimensions",2026,preprint
+openalex,https://openalex.org/W7237058779,10.5281/zenodo.24406333,Beyond Data Freshness: When Is Real-Time Enterprise State Ready for Autonomous Decisions?,2026,preprint
+openalex,https://openalex.org/W7155417063,10.1109/icoeca68095.2026.11485058,Large Language Models for Explainable and Self-Service Business Intelligence in Large Enterprises,2026,conference-paper
+openalex,https://openalex.org/W7162295373,10.63282/3050-9262.ijaidsml-v3i2p118,"An AI-Driven Framework for Data Governance, Quality Management, and Metadata Integration in Enterprise Systems",2022,article
+openalex,https://openalex.org/W7213157710,10.5281/zenodo.22741495,AI in Enterprise Solutions,2026,preprint
+openalex,https://openalex.org/W7250363849,10.3389/frai.2026.2016028,Fundamentals of successful asset management through industrial AI implementation,2026,article
+openalex,https://openalex.org/W7214700247,10.1145/3837124,"SemDistill: Bootstrapping a Low-Latency, Low-Cost Semantic Table Annotator from Noisy LLM",2026,article
+openalex,https://openalex.org/W7131280357,10.52710/cfs.935,Scalable Cloud Data Architecture for Enhanced Financial Decision-Making: Addressing Legacy Platform Limitations,2026,article
+openalex,https://openalex.org/W7204272339,10.5281/zenodo.22105296,"Blogger as an AI Knowledge Base: Transforming Free Google Infrastructure into a High-Speed, Globally Indexed Knowledge Engine and Autonomous AI Retrieval API",2026,article
+openalex,https://openalex.org/W2969526813,,Linkable Technical Documentation,2018,article
+openalex,https://openalex.org/W1574872052,10.1002/spe.2331,Intelligent technologies and applications for big data analytics,2015,article
+openalex,https://openalex.org/W2900306731,10.48780/publications.aston.ac.uk.00037574,Knowledge-centric autonomic systems,2017,dissertation
+openalex,https://openalex.org/W2980845943,10.7282/t3-8vf8-6926,Three essays on open government data and data analytics,2019,article
+openalex,https://openalex.org/W2557897716,10.1007/978-3-319-50127-7_29,Domain Ontology Construction Using Web Usage Data,2016,conference-paper
+openalex,https://openalex.org/W2378006027,,RDB-based Approach to Domain Ontology for Contingency Plan,2010,article
+openalex,https://openalex.org/W4313334757,10.1002/itl2.405,A multi‐objective particle swarm optimization for matching domain ontologies,2023,article
+openalex,https://openalex.org/W2278067217,10.1007/978-3-642-23345-6_106,Application of Recommender System Based on Domain Ontology with Modern Information Technology,2011,conference-paper
+openalex,https://openalex.org/W2044215893,10.4028/www.scientific.net/amr.301-303.384,Using Fuzzy Rough Concept Lattices Merging and Presenting Domain Ontology,2011,article
+openalex,https://openalex.org/W2973902803,10.1080/0960085x.2019.1673972,How quickly do we learn conceptual models?,2019,article
+openalex,https://openalex.org/W7161821032,10.32782/2663-5941/2026.3.1/15,CONCEPTUAL MODEL OF A SEARCH SYSTEM IN COMPUTER-AIDED DESIGN SYSTEMS,2026,article
+openalex,https://openalex.org/W7128471692,10.1038/s41598-026-38214-2,Automatic classification method of e-commerce commodity raw materials through the introduction of self-supervised concepts and the construction of domain ontology,2026,article
+openalex,https://openalex.org/W2091607560,10.1109/tsmcc.2013.2258335,An Empirical Study of Ontology-Based Multi-Document Summarization in Disaster Management,2013,article
+openalex,https://openalex.org/W3186202863,,Normative and Empirical Evaluation of Privacy Utility Trade-off in Healthcare.,2021,conference-paper
+openalex,https://openalex.org/W4414187409,10.3990/1.9789036568968,"""Privacy-Utility Trade-Off in Healthcare Metadata Sharing and Beyond : A Normative and Empirical Evaluation at Inter and Intra Organizational Levels",2025,dissertation
+openalex,https://openalex.org/W1697250,,"Operationalization of business ontologies: representation, formalization and application",2008,dissertation
+openalex,https://openalex.org/W2153637487,10.11591/telkomnika.v12i3.4132,Construction of E-commerce Recommendation System based on Semantic Annotation of Ontology and User Preference,2014,article
+openalex,https://openalex.org/W4296281706,10.4018/ijismd.305229,Formalization of Ontology Conceptualizations Using Model Transformation,2022,article
+openalex,https://openalex.org/W3003555990,,Ontological Anti-Patterns in Taxonomic Structures.,2019,conference-paper
+openalex,https://openalex.org/W2145724402,10.5753/cbie.sbie.2014.1213,Uma Análise do Uso da Ontologia IMS LD na Construção de Modelos Conceituais para E-learning,2014,conference-paper
+openalex,https://openalex.org/W3119847909,10.1109/access.2021.3051633,"Social Engineering in Cybersecurity: Effect Mechanisms, Human Vulnerabilities and Attack Methods",2021,article
+openalex,https://openalex.org/W2790870061,10.1007/978-3-319-77703-0_12,An Approach for Knowledge Extraction from Source Code (KNESC) of Typed Programming Languages,2018,conference-paper
+openalex,https://openalex.org/W2893620567,10.4018/978-1-5225-5655-8.ch008,Knowledge-Intensive Evolutionary Algorithms for Solving a Healthcare Fleet Optimization Problem: An Ontological Approach,2018,book-chapter
+openalex,https://openalex.org/W2083088836,10.4304/jsw.8.11.2682-2687,The Opinion Mining Based on Fuzzy Domain Sentiment Ontology Tree for Product Reviews,2013,article
+openalex,https://openalex.org/W1541535863,10.1007/978-3-642-03098-7_5,Ontology-Driven Conceptual Design of ETL Processes Using Graph Transformations,2009,conference-paper
+openalex,https://openalex.org/W2737962659,10.17559/tv-20140711141546,Ontology-based reasoning for entity-relationship data model semantic evaluation,2017,article
+openalex,https://openalex.org/W7168849590,10.1007/978-3-032-19951-5_7,The ExperDF-Onto Ontology,2026,book-chapter
+openalex,https://openalex.org/W3022629919,10.1049/iet-net.2018.5240,Automatic extraction of Uyghur domain concepts based on multi‐feature for ontology extension,2020,article
+openalex,https://openalex.org/W3212794095,10.3390/app112210686,Multilevel Privacy Assurance Evaluation of Healthcare Metadata,2021,article
+openalex,https://openalex.org/W7133567703,10.3390/app16052462,Ontology-Based Decision Support Framework for Urban Road Renewal,2026,article
+openalex,https://openalex.org/W3161293079,10.4403/jlis.it-12699,Corago in LOD. The debut of an Opera repository into the Linked Data arena,2021,article
+openalex,https://openalex.org/W2508333538,10.1007/s10489-016-0834-7,Multi-layer ontology based information fusion for situation awareness,2016,article
+openalex,https://openalex.org/W7162449146,10.5220/0014817100004018,LLM-Driven Ontology Learning: From Term Extraction to Upper-Level Categorization for Building Information System Models,2026,conference-paper
+openalex,https://openalex.org/W7131272363,10.32782/business-navigator.84-38,DESIGN OF MARKETING INNOVATION MANAGEMENT IN INTERNATIONAL BRANDING,2026,article
+openalex,https://openalex.org/W1572939001,,Enhanced bioinformatics data modeling concepts and their use in querying and integration,2008,article
+openalex,https://openalex.org/W2463959428,10.20472/iac.2016.023.027,LEARNING PATH ADAPTIVITY IN SUPPORT OF FLIPPED LEARNING: A KNOWLEDGE-BASED APPROACH,2016,conference-paper
+openalex,https://openalex.org/W7223173325,10.31294/ijse.v12i1.13975,A DETERMINISTIC ONTOLOGY-DRIVEN FRAMEWORK FOR GOVERNANCE-AWARE AUTOMATED SOFTWARE REQUIREMENTS SPECIFICATION GENERATION,2026,article
+openalex,https://openalex.org/W4415308383,10.5753/jis.2025.5502,Unveiling the Intellectual Capital of a University: Teachers’ Knowledge Maps,2025,article
+openalex,https://openalex.org/W7119267511,,title.alternative,2019,dissertation
+openalex,https://openalex.org/W1840206861,,iSemServ : a framework for engineering intelligent semantic services,2013,dissertation
+openalex,https://openalex.org/W7217043390,,Architectural Semantics and Expressive Ontology Alignment in Model-Driven Information Systems,2025,article
+openalex,https://openalex.org/W4411133059,10.3389/fbuil.2025.1624950,Correction: Semantic and ontology-based analysis of regulatory documents for construction industry digitalization,2025,erratum
+arxiv,2612.10226,10.48550/arxiv.2612.10226,"OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",2026,preprint
+arxiv,2610.23317,10.48550/arxiv.2610.23317,AgentOnto: Ontology-Guided LLM Agents for Enterprise Data Analytics,2026,preprint
+arxiv,2612.40776,10.48550/arxiv.2612.40776,The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect,2026,preprint
+arxiv,2412.20331,10.48550/arxiv.2412.20331,Mind the Data Gap: Bridging LLMs to Enterprise Data Integration,2024,preprint
+arxiv,2609.27257,10.48550/arxiv.2609.27257,UniDataAgent: An Ontology-Grounded Agent for Enterprise Question-to-Report Automation,2026,preprint
+arxiv,2602.01276,10.48550/arxiv.2602.01276,LLM-Driven Ontology Construction for Enterprise Knowledge Graphs,2026,preprint
+arxiv,2612.41280,10.48550/arxiv.2612.41280,Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era,2026,preprint
+arxiv,2608.26157,10.48550/arxiv.2608.26157,GROUND: Reducing Hallucinations in LLM-Based Enterprise Analytics Through Governed Semantic Definitions,2026,preprint
+arxiv,2609.10430,10.48550/arxiv.2609.10430,Glyph: A Multi-Strategy Agentic System for Column Description and Sensitivity-Ontology Tagging of Enterprise Data Catalogs,2026,preprint
+arxiv,2612.11450,10.48550/arxiv.2612.11450,Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations,2026,preprint
