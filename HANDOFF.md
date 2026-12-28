@@ -1,10 +1,10 @@
 # Handoff
 
-**Last change:** December 28, 2026, 10:01 New York time. Update this page in the same commit as the work.
+**Last change:** December 28, 2026, 15:46 New York time. Update this page in the same commit as the work.
 
 ## Where we are
 
-**On hold.** On December 28 at 01:24 the owner wrote that the research decisions remain questionable and will be reviewed again the next day. Until that review, treat every decision as open to change, and start nothing.
+**On hold.** On December 28 at 01:24 the owner wrote that the research decisions remain questionable and will be reviewed again the next day. Until that review, treat every decision as open to change, and start nothing. On December 28 at 15:43 the owner began the review and confirmed: plans are drafted and pushed, nothing moves forward.
 
 The goal and the plan are approved, **not started**. All ten checkpoints are written and proposed; none is approved or started. No AI model has been called by the test, no framework has been started, and $0 has been spent.
 
