@@ -18,3 +18,4 @@ Who decided what, newest at the end. New York time. Only add, never edit. "Owner
 | 2026-12-28 15:56 | Owner | "Prepare all research projects for handoff I will hand off and review on another agents" |
 | 2026-12-28 15:59 | Owner | "Keep one repo per research no separate private repo". "Use hugging face for private database or models" |
 | 2026-12-28 16:08 | Agent | This repository becomes the only source. The private copy it was built from is closed and archived in the private storage. A `main` branch waits for the owner: a yes was reported from another chat without the question it answered |
+| 2026-12-28 16:14 | Owner | `main` becomes the branch with the current version, and the default: "Yes, all four", then "For review-ontology, you'd then make main the default in GitHub's settings. Can u do this" |

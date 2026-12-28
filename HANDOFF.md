@@ -1,6 +1,6 @@
 # Handoff
 
-**Last change:** December 28, 2026, 16:12 New York time. Update this page in the same commit as the work.
+**Last change:** December 28, 2026, 16:15 New York time. Update this page in the same commit as the work.
 
 ## Where we are
 
@@ -35,7 +35,6 @@ A yes to the checkpoints and the stop rule was reported from another chat, but t
 | The word to start | Checkpoints 1 to 3 first. They cost about $6. "Start" alone does not approve the pages, so ask for both in one sentence |
 | One more stop rule in the goal: stop and ask before the $125 main test if the smallest gap we can prove on all 200 questions is above 13 points. Reasons in [checkpoints/README.md](checkpoints/README.md) | Yes. It costs nothing |
 | Side test on ontologies, about $47 | Decide after checkpoint 5 |
-| A `main` branch as the default. Today `project` is the only and default branch | Yes, so that all research repositories look alike |
 | Strike sample questions that no business would ask. They lie in the private storage; its README shows where | Before the real questions are written |
 
 ## Traps
@@ -65,7 +64,7 @@ Nothing. The hourly check ended on December 28, 2026, at 10 AM New York time and
 
 | Name | For | State |
 |---|---|---|
-| GitHub `BrandeisPatrick/review-ontology`, branch `project` | This repository, public | Works |
+| GitHub `BrandeisPatrick/review-ontology`, branch `main` | This repository, public | Works |
 | Hugging Face data set `BrandeisPatrick/review-ontology-private` | The private storage: everything that must not be public | Works, only the owner can open it. The new agent needs an environment in which the owner has connected Hugging Face |
 | GitHub `BrandeisPatrick/manuscripts` | The finished report, after the owner's yes to the text | Not used yet |
 | Claude API key for this project. Its name stands in `LOG.md` in the private storage | Building and answering | Seems to be set, not tested |
@@ -73,6 +72,8 @@ Nothing. The hourly check ended on December 28, 2026, at 10 AM New York time and
 | Spending limits in both AI accounts | Second lock on the budget | The owner sets them |
 
 **Keep it clean.** Drafts, duplicates and notes that no page needs leave the repository. Logs and old goals stay.
+
+**Branch.** Work on `main`. The older branch `project` has the same content. Until the owner has made `main` the default in GitHub's settings, push every change to both: `git push origin main main:project`. After that, leave `project` alone.
 
 **One repository.** This repository is the only source since December 28, 2026. Private files go to the private storage, never here. Before every push, run the privacy check that lies there, with this folder as its argument: `python3 tools/privacy_check.py <folder of this repository>`. It must say "clean". Without access to the private storage you can still improve pages here; read each change for private content and say so in the commit message.
 
