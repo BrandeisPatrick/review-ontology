@@ -29,6 +29,8 @@
 | Decision | Our advice |
 |---|---|
 | When to start | The practice round first, at most $50. It shows the real prices |
+| Ten checkpoints for this test ([plan/CHECKPOINTS.md](plan/CHECKPOINTS.md)), a **proposal** | Yes. It puts cheap checks first and stays inside the budget |
+| One more stop rule in the goal: ask before the main test if the smallest gap we can prove is above 13 points | Yes. Only the owner can add it |
 | Side test on ontologies, about $47 | Decide after the practice round |
 | Which sample questions no business would ask | Strike them before the real questions are written |
 
@@ -62,3 +64,4 @@ Also needed from the owner before or soon after the start: `DEEPSEEK_API_KEY` wi
 | December 28, 00:41 | New plan backed by both critics and brought to the owner |
 | December 28, 00:45 | The owner asked for instructions, design and progress in the repository, and for nothing to be launched |
 | December 28, 00:51 | The owner approved the plan with the AI agent extra, to be recorded but not started. Goal locked |
+| December 28, 01:00 | The owner asked for real research checkpoints, defined case by case. A proposal was written and reviewed; the goal was not touched |

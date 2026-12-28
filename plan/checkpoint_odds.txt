@@ -1,0 +1,44 @@
+CHANCE, IF THE TRUTH IS ...
+2 One needed record missing: still right by luck in 2 or 3 of 3 tries                luck 1 in 2: 50%  luck 1 in 3: 26%  luck 1 in 20: 1%
+2 Hard matches wrong in x% of cases: the 20 checked by hand show at least one        2%: 33%  5%: 64%  10%: 88%  14%: 95%
+3 Handed the right records, 60 questions, 51 right needed: passes                    80%: 21%  85%: 59%  90%: 93%  95%: 100%
+3 One opponent over 90% (55 of 60): stop rule fires                                  80%: 1%  85%: 10%  90%: 44%  95%: 92%
+3 Search and database both at x%: stop rule fires for at least one (if independent)  80%: 2%  85%: 18%  90%: 68%
+3 Room on 24 linked practice questions: 95% range is plus or minus 19 points
+4 Mini company, 15 of 20 new linked questions needed: passes                         50%: 2%  60%: 13%  70%: 42%  80%: 80%  90%: 99%  95%: 100%
+4 Mini company, 8 of 10 one-record questions needed: passes                          50%: 5%  70%: 38%  90%: 93%  95%: 99%
+5 Smallest provable gap on all 200 -> a true gain of 10 / 15 points shows as "better"
+     6.8 points: 90% / 100%
+     9.6 points: 55% / 94%
+    10.0 points: 50% / 91%
+    12.7 points: 28% / 69%
+    13.0 points: 27% / 66%
+7 Graph step on or off, 95 questions, good noise: "the graph helps"                  true 0: 2%  true 5: 29%  true 10: 80%  true 15: 99%  true 20: 100%
+7 Graph step on or off, 95 questions, middle noise: "the graph helps"                true 0: 2%  true 5: 18%  true 10: 55%  true 15: 88%  true 20: 99%
+7 Graph step on or off, 95 questions, bad noise: "the graph helps"                   true 0: 2%  true 5: 12%  true 10: 36%  true 15: 67%  true 20: 89%
+7 Graph step on or off, 200 questions, good noise: "the graph helps"                 true 0: 2%  true 5: 50%  true 10: 98%  true 15: 100%  true 20: 100%
+7 Graph step on or off, 200 questions, middle noise: "the graph helps"               true 0: 2%  true 5: 32%  true 10: 85%  true 15: 99%  true 20: 100%
+7 Graph step on or off, 200 questions, bad noise: "the graph helps"                  true 0: 2%  true 5: 21%  true 10: 64%  true 15: 93%  true 20: 100%
+
+US$, low / middle / high (own calls only, no reserve)
+1 Screening of the search                                                        0.6 /   0.6 /   0.6
+2 Questions with a record missing or none (new)                                  0.6 /   0.9 /   1.8
+3 Opponents: tuning and practice answers                                         2.0 /   4.3 /  10.3
+1 to 3 together                                                                  3.2 /   5.7 /  12.6
+4 Mini company (new) and start check                                             1.5 /   3.7 /   7.0
+5 Rest of the practice round                                                    13.0 /  32.9 /  61.9
+1 to 5 together (limit 50)                                                      17.6 /  42.4 /  81.6
+   the same with 15% reserve                                                    20.2 /  48.7 /  93.9
+   the same after the practice cut (5 tuning tries, one ask)                    14.9 /  36.6 /  72.2
+6 Main test                                                                     55.1 / 125.3 / 227.8
+8 Second maker and e-mails                                                      10.4 /  23.6 /  45.3
+1 to 8 without 7                                                                83.0 / 191.3 / 354.7
+   the same with 15% reserve                                                    95.5 / 220.0 / 407.9
+9 AI agent extra, own budget                                                     8.3 /  13.5 /  36.0
+7 Only if a graph wins: graph step on and off, 3 tries each
+    GraphRAG     95 questions   0.7 /   1.1 /   2.2   200 questions   1.4 /   2.4 /   4.7
+    HippoRAG 2   95 questions   0.6 /   1.1 /   2.4   200 questions   1.2 /   2.2 /   5.1
+    LinearRAG    95 questions   0.4 /   0.7 /   1.6   200 questions   0.8 /   1.5 /   3.3
+    Wikontic     95 questions   2.4 /   6.2 /   7.3   200 questions   5.0 /  13.1 /  15.3
+    Lightfoot    95 questions   0.4 /   0.7 /   1.6   200 questions   0.9 /   1.5 /   3.3
+    Ours         95 questions   0.4 /   0.7 /   1.6   200 questions   0.8 /   1.5 /   3.3

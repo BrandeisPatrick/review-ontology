@@ -13,6 +13,7 @@ A search for frameworks that turn business records into a knowledge graph, and a
 | Read the approved goal and rules | [GOAL.md](GOAL.md) |
 | Read the plan | [plan/PLAN.md](plan/PLAN.md), page one first |
 | Build the test | [plan/DESIGN.md](plan/DESIGN.md) and [plan/scoring.md](plan/scoring.md) |
+| See the proposed checkpoints (not yet approved) | [plan/CHECKPOINTS.md](plan/CHECKPOINTS.md) |
 
 ## Folders
 
