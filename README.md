@@ -1,16 +1,17 @@
-# Which ontology should you use for messy business data?
+# Which knowledge graph framework is worth it for messy business data?
 
-A systematic review of ready-made business ontologies, and a side-by-side test on messy public data. Written for business readers.
+A search for frameworks that turn business records into a knowledge graph, and a side-by-side test of five of them against plain search and a normal database. Written for business readers.
 
-**Status, December 27, 2026:** plan proposed, not yet approved. No test has been run.
+**Status, December 28, 2026:** plan proposed, not yet approved. No test has been run. The project began as a review of ready-made ontologies; those notes are kept.
 
 | Folder | What it holds |
 |---|---|
-| `plan/` | The proposed plan, goal and verdict rules, with the budget and odds calculations |
-| `notes/` | Reading notes on closest work, ontologies, data, cost and tools |
+| `plan/` | The proposed plan and goal, with the budget and odds calculations |
+| `notes/v2/` | Reading notes for this plan: frameworks, comparisons, hops and consistency, data, agent behaviour |
+| `notes/` | Earlier notes on ontologies, data, cost and tools |
 | `licences/` | Licence of each ontology and data set we looked at |
-| `search/` | Search strings, code and trial search results |
-| `scripts/` | Code that counted the ontologies and measured how messy the data is |
+| `search/` | Search strings, code and trial search results of the first plan |
+| `scripts/` | Code that builds the draft set of records and measures how messy the data is |
 
 **Kept private for now:** the test questions and answers, ratings, reviews of the plan and the work log. Some notes mention these files. Records found only through Semantic Scholar are left out of the search tables, because we have not confirmed that they may be shared.
 

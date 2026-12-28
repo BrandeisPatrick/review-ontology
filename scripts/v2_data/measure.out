@@ -1,0 +1,100 @@
+ledger accounts-years left out because the name may be a private person: 718 names
+
+EVERYTHING: docs 13321, chars 11601624, tokens 2996741
+   register        docs  1921 chars   1009991 tokens   280369 per doc 145
+   notice_cf       docs   388 chars    440103 tokens   106185 per doc 273
+   notice_fts      docs   358 chars   1033893 tokens   229062 per doc 639
+   company         docs   839 chars    306918 tokens    87274 per doc 104
+   slavery         docs   147 chars    235086 tokens    50904 per doc 346
+   slavery_sister  docs   831 chars   1421810 tokens   307947 per doc 370
+   ownership       docs    41 chars      3654 tokens      862 per doc 21
+   payrep          docs  3209 chars   4831562 tokens  1119580 per doc 348
+   ledger          docs  5587 chars   2318607 tokens   814558 per doc 145
+
+SIZE S: docs 1242, chars 1025225, tokens 271634
+   register        docs   220 chars    124530 tokens    34570 per doc 157
+   notice_cf       docs    64 chars     72448 tokens    20225 per doc 316
+   notice_fts      docs    51 chars     90429 tokens    21644 per doc 424
+   company         docs   230 chars     93547 tokens    26783 per doc 116
+   slavery         docs   108 chars    193007 tokens    41484 per doc 384
+   ownership       docs    30 chars      2675 tokens      632 per doc 21
+   payrep          docs   138 chars    261684 tokens    60539 per doc 438
+   ledger          docs   401 chars    186905 tokens    65757 per doc 163
+   companies by number of parts {1: 61, 2: 30, 3: 78, 4: 79, 5: 38, 6: 5} in 2+ 230 in 3+ 200
+      1a contract field (4 fields)                                                questions   852 separate starting firms/groups 213
+      1b payment report field (3 fields)                                          questions   414 separate starting firms/groups 138
+      2a contract -> paid in a year                                               questions   176 separate starting firms/groups 52
+      2b notice winner -> company record field (formed, status, earlier name)     questions   167 separate starting firms/groups 55
+      3a notice winner -> register contract -> paid                               questions    53 separate starting firms/groups 17
+      3b contract or notice -> supplier parent -> other firms with that parent    questions     4 separate starting firms/groups 1
+      4a contract or notice -> parent -> sister firm -> paid                      questions    12 separate starting firms/groups 1
+      4b contract or notice -> parent -> sister firm -> payment report            questions    12 separate starting firms/groups 1
+      extra 3c contract or notice -> firm -> parent named / late share compared   questions    13 separate starting firms/groups 9
+      extra 4c parent -> all daughter firms we paid -> sum paid                   questions    12 separate starting firms/groups 4
+      3d register group -> suppliers -> payment reports -> compare (3 fields)     questions    66 separate starting firms/groups 22
+      4d register group -> suppliers -> payment reports -> worst payer -> paid in a year questions   162 separate starting firms/groups 18
+      3e register group -> suppliers -> company records -> oldest/newest firm -> paid questions   270 separate starting firms/groups 45
+      3f notice under another name -> company record -> register or payments under present name questions     9 separate starting firms/groups 6
+      4e notice winner -> company record -> register contract (any loaded quarter) -> paid in a year questions    56 separate starting firms/groups 18
+      3g notice winner -> payment report, and paid in the same period             questions    51 separate starting firms/groups 13
+
+SIZE M: docs 3358, chars 3408924, tokens 834571
+   register        docs   453 chars    250805 tokens    69668 per doc 153
+   notice_cf       docs   388 chars    440103 tokens   106185 per doc 273
+   notice_fts      docs   161 chars    259967 tokens    56679 per doc 352
+   company         docs   366 chars    146671 tokens    41910 per doc 114
+   slavery         docs   147 chars    235086 tokens    50904 per doc 346
+   slavery_sister  docs   641 chars    985062 tokens   213599 per doc 333
+   ownership       docs    39 chars      3474 tokens      822 per doc 21
+   payrep          docs   449 chars    764121 tokens   179347 per doc 399
+   ledger          docs   714 chars    323635 tokens   115457 per doc 161
+   companies by number of parts {1: 725, 2: 12, 3: 209, 4: 92, 5: 44, 6: 10} in 2+ 367 in 3+ 355
+      1a contract field (4 fields)                                                questions   852 separate starting firms/groups 213
+      1b payment report field (3 fields)                                          questions  1347 separate starting firms/groups 229
+      2a contract -> paid in a year                                               questions   176 separate starting firms/groups 52
+      2b notice winner -> company record field (formed, status, earlier name)     questions   330 separate starting firms/groups 99
+      3a notice winner -> register contract -> paid                               questions    88 separate starting firms/groups 24
+      3b contract or notice -> supplier parent -> other firms with that parent    questions    22 separate starting firms/groups 13
+      4a contract or notice -> parent -> sister firm -> paid                      questions    26 separate starting firms/groups 3
+      4b contract or notice -> parent -> sister firm -> payment report            questions    27 separate starting firms/groups 3
+      extra 3c contract or notice -> firm -> parent named / late share compared   questions    26 separate starting firms/groups 17
+      extra 4c parent -> all daughter firms we paid -> sum paid                   questions    21 separate starting firms/groups 7
+      3d register group -> suppliers -> payment reports -> compare (3 fields)     questions   117 separate starting firms/groups 37
+      4d register group -> suppliers -> payment reports -> worst payer -> paid in a year questions   297 separate starting firms/groups 32
+      3e register group -> suppliers -> company records -> oldest/newest firm -> paid questions   534 separate starting firms/groups 84
+      3f notice under another name -> company record -> register or payments under present name questions    17 separate starting firms/groups 13
+      4e notice winner -> company record -> register contract (any loaded quarter) -> paid in a year questions   109 separate starting firms/groups 31
+      3g notice winner -> payment report, and paid in the same period             questions   111 separate starting firms/groups 25
+
+SIZE L: docs 11745, chars 9283972, tokens 2462435
+   register        docs  1921 chars   1009991 tokens   280369 per doc 145
+   notice_cf       docs   388 chars    440103 tokens   106185 per doc 273
+   notice_fts      docs   358 chars   1033893 tokens   229062 per doc 639
+   company         docs   839 chars    306918 tokens    87274 per doc 104
+   slavery         docs   147 chars    235086 tokens    50904 per doc 346
+   slavery_sister  docs   831 chars   1421810 tokens   307947 per doc 370
+   ownership       docs    41 chars      3654 tokens      862 per doc 21
+   payrep          docs  1633 chars   2513910 tokens   585274 per doc 358
+   ledger          docs  5587 chars   2318607 tokens   814558 per doc 145
+   companies by number of parts {1: 807, 2: 472, 3: 206, 4: 105, 5: 44, 6: 13} in 2+ 840 in 3+ 368
+      1a contract field (4 fields)                                                questions   852 separate starting firms/groups 213
+      1b payment report field (3 fields)                                          questions  4899 separate starting firms/groups 229
+      2a contract -> paid in a year                                               questions   176 separate starting firms/groups 52
+      2b notice winner -> company record field (formed, status, earlier name)     questions   402 separate starting firms/groups 124
+      3a notice winner -> register contract -> paid                               questions    88 separate starting firms/groups 24
+      3b contract or notice -> supplier parent -> other firms with that parent    questions    22 separate starting firms/groups 13
+      4a contract or notice -> parent -> sister firm -> paid                      questions    29 separate starting firms/groups 4
+      4b contract or notice -> parent -> sister firm -> payment report            questions    30 separate starting firms/groups 4
+      extra 3c contract or notice -> firm -> parent named / late share compared   questions    26 separate starting firms/groups 17
+      extra 4c parent -> all daughter firms we paid -> sum paid                   questions    21 separate starting firms/groups 7
+      3d register group -> suppliers -> payment reports -> compare (3 fields)     questions   495 separate starting firms/groups 98
+      4d register group -> suppliers -> payment reports -> worst payer -> paid in a year questions  1233 separate starting firms/groups 88
+      3e register group -> suppliers -> company records -> oldest/newest firm -> paid questions  2040 separate starting firms/groups 236
+      3f notice under another name -> company record -> register or payments under present name questions    19 separate starting firms/groups 13
+      4e notice winner -> company record -> register contract (any loaded quarter) -> paid in a year questions   158 separate starting firms/groups 46
+      3g notice winner -> payment report, and paid in the same period             questions   111 separate starting firms/groups 25
+
+upper bound if a person checks close names (same name after dropping Ltd etc.): register&ledger 175 notice&ledger 127 notice&register 102 all three 72
+
+records whose text still shows the hidden number 0
+texts with an e-mail left 4

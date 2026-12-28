@@ -22,40 +22,39 @@ page_one = "".join(
 
 # ---------------------------------------------------------------- pictures
 DESIGN = """<figure class="flow"><figcaption>How the test works (illustration)</figcaption>
-<div class="step data"><b>Messy business data</b><span>payments, contracts, companies, orders</span></div>
+<div class="step data"><b>2,717 messy records</b><span>contracts, notices, payments, company files</span></div>
 <div class="arrow"></div>
-<div class="step"><b>One cleaning step, the same for all</b><span>raw tables skip it</span></div>
+<div class="arms"><i>GraphRAG</i><i>HippoRAG 2</i><i>LinearRAG</i><i>Wikontic</i><i>Lightfoot</i><i class="own">Our own</i><i class="base">Plain search</i><i class="base">Database</i></div>
 <div class="arrow"></div>
-<div class="arms"><i class="base">Raw tables</i><i class="base">Clean tables, no ontology</i><i class="base">Small home-made</i><i>schema.org</i><i>gist</i><i>FIBO</i><i>ePO (public purchasing only)</i></div>
+<div class="step"><b>The same 200 hidden questions</b><span>graphs built 3 times (Wikontic probably once), asked 3 times</span></div>
 <div class="arrow"></div>
-<div class="step"><b>The same 264 questions</b><span>answers fixed before any run</span></div>
+<div class="step"><b>Right answers, cost, hops, consistency</b><span>counted by a program</span></div>
 <div class="arrow"></div>
-<div class="step result"><b>Right answers, cost, upkeep</b><span>pick one, hardly matters, not worth it, or cannot tell</span></div>
+<div class="step result"><b>One verdict each</b><span>better, worse, no big gain, or cannot tell</span></div>
 </figure>"""
 
-HC = [("HC-One Ltd", 301753), ("HC-One Limited", 231584), ("HC-One Ltd (Kings Park)", 223786), ("HC-One No.1 Ltd", 198529),
-      ("HC-One Ltd (Acorn Hollow)", 117467), ("HC-One Ltd (Avalon Park)", 70848), ("Meridian Healthcare Ltd", 69120),
-      ("HC-One Ltd (Newlands)", 64184), ("HC-ONE NO.1 LIMITED", 51201), ("HC-One Ltd (Averill House)", 7730), ("HC-ONE Ltd (Callands)", 6200)]
-assert sum(v for _, v in HC) == 1342402
-hc = "".join(f'<div class="bar" title="{html.escape(n)}: £{v:,}"><span>{html.escape(n)}</span><div><u style="width:{100*v/HC[0][1]:.1f}%"></u><em>£{v:,}</em></div></div>' for n, v in HC)
-HCONE = f"""<figure><figcaption><b>One supplier, eleven names, £1.34 million.</b> The largest single name shows only £301,753. Real lines from Trafford Council's payments, April 2024 to November 2026; a person still has to confirm that all eleven belong together. Such hard cases stay out of the test, because a program cannot prove the answer.</figcaption>{hc}</figure>"""
-
-F = [("Records found", 3343, "3,343"), ("After removing duplicates", 2196, "2,196"), ("Direct studies expected before full reading", 190, "about 190"),
-     ("Kept after full reading", 100, "40 to 160 (a guess)")]
-FUNNEL = '<figure><figcaption><b>From search to evidence.</b> The first two bars are counted; the last two are expected.</figcaption>' + "".join(
-    f'<div class="bar{" soft" if i > 1 else ""}" title="{n}: {t}"><span>{n}</span><div><u style="width:{100*v/3343:.1f}%"></u><em>{t}</em></div></div>' for i, (n, v, t) in enumerate(F)) + "</figure>"
-
-V = [("X is ahead", 3.4, 16.6, 10), ("Hardly matters", -4.5, 6.5, 1), ("Cannot tell", -1.1, 12.1, 5.5)]
-pos = lambda x: 100 * (x + 20) / 40
-VERDICT = '<figure class="ruler"><figcaption><b>How a gap between two ontologies becomes a verdict.</b> Made-up examples. Dot: best estimate. Line: range where the true gap very probably lies. Shaded: inside 10 points.</figcaption>' + "".join(
-    f'<div class="rule" title="{n}: {m} points, range {a} to {b}"><span>{n}</span><div><s></s><q></q><u style="left:{pos(a):.1f}%;width:{pos(b)-pos(a):.1f}%"></u><b style="left:{pos(m):.1f}%"></b></div></div>' for n, a, b, m in V) + \
-    '<div class="rule axis"><span></span><div><em style="left:25%">10 behind</em><em style="left:50%">0</em><em style="left:75%">10 ahead</em></div></div></figure>'
-FIGS = {"hcone": HCONE, "funnel": FUNNEL, "verdict": VERDICT}
+bars = lambda rows, top: "".join(
+    f'<div class="bar{" soft" if soft else ""}" title="{html.escape(n)}: {t}"><span>{html.escape(n)}</span><div><u style="width:{100*v/top:.1f}%"></u><em>{t}</em></div></div>' for n, v, t, soft in rows)
+B = [("Keyword search", 74.7, 0), ("HippoRAG 2 (graph)", 66.2, 1), ("Meaning search", 58.1, 0), ("LightRAG (graph)", 48.0, 1), ("LinearRAG (graph)", 46.2, 1), ("GraphRAG (graph)", 45.9, 1)]
+BM25 = '<figure><figcaption><b>Keyword search beat every graph in the July 2026 test.</b> Score out of 100, one run each, on 1,144 made-up company documents. Paler bars are graphs. An AI agent that reads files did a little better (77.4) but used 39 times more text per question.</figcaption>' + bars([(n, v, f"{v:.1f}", g) for n, v, g in B], 74.7) + "</figure>"
+F = [("Records found", 977, "977", 0), ("Titles read", 312, "312", 0), ("Frameworks kept", 87, "87", 0), ("Tested", 5, "5", 0)]
+FUNNEL = '<figure><figcaption><b>From search to five.</b> Counted on December 27, 2026. The search is not finished yet.</figcaption>' + bars(F, 977) + "</figure>"
+HOP = """<figure class="hop"><figcaption><b>One firm, three spellings in three public sources.</b> Question: what did we pay the supplier of our tax software contract? The names are real; the two graphs are drawn as an illustration.</figcaption>
+<p>Good graph: found in 1 hop</p>
+<div class="path"><i>Contract: Making Tax Digital Software</i><b>1 hop</b><i>One firm: PWC = Price Waterhouse Coopers Llp = PriceWaterhouseCoopers LLP</i><b class="read">read</b><i>Its payments</i></div>
+<p>Broken graph: never found</p>
+<div class="path"><i>Contract: Making Tax Digital Software</i><b>1 hop</b><i>PWC</i><b class="cut">no link</b><i>PriceWaterhouseCoopers LLP and its payments</i></div></figure>"""
+V = [("Better", 2.5, 21.5, 12), ("No big gain", -4.5, 6.5, 1), ("Cannot tell", -1.1, 12.1, 5.5), ("Worse", -21.5, -2.5, -12)]
+pos = lambda x: 100 * (x + 23) / 46
+VERDICT = '<figure class="ruler"><figcaption><b>How a gap to plain search becomes a verdict.</b> Made-up examples. Dot: best estimate. Line: range where the true gap very probably lies. Shaded: inside 10 points.</figcaption>' + "".join(
+    f'<div class="rule" title="{n}: {m} points, range {a} to {b}"><span>{n}</span><div><s style="left:{pos(-10):.1f}%;width:{pos(10)-pos(-10):.1f}%"></s><q style="left:{pos(0):.1f}%"></q><u style="left:{pos(a):.1f}%;width:{pos(b)-pos(a):.1f}%"></u><b style="left:{pos(m):.1f}%"></b></div></div>' for n, a, b, m in V) + \
+    f'<div class="rule axis"><span></span><div><em style="left:{pos(-10):.1f}%">10 behind</em><em style="left:{pos(0):.1f}%">0</em><em style="left:{pos(10):.1f}%">10 ahead</em></div></div></figure>'
+FIGS = {"bm25": BM25, "funnel": FUNNEL, "hop": HOP, "verdict": VERDICT}
 
 # ---------------------------------------------------------------- the long part
 secs = re.split(r"^# ", rest, flags=re.M)[1:]
 nav, body = [], []
-NAV = ["What is known", "Search plan", "The test", "Judge the questions", "Cost and time", "The report", "Alternatives", "Risks", "Not checked", "The critics"]
+NAV = ["What is known", "The five", "The test", "Our own", "AI agents", "Cost and time", "The report", "What changed", "Risks", "Not checked", "The critics"] + (["Judge the questions", "Scoring sheet"] if len(secs) == 13 else [])
 assert len(NAV) == len(secs)
 for i, s in enumerate(secs):
     head, text = s.split("\n", 1)
@@ -107,6 +106,11 @@ figcaption{margin-bottom:14px;max-width:70ch}
 .arms{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:6px}
 .arms i{font-style:normal;font-weight:600;font-size:14.5px;line-height:1.25;padding:10px 8px;border-radius:6px;background:var(--blue);color:light-dark(#fff,#070f26);display:grid;place-items:center;text-align:center}
 .arms .base{background:none;color:var(--ink);border:2px solid var(--blue)}
+.arms .own{background:var(--hot);color:light-dark(#fff,#1c0310)}
+.hop p{margin:14px 0 6px;font-weight:700}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.path i{font-style:normal;background:var(--bg);border:2px solid var(--blue);border-radius:8px;padding:9px 12px;font-size:15px;line-height:1.3;flex:1 1 215px}
+.path b{font-size:14.5px;color:var(--mute);flex:none}.path .cut{color:var(--hot)}
 .bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 14px;align-items:center;padding:4px 0}
 .bar>span{font-size:15px;line-height:1.25}
 .bar>div{display:flex;align-items:center;gap:8px;padding-right:9em}
@@ -138,17 +142,17 @@ th{font-weight:700;border-bottom:2px solid var(--ink)}
 td:first-child{font-weight:600}
 code{overflow-wrap:anywhere;font-size:.92em}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,1fr)}.bar>div{padding-right:9.5em}.rule{grid-template-columns:6.4em minmax(0,1fr);gap:8px}.rule>span{font-size:14.5px}
+@media(max-width:600px){.path{flex-direction:column;align-items:stretch}.path i{flex:none}.path b{text-align:center}.row{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,1fr)}.bar>div{padding-right:9.5em}.rule{grid-template-columns:6.4em minmax(0,1fr);gap:8px}.rule>span{font-size:14.5px}
 table{font-size:15px}.stack thead{display:none}.stack tr{display:block;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--mute)}.stack td:empty{display:none}}
 """
 LABEL = """{for(const t of document.querySelectorAll('.stack')){const h=[...t.rows[0].cells].map(c=>c.textContent);for(const r of [...t.rows].slice(1))[...r.cells].forEach((c,i)=>c.dataset.l=h[i]||'')}}"""
 doc = f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Ontology review plan</title>
-<meta name="claude:search" content="A research plan for a business review of knowledge graph ontologies and a side-by-side test on messy data. Opens with eight short headings for a decision, then shows the test design, search counts, data, rules, budget, risks and gaps. Dark blue title band, white page, simple bars. Also known as a research proposal or project brief.">
+<html lang="en"><head><meta charset="utf-8"><title>Knowledge graph framework plan</title>
+<meta name="claude:search" content="A research plan for a business comparison of five knowledge graph frameworks on messy real records. Opens with eight short headings for a decision, then shows the five frameworks, test design, measures, rules, budget, risks and gaps. Dark blue title band, white page, simple bars. Also known as a research proposal or project brief.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600;700&display=swap">
 <style>{CSS}</style></head><body>
-<header class="band"><div class="wrap"><h1>{html.escape(title)}</h1><p>Plan for your decision. December 27, 2026. Nothing has been run or spent. An ontology is an agreed list of things and relations (customer, contract, "belongs to"). A knowledge graph stores business facts using such a list.</p></div></header>
+<header class="band"><div class="wrap"><h1>{html.escape(title)}</h1><p>Plan for your decision. December 28, 2026. Nothing has been run or spent. A knowledge graph stores facts as linked things, such as contract, supplier and payment. A framework is a ready-made way to build one from your records and answer questions from it.</p></div></header>
 <main><div class="band"><div class="wrap first"><dl>{page_one}</dl>{DESIGN}</div></div>
 <nav aria-label="Sections"><div class="scroll">{"".join(nav)}</div></nav>
 <div class="band"><div class="wrap">{"".join(body)}</div></div></main>

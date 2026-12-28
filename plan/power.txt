@@ -1,0 +1,89 @@
+                                                                            good  middle     bad
+
+ALL 200 hidden questions
+95% range of one gap, points +/-                                            4.9     6.9     9.1 
+smallest measured gap that counts as better                                 6.8     9.6    12.7 
+truly 5 better -> 'better'                                                   23%     10%      5%
+truly 7 better -> 'better'                                                   53%     23%     11%
+truly 10 better -> 'better'                                                  90%     55%     28%
+truly 15 better -> 'better'                                                 100%     94%     69%
+truly 20 better -> 'better'                                                 100%    100%     94%
+truly 0 better -> 'no big gain'                                              97%     88%     69%
+truly 5 better -> 'no big gain'                                              50%     41%     28%
+truly 7 better -> 'no big gain'                                              22%     21%     16%
+truly 10 better -> 'no big gain'                                              2%      5%      5%
+truly 8 behind -> 'worse'                                                    68%     33%     16%
+truly 15 behind -> 'worse'                                                  100%     94%     69%
+truly 20 behind -> 'worse'                                                  100%    100%     94%
+truly equal -> wrongly 'better'                                               0%      0%      0%
+all five truly equal to search -> all five 'no big gain'                     90%     66%     34%
+one framework truly 10 ahead of the other four -> 'pick it'                  73%     24%      6%
+all five truly equal to each other -> 'choice hardly matters'                73%     25%      1%
+
+95 LINKED questions (two to four records)
+95% range of one gap, points +/-                                            7.1     9.7    12.8 
+smallest measured gap that counts as better                                 9.8    13.5    17.7 
+truly 5 better -> 'better'                                                    9%      4%      3%
+truly 7 better -> 'better'                                                   22%     10%      5%
+truly 10 better -> 'better'                                                  52%     24%     12%
+truly 15 better -> 'better'                                                  93%     62%     34%
+truly 20 better -> 'better'                                                 100%     90%     64%
+truly 0 better -> 'no big gain'                                              87%     64%     45%
+truly 5 better -> 'no big gain'                                              40%     26%     19%
+truly 7 better -> 'no big gain'                                              21%     15%     12%
+truly 10 better -> 'no big gain'                                              5%      5%      5%
+truly 8 behind -> 'worse'                                                    31%     13%      7%
+truly 15 behind -> 'worse'                                                   93%     62%     34%
+truly 20 behind -> 'worse'                                                  100%     91%     64%
+truly equal -> wrongly 'better'                                               0%      0%      0%
+all five truly equal to search -> all five 'no big gain'                     63%     29%     12%
+one framework truly 10 ahead of the other four -> 'pick it'                  22%      4%      1%
+all five truly equal to each other -> 'choice hardly matters'                21%      0%      0%
+
+if only 150 hidden questions can be proven
+95% range of one gap, points +/-                                            5.7     7.8    10.4 
+smallest measured gap that counts as better                                 7.8    10.9    14.4 
+truly 5 better -> 'better'                                                   16%      7%      4%
+truly 7 better -> 'better'                                                   39%     17%      8%
+truly 10 better -> 'better'                                                  77%     41%     20%
+truly 15 better -> 'better'                                                  99%     85%     55%
+truly 20 better -> 'better'                                                 100%     99%     86%
+truly 0 better -> 'no big gain'                                              96%     80%     59%
+truly 5 better -> 'no big gain'                                              50%     35%     24%
+truly 7 better -> 'no big gain'                                              24%     19%     14%
+truly 10 better -> 'no big gain'                                              4%      5%      5%
+truly 8 behind -> 'worse'                                                    52%     24%     11%
+truly 15 behind -> 'worse'                                                   99%     85%     55%
+truly 20 behind -> 'worse'                                                  100%     99%     86%
+truly equal -> wrongly 'better'                                               0%      0%      0%
+all five truly equal to search -> all five 'no big gain'                     84%     50%     24%
+one framework truly 10 ahead of the other four -> 'pick it'                  50%     13%      3%
+all five truly equal to each other -> 'choice hardly matters'                59%      9%      0%
+
+BOTH SETS TOGETHER (95 linked + 105 other questions)
+truly 20 better on linked, 0 on others -> 'better' on at least one set      100%     91%     65%
+truly 20 better on linked, 0 on others -> 'no big gain' on both               0%      0%      0%
+truly 15 better on linked, 0 on others -> 'better' on at least one set       93%     63%     35%
+truly 15 better on linked, 0 on others -> 'no big gain' on both               0%      0%      1%
+truly 10 better on linked, 0 on others -> 'better' on at least one set       54%     26%     13%
+truly 10 better on linked, 0 on others -> 'no big gain' on both               5%      5%      5%
+truly 0 better on linked, 0 on others -> 'better' on at least one set         1%      1%      1%
+truly 0 better on linked, 0 on others -> 'no big gain' on both               86%     63%     42%
+one framework truly 0 on both sets -> 'do not bother'                        87%     63%     42%
+one framework truly -8 on both sets -> 'do not bother'                      100%     98%     86%
+one framework truly -15 on both sets -> 'do not bother'                     100%    100%     99%
+one framework truly 5 better on both sets -> 'do not bother' (a missed gain)   32%     21%     13%
+one framework truly 7 better on both sets -> 'do not bother' (a missed gain)   12%     10%      7%
+all five truly 0 on both sets -> 'do not bother' for all five                63%     28%     11%
+all five truly -8 on both sets -> 'do not bother' for all five              100%     91%     63%
+all five truly -15 on both sets -> 'do not bother' for all five             100%    100%     95%
+nothing differs -> at least one false 'better' in all 20 comparisons          5%      5%      5%
+ONE BUILD ONLY (Wikontic): truly 10 better on all 200 -> 'better'            86%     44%     20%
+
+DOES THE SECOND MAKER CONFIRM IT? (DeepSeek, 200 questions, one build, one answer each)
+truly 10 better and called 'better' -> confirmed (at least half the gap)     94%     81%     65%
+truly 15 better and called 'better' -> confirmed (at least half the gap)     99%     95%     86%
+truly equal and called 'no big gain' -> confirmed (gap under 5)              96%     89%     82%
+
+AGENT RACE (120 questions, one build)
+smallest measured gap that counts as better                                 8.3    11.9    15.9 

@@ -1,271 +1,288 @@
-# Which ontology should you use for messy business data?
-Plan for a review and a side-by-side test. Written December 27, 2026. **Proposed, not yet approved.** Nothing has been run or spent.
+# Which knowledge graph framework is worth it for messy business records?
 
-An **ontology** is an agreed list of things and relations (customer, contract, "belongs to"). A **knowledge graph** stores business facts using such a list, as linked things instead of separate tables.
+Plan for a review and a side-by-side test. Written December 28, 2026. **Proposed, not yet approved.** Nothing has been run or spent. The sample questions stay private until the test is finished, so that no tested model can have seen them.
 
 # Page one
 
-**Question.** Which ready-made ontologies are worth their cost on messy business data, for which situation, and when should a business not bother?
+**Question.** A knowledge graph is a map of things (firms, contracts, payments) and the links between them. Of five ready-made ways to build one and answer questions from it, which gives the most right answers for the money, and the same answer every time? Does any beat plain search?
 
-**What we do.** Review the business ontologies that pass five written rules. Then test three of them (schema.org, gist, FIBO), plus a purchasing specialist (ePO), against no ontology and a small home-made one.
+**What we do.** Test GraphRAG, HippoRAG 2, LinearRAG, Wikontic and Lightfoot, picked from 87 published ones. They race against plain search (keywords and meaning, no graph) and a normal database. At the end we test a design of our own, where we are not neutral.
 
-**Data.** 264 business questions. Two thirds use real mess: a UK council's 604,646 payments, its contracts, and public company records. One third uses a clean sample company with mess we add.
+**Data.** 2,717 real public records about one UK council's suppliers: mostly short records from tables, plus public tender notices in sentences. 200 hidden test questions; 95 of them need facts from two to four records. 60 more for practice.
 
-**Methods.** Every version gets the same data, model and effort, and is built 5 times. Claude builds and answers; a program scores. DeepSeek, from another maker, repeats the main result. No training.
+**Methods.** Same records, same AI model and same number of tuning tries for all. Each graph is built 3 times (Wikontic, hard to price, probably once) and asked 3 times. Claude, Anthropic's AI model, builds and answers; a program scores. DeepSeek, from another maker, checks the result once.
 
-**Budget.** Hard stop at $250 for paid model calls ($40, $150, $60). We expect about $243; without the stop it could reach $766. Runpod $0. Practice results by 10 AM, December 28. Your time: 2 hours.
+**Budget.** At most $250 for AI calls: $50 for practice, $200 for the rest; about $20 of it as DeepSeek credit. We expect $190 to $215, but it could need up to $400: then we make the cuts listed below, or stop and ask. Your time: about 30 minutes.
 
-**Target.** Learn if a ready-made ontology is worth it, and which one. The choice "hardly matters" if they differ by under 5 right answers in 100, and very probably under 10. Stop if over 2% of our answer key is wrong.
+**Target.** For each one: better than plain search, worse, no big gain, or cannot tell, plus hints on which suits which situation. We can only prove gaps of about 10 right answers in 100 or more. "Cannot tell" is a likely answer, and one clear winner is unlikely.
 
-**Reviewers.** Both AI critics back it. Manager: "Worth paying for", but "a sure winner is unlikely". Engineer: a "fair, affordable test", but ontologies "may help more with vaguer, everyday questions".
 
-**Your call.** Approve the goal, the $250 limit and the "hardly matters" rule, and strike any sample question a business would not ask. Or approve only the first $40. You may also check 20 answers first.
 
 ---
 
 # 1. What is known, and what is still open
 
-| Source | What it shows | What it leaves open |
-|---|---|---|
-| OntologyBench, Dec 2026 (arXiv 2612.10226, university authors) | Human-checked ontologies raised right answers by 8.2 to 13.2 points. AI-built ones changed them by -2.4 to +3.0 points, none clearly different from zero. | Every ontology was written for its own data set. **No ready-made ontology is compared.** No human hours reported. Data licence is non-commercial, so we cite it and do not reuse it. |
-| Insurance benchmark, 2023 (2311.07509) | 16.7% to 54.2% with a graph. | Weak evidence: 43 questions, small clean made-up data, one old model. The graph side knew role codes that the table side did not. All three authors worked for data.world, which sold this kind of product. |
-| Survey of graph building with language models, 2025 (2510.20345) | Describes methods. | No side-by-side numbers, costs or business data. |
-| Review of 174 studies, Oct 2026 (Zenodo 23599268) | Ontologies that guide language models; 130 studies isolate the effect. | Only 7 in finance or business. FIBO in 1 study, schema.org in 6, gist in none. No fields for cost, upkeep or who paid. |
+- **Plain search is a strong opponent.** In a July 2026 test on made-up company files, simple keyword search beat all four graph frameworks (2607.26497). Three of our five were in it and lost by 8 to 29 points on the smallest set of files. The other two, Wikontic and Lightfoot, were not.
 
-**Is it still open? Yes, but narrower than hoped.** We found no study that puts two or more ready-made business ontologies on the same business data with the same model, and none that reports what they cost to set up and keep. We will use the 174-study list with credit and not repeat it.
+<!--fig:bm25-->
 
-**Signs that the choice may hardly matter.** Two complete ontologies differed by about 2 points in one study (2610.23317); how the system used them made 44 points of difference. In a small study plain written rules did as well as an ontology (78.9% against 78.6%). So "do not bother" is a live result, and the test must be able to find it.
+- **The closest study** compared GraphRAG, LinearRAG, HippoRAG 2, Wikontic and others on 2,162 real Samsung shop pages, with 117 questions (2605.27164). Samsung's own mix of two graphs won. One opponent wrote SQL, but there was no keyword search. It averaged five builds and counted cost in word pieces, but we found no result on hops, consistency or money in it.
+- **How big are the gaps?** The better graph frameworks often differ by 0 to 5 right answers in 100; weak ones can fall 20 behind. Two builds from the same text can share only about half of their links.
+- **What we add:** we found no earlier study that compares several graph frameworks on real business records and reports right answers, cost, hops and consistency together. Each part alone has been done. We search again just before the report goes out.
 
-# 2. The review: what "all" means
+# 2. The five frameworks, and how we picked them
 
-"All" = every ontology that passes five written rules: covers a business topic, or is a very general ontology used in business; can be downloaded; states a licence (or is marked "none stated"); was updated in the last three years or is a formal standard; has English documentation. Ontologies you named that fail a rule, such as GoodRelations (last changed 2011), stay in the table and are marked as such. We expect 25 to 40 in the table.
-
-**Search 1, names of ontologies:** registries (Linked Open Vocabularies, OBO Foundry, W3C, OMG, GitHub) plus papers. Trial: 1,802 records, used only to find names.
-
-**Search 2, measured evidence, 2005 to 2026:** OpenAlex, Semantic Scholar, arXiv, DBLP, plus the 174-study list, reference chasing, and a separate table for vendor sources. Six word groups, for example: *(ontology OR "semantic layer") AND ("text-to-SQL" OR "question answering" OR GraphRAG …) AND (enterprise OR business …)* and *ontology AND ("maintenance cost" OR "development effort" OR "return on investment" …)*. The full strings are in the repository.
+We searched arXiv and OpenAlex on December 27: 977 different records, 584 of them from June 2026 or later. We read 312 titles and about 100 abstracts, and kept 87 frameworks. A simple program set the other 665 aside, because their titles do not start with a framework's name. That rule can miss good ones, so we read about 250 of them too, and found no better candidate. The rest follow after your yes. 51 of the 87 first appeared in the last 18 months.
 
 <!--fig:funnel-->
 
-Of 100 records read as a random sample on December 27: 7 direct evidence, 10 side evidence, 6 unclear, 77 out. So we expect about 190 direct studies before full reading (range 90 to 360).
+**The rules:** each builds a graph and answers from it with an AI model; has open code that a business may use; installs here; can work with Claude and with another maker's model; and works differently from the others. We took three from the last 14 months, the best-known name in business, and the strongest graph in the July test.
 
-**In:** uses an ontology, semantic layer or graph with a defined structure; business data or a general study of ontology cost or reuse; reports a measurement; full text available. **Out**, each with a counted reason: off topic, not business, no measurement, ontology not what was tested, wrong type.
+| Framework | First paper | How it works | Fixed ontology? | Licence |
+|---|---|---|---|---|
+| GraphRAG, Microsoft (2404.16130) | April 2024 | AI pulls out things and links, then writes summaries of groups. Best known in business | No | MIT |
+| HippoRAG 2 (2502.14802) | February 2025 | AI pulls out facts; the search spreads through the graph from the best matches. Strongest graph in the July test | No | MIT |
+| LinearRAG (2510.10114) | October 2025 | Finds names with a small free tool, not a large AI model, so building costs almost nothing. Its links have no names | No | GPL-3.0 |
+| Wikontic (2512.00590) | November 2025 | AI pulls out facts and fits them to a fixed list of types from Wikidata | **Yes** | MIT |
+| Lightfoot (2611.11010) | November 2026 | One AI call per text, then fixed rules only. Newest; one author, no outside test yet | No | MIT |
 
-**Weak spot.** The search found only 3 of 7 business papers from the outside review. That is why we also import its list and chase references. Then we test the search again on a fresh list of 15 known papers, taken from other reviews and not used before, and print the score. Scopus and Web of Science need a paid licence and are not searched.
-
-**Screening.** Two models from different makers read every title and abstract with the same rules; when in doubt, keep. You check 75 decisions without seeing the models' answer. We report how often they agree and follow PRISMA 2020, the standard checklist for reporting such reviews. Every study gets a grade: A (two or more independent fair comparisons agree), B (one), C (vendor-linked or weak), D (opinion).
+- An **ontology** is an agreed list of things and relations, such as customer, contract and "belongs to". Only Wikontic brings one. GraphRAG, HippoRAG 2 and Lightfoot let the AI name things as it goes; LinearRAG names no links at all.
+- **Reserves:** LightRAG (2410.05779), the name we saw most often in recent papers, but weak in several outside tests; and RAGU (2607.11683). If a framework does not run after five separate repairs, a reserve takes its place before the hidden questions are opened. We report the failure, because a business would meet it too.
+- **Wikontic is the most likely to be too slow.** Its own faster version speeds up work inside one text, and our texts are short, so that may not help much. If one build takes over 8 hours, we do what Samsung's team did: build in parts and join them, and call it "modified Wikontic". We expect to need this. Only if that fails too does RAGU replace it.
+- **After your yes** we finish the search: three search strings that failed, 401 more hits we have not collected yet, and conference lists. Two AI models screen each record; what stays unclear is kept in. If a clearly better candidate appears, we tell you before the main test.
 
 # 3. The test
 
-**Words used here.** *Set-up:* one way to organise the data. *Build:* one fresh attempt to make it. *Class:* one kind of thing in an ontology, such as "contract". *SQL:* the usual language for asking questions of tables.
+**The records.** 2,717 short texts, about 621,000 tokens (word pieces). They join eight public sources: Trafford Council's contracts register, two notice sites, yearly payment summaries, company records, slavery-statement entries, reports on late payment, and ownership records. Most come from tables. The notices, the only real prose, are about a quarter of the text. So the results speak for **short records like these, not for long documents or e-mails.**
 
-## Seven set-ups
-| Set-up | What it stands for |
-|---|---|
-| 1. Raw tables | Do nothing |
-| 2. Clean tables + plain data dictionary | Clean the data, skip the ontology |
-| 3. Small home-made ontology (at most 25 classes) | Write your own |
-| 4. schema.org, business slice | The web's common vocabulary |
-| 5. gist 14.1 | Small general business ontology (its maker sells consulting) |
-| 6. FIBO, business part | Finance industry standard: companies, ownership, contracts |
-| 7. ePO 5.2, public purchasing data only | A specialist for public purchasing |
+**How messy are they?** 367 companies appear in two or more sources. 44 are spelled the same everywhere, 275 differ in small things such as "Ltd", and 48 go by really different names. Dates and amounts come in several formats, some fields are empty, and pound signs are broken in two files. All of this stays in. We take out only official company numbers and personal details.
 
-Why these: they are open, alive, and cover the most of 19 plain business things we listed (ePO 14, schema.org 13, FIBO 13, gist 8; our reading of names, not a test). Four more get the cheaper **fit test** only: Common Core (built on BFO), GoodRelations, GS1 and the EU core set with W3C ORG. BFO, DOLCE and PROV-O name no business thing such as customer or invoice, so they are explained and not tested.
+**What a hop is.** One hop is one step from a real thing to another, such as contract to supplier. Reading a value or a text costs nothing. If the graph misses that two spellings are one firm, the way is cut.
 
-## Data
-| Set | Size | Licence | How messy |
+<!--fig:hop-->
+
+**The questions.** All answers are fixed and proven before any system runs.
+
+| Kind | Practice | Hidden | Example |
 |---|---|---|---|
-| Trafford Council payments (UK) | 604,646 lines, £1.58 billion, 3,551 supplier names | Open Government Licence | 72% of lines lack a VAT number; one supplier appears under 11 names and two VAT numbers; names cut at 35 characters |
-| Trafford contracts register | 8 quarters, 220 to 252 contracts each | same | Columns changed twice; only 42 of 176 suppliers match the payments by exact name; one file lost every zero from its company numbers |
-| Tender notices, Companies House, GLEIF | 14,796 notices sampled | open; Companies House terms to be confirmed | 24% of companies seen in several sources have two or more spellings |
-| CUAD contracts | 60 of 510, lawyers' answers | CC BY 4.0 | Free text, blanked parts, seven date styles. Models have probably seen it |
-| AdventureWorks sample company | 71 tables, 19,820 customers | MIT | Clean. **We add the mess**, at the rates measured in the Trafford files, and rename it because models know it |
+| One record, from a field | 8 | 25 | When does this contract end? |
+| One notice, from free text | 10 | 30 | How many homes will be built on this site? |
+| **Linked:** two records | 16 | 65 | What did we pay the supplier of this contract last year? |
+| **Linked:** three or four records | 8 | 30 | Which of these three suppliers pays its own bills slowest? |
+| A list or a total | 8 | 20 | Which contracts end in the next six months? |
+| Not in the data | 10 | 30 | The only right answer is "not in the data" |
 
-53 data sets were compared by maker, licence, size and fit. The company records also include two public registers under the Open Government Licence: how fast large firms pay, and modern slavery statements. Popular sets such as Olist, SALT and CRMArena-Pro are non-commercial and stay out.
+The 95 **linked** questions are what graphs are sold for. They get their own verdict, so that one average cannot hide them.
 
-**The key idea: hide the official number, then use it to check.** Payments carry VAT numbers, and notices carry company numbers. We remove these from what the systems see and use them to know the true answer.
+- **Proof:** answers from tables come from a program that uses the official company numbers. Answers from free text must stand in the notice, word for word or as a sum we write down ("5+3+2 years"). For each question with no answer, a program and a helper search all records first. A separate AI helper then answers all 200 from the sources without seeing our key; every difference is settled at the source. You check 20.
+- No supplier appears in both practice and hidden questions, and none in more than two hidden ones. Counting contracts and notices, 176 suppliers are already matched by company number and can carry a two-record question; 59 can carry a longer one. That is enough. Suppliers we cannot match are left out of linked questions, which also leaves out some of the hardest names.
+- GraphRAG was made for overview questions such as "what are the main themes?". We ask none, because they have no provable answer. We say so beside its result.
+- Most questions need 0 to 2 hops. Chains of 3 or more are rare in these records, and we will say so.
+- About half of the questions describe a contract instead of quoting its title, because staff rarely know the title, and exact titles favour keyword search. 60 hidden questions are asked again in two other wordings.
+- **A look at e-mails:** 100 questions on the smallest firm in CorporateBench (2608.27391, Apache 2.0): 353 made-up company e-mails. This is a separate hint, against plain search only. We balance the sample, because in some sets most right answers are "0" or "none".
 
-**The key must be complete, or it punishes right answers.** The care company HC-One shows why. One VAT number finds £995,601. A second VAT number and lines without any number add £346,802 more. And that VAT number also covers a firm with another name, Meridian Healthcare. So the rule is strict:
+**The opponents**
 
-- A **supplier** means one firm or brand under spellings that look alike. The VAT number only confirms it.
-- It enters the test only if all names under that VAT number look alike, and no look-alike name sits under another number or without one.
-- Of 102 suppliers with several names, 37 pass. HC-One does not, so the worst cases stay out of the test. Another 550 larger suppliers have one name and a complete key.
-- Sister companies with unlike names are asked about only where an official company record in the data names the parent.
-
-<!--fig:hcone-->
-
-## Questions: the "core business value" test
-Core business value = extra right answers, compared with no ontology, on questions a simple report cannot answer. We do not measure profit.
-
-132 question types, each asked in two versions (264 questions). One version spells out what is meant, such as "yearly value, not full value". The other uses everyday words, and a short glossary that every set-up gets fixes the meaning. We show the results for each version apart. Six families count, all with equal weight. The seventh is a control where an ontology should not help. 
-
-| Family | Types | Data | Mess | How the answer is proven |
-|---|---|---|---|---|
-| Control: routine reports | 12 | Council payments 6, sample company 6 | half real | Count in the published file |
-| Customer and supplier records | 20 | Council payments, contracts register and tenders 10, sample company 10 | half real | VAT number, complete keys only; notices; duplicates we planted |
-| Spend | 20 | Council payments, contracts register | real | VAT number, complete keys only; register values |
-| Supplier risk | 20 | Contracts register, payments and company records 10, sample company 10 | half real | Dates and status in the records; original tables |
-| Contract duties | 20 | Contracts register 10, contract texts 10 | real | Register dates; lawyers' answers |
-| Ownership and exposure | 20 | Company records, payments, contracts register and tenders | real | Parent company named in an official record |
-| Product and traceability | 20 | Sample company | added | Original tables |
-
-Real mess: 86 types. Added mess: 46. The report gives the verdict for real mess alone as well.
-
-**Does cleaning decide the result?** All set-ups except raw tables get the same cleaned data. A question that cleaning alone settles cannot show whether an ontology helps. So we use one test: **after perfect cleaning, could two sensible maps of the same data still give different answers?** Examples: contract value or money paid; first end date or last possible one; ordered, received or rejected units.
-
-- Two AI helpers mark every question type separately, before the freeze. Only types that both mark "yes" are scored. The others are dropped. The control group stays at 12, so the total stays at 264 questions.
-- We write questions until 120 types pass. Fewer than 80 in total, or fewer than 10 in any family: we stop and ask you.
-- This makes "worth it" sound bigger than it is, because plain questions gain nothing. So beside every verdict we print the gain over all question types, plain ones included, and the payback table uses that smaller number. Most firms ask far more plain questions than we do, so we print that table a second time for a firm where half of the questions are plain. There the gain is half as big.
-- We also print how many questions the cleaned data can answer at all.
-
-**How the questions and answers are made**
-
-- The question writer sees the data but no ontology. Words that match one ontology's terms are replaced by plain ones.
-- Two AI helpers write separate programs from the plain question alone. Where the answers differ, the question is repaired or dropped before any system runs.
-- A third AI helper traces 150 random answers to the source rows, without the programs. More than 3 wrong: repair the whole key and trace again.
-- Questions, answers and rules are then frozen with a digital fingerprint. The building step never sees them.
-- **No person will have checked the answers when the main test starts.** You check 20 of them later, without seeing which set-up gained. All system answers are stored, so a corrected key means free new scores, not a new run. If you want to check first, say so, and the main test waits for you.
-- No question may need names linked by a person. If only a guess can link two files, the question is dropped.
-- Customer complaints are not tested. No open ontology we read has a term for them, and the best public source stopped in August 2026.
-
-## Same effort for all
-
-- One cleaning and duplicate-merging step feeds set-ups 2 to 7. Raw tables get none.
-- One model (Claude Sonnet 5.6) builds every set-up: 30 steps, $3 at most, no human help. The plain data dictionary gets the same effort. We report how often each ontology hits the limit.
-- Each ontology is reached through the same term search, so a large one is not cut off. Every set-up gets the same add-on for sources and duplicates.
-- Up to 15 own terms may be added, and they are counted. Data with no home goes to an "other facts" table that stays readable.
-- One model (Claude Haiku 5.5) answers all questions in SQL: 10 steps at most. It sees only the finished tables with their names and definitions.
-- Contract texts: Haiku reads each of the 60 contracts and fills the fields that the set-up defines. Raw tables get the full text with a word search.
-- Everything is built 5 times, because one lucky map can beat a better ontology.
-
-**Side check.** The same maps are also stored as a real graph and asked in SPARQL, the graph query language, because tables may hide the strength of a graph. One study found that how an ontology is used matters far more than which one it is.
-
-## Measures
-| Measure | Plain meaning |
+| Opponent | Why |
 |---|---|
-| Right answers | Out of 100 questions. Beside it: wrong answers given with confidence |
-| Data that fits | Share of filled cells with a fitting term in the ontology, and how many own terms were needed |
-| One-year cost | Building, answering 1,000 questions a month, repairing the map after one upgrade, and a person's check. Shown with and without the person |
-| Upgrade breakage | Terms lost per year in past releases. First count: gist lost 50% of its names from version 10 to 14.1; FIBO 12% in about five years; schema.org 0.2% in six years |
+| Keyword search | Beat every graph in the July test |
+| Keyword plus meaning search, best hits sorted again | What a good company search uses |
+| A normal database: the AI writes the query (SQL) | These records come mostly from tables, so a business would try this first. It also holds the notice texts and can search them |
+| No records at all | Shows what the AI already knows |
+| The right records handed over | The ceiling: shows whether the AI or the search is the weak part |
 
-**Efficient** = no other option gives at least as many right answers at a lower one-year cost. We show this as one chart and do not blend the measures into one score.
+All systems, graphs and opponents, answer in **one go**. An AI agent that searches many times is a different kind of tool, so it gets its own race (section 5). The better of the two searches on the full set in practice is named "plain search" and fixed before the hidden questions open.
 
-**A person's check is an estimate.** The set-ups we test are made by AI without human help, and that price is measured. A company would also want a person to check the map. For 100 mapping rules that is about $1,600 to $7,800: 16 to 25 minutes a rule (one person, ten mappings; the only measured figure we found) at $59 to $187 an hour (US wages and contractor rates).
+**What we measure.** The exact rules stand in a one-page scoring sheet, fixed with this plan.
 
-**When does it pay?** The report shows a table for wrong answers that cost you $1, $10 or $50. Example with made-up results: an ontology gives 8 more right answers in 100, and a wrong answer costs $10. On AI cost alone it pays almost at once. With the person's check it needs about 170 to 810 questions a month to pay back within a year.
+| Measure | In plain words |
+|---|---|
+| **Right answers** | Share of the 200 questions answered right, average of all tries. We also print the share of wrong answers and of "I don't know", because a false answer hurts more |
+| **Cost** | One build, one update, 1,000 questions; and from how many questions a month it pays off |
+| **Found within the needed hops** | Share of questions where the graph links the thing asked about to the right record in no more hops than the source data needs. A missing record counts as "never found". Graphs only; mainly for the engineer |
+| **Right evidence reached** | Share of questions where the needed facts were in what the AI was given |
+| **Same answer** | Share of questions with the same answer 3 times, each from a freshly built graph |
+| **Dependable** | Right all 3 times. We also print "same but wrong" |
 
-## When we say what
-Fixed now, never moved.
+**When does it pay off?** We count a right answer as worth $5: ten minutes of a person who looks it up at $30 an hour. We cannot measure an engineer's set-up time, so we show the result for 5, 10 and 20 days more than plain search needs, at $800 a day. Example: with 10 more right answers in 100 and 10 days of set-up, a graph earns back its first year from about 1,300 questions a month. If the gain is measured as 10 give or take 7, that number lies between about 800 and 4,400, so we always print the range. All of these are our assumptions, and you can change them. The sum leaves out the harm of a false answer and the staff who keep the graph running. We also have no measure for the work of setting up the database, and say so.
 
-A **gap** is a difference in right answers, in points out of 100. The **95% range** is where the true gap very probably lies; the 90% range is a little narrower. **Ahead** means: best estimate 5 points or more, and the whole 95% range above zero, corrected because several ontologies are compared.
+**Rules for a fair race**
 
-| Question | Verdict | Rule |
-|---|---|---|
-| A. Which ready-made ontology? | Pick X | X is ahead of both other ready-made ontologies and of clean tables |
-| | X leads, but skip it | X is ahead of both others, and X itself meets the "not worth it" limits in B |
-| | X leads, worth not proven | X is ahead of both others, and neither of the two rows above applies |
-| | The choice hardly matters | All three gaps have a best estimate under 5 points and a 90% range inside 10 points |
-| | Cannot tell | Anything else |
-| B. Is a ready-made ontology worth it? | Worth it | At least one is ahead of clean tables with a data dictionary. We name each one that is |
-| | Not worth it when used this way | For all three, best estimate under 5 points and top of the 90% range under 10 |
-| | Cannot tell | Anything else |
-| C. Ready-made or your own? | Take the one that is ahead | The best ready-made one against the small home-made one, same meaning of "ahead" |
-| | Choose on cost | Best estimate under 5 points and 90% range inside 10 points |
-| | Cannot tell | Anything else; the costs are shown beside it |
-| D. The purchasing specialist (ePO) | Side finding only | Judged on the public purchasing questions; never changes A, B or C |
-| E. One situation, such as spend | A likely pick | In that family alone, one is ahead of both other ready-made ontologies and of clean tables. Marked "likely", never "proven" |
-| | No evidence of a difference | Anything else: start with the cheapest one that has the terms you need |
-| F. Does the second model confirm it? | Confirmed | For a pick or "worth it": the same ontology comes out ahead in the best estimates. For "hardly matters": no gap reaches 10 points in its best estimates. For "not worth it": no gain reaches 5 points |
-| | Not confirmed | Anything else. The second model's numbers are always printed beside the verdict |
+1. Same texts, one record per text, as plain "field: value" lines, in the same order. The database gets the same fields as tables.
+2. Same AI model (Claude Haiku 5.5) for building and answering, at its lowest thinking level, through one gateway that counts every call. Same last instruction: a short answer, or "not in the data".
+3. One open model for meaning search, run on this machine, for all that allow it.
+4. Each system, plain search and ours included, starts from the maker's settings and may try at most ten changes to how it searches, on practice questions. The search mode of each framework is fixed in the scoring sheet: always one pass, no loops.
+5. All systems practise on the same smaller set of 1,242 records. The opponents then answer the practice questions once more on the full set, so that we see early if the test is too easy. Every practice question can be answered in both.
+6. Saved AI replies are cleared before each repeat. Otherwise the same answer comes back by itself and looks like perfect consistency.
+7. Plain search is also shown with as much text as the graphs use.
+8. All systems, ours included, are frozen before the hidden questions are opened, once.
 
-If A says the choice hardly matters, but B holds only for some ontologies, we name the cheapest of those. **Cheapest** always means the lowest one-year cost with a person's check included. Every verdict is printed with its range. The headline uses all scored question types. If the result on real mess alone points the other way, we print "not firm".
-
-**Why 10 points?** That is one more right answer in ten. It is a choice, and it is yours to accept. A narrower line would need far more questions than this budget allows. The price: if one ontology is truly 5 points better, we would still say "hardly matters" in about 25% to 32% of cases.
+**The verdicts, fixed now.** A **gap** is a difference in right answers, in points out of 100. Each framework gets four verdicts by the same rules: against plain search and against the database, each on all 200 questions and on the 95 linked ones.
 
 <!--fig:verdict-->
 
-**How sure we can be.** Simulation only, with guessed noise; the practice round measures the real noise.
+| Verdict | Rule, checked in this order |
+|---|---|
+| Better | At least 5 ahead, and the whole 95% range above zero, widened because ten comparisons are made (five frameworks, two question sets) |
+| Worse | At least 5 behind, and the whole widened range below zero |
+| No big gain | Less than 5 ahead, and the top of the 90% range under 10. A gain of 10 or more is very unlikely. **A gain of 5 to 9 is not ruled out** |
+| Cannot tell | Anything else |
 
-| If the truth is | Chance that we find it, 120 types | At the minimum, 80 types |
+In practice, "better" and "worse" take a measured gap of about 10, or about 14 on the 95 linked questions.
+
+**What page 2 of the report says about each framework**
+
+| Against plain search | Then we write |
+|---|---|
+| Better on all 200 | "Beats plain search", with its verdict on the linked ones beside it, and the number of questions a month from which it pays off |
+| Better only on the linked ones | "Beats plain search when facts must be linked", and how it does on the rest |
+| Worse on all 200, not better on the linked ones | "Worse than plain search. Do not use it for records like these" |
+| No big gain on all 200, and no big gain or worse on the linked ones | "Do not bother". Only if one of the two 90% ranges (all 200, or linked) still reaches a gain of 5, we add: "unless you ask very many questions". A gain of 5 to 9 pays off only above about 1,500 to 2,700 a month with 10 days of set-up (740 to 5,300 for 5 to 20 days) |
+| Anything else | Both halves as they are, for example "no big gain overall, cannot tell for linked questions", with the ranges |
+
+**The database gets its own sentence.** It never turns a no into a yes.
+
+| If the graph beats plain search, and on the same questions it does this against the database | We add |
+|---|---|
+| Better | "It also beats a normal database" |
+| Worse or no big gain | "But if your records are in a database, use that instead" |
+| Cannot tell | "If your records are in a database, we cannot tell whether a graph helps" |
+
+If the graph does not beat plain search, we only state the result: "Against a normal database: better, worse, no big gain or cannot tell."
+
+- We also compare the database with plain search by the same rules. If the graphs lose, that is the choice you need.
+- **Which of the five?** "Pick X" if X is better than the other four. "The choice hardly matters" if all gaps are under 5 and all 90% ranges stay inside 10. Otherwise we show who is still in the race, and the cheapest of them.
+- **Which is steadier?** Only for frameworks built 3 times. The same "better" rule, on "same answer", and only if "dependable" is not lower. Otherwise a system that always says "I don't know" would win.
+- **Does it hold with another AI maker?** DeepSeek builds the cheap graphs itself, and answers from Claude's graphs for GraphRAG and Wikontic. "Better" or "worse" is confirmed if DeepSeek shows at least half the gap; "no big gain" if its gap stays under 5. We write "confirmed", "confirmed for answering only" or "not confirmed".
+- If all five are worse or show no big gain, on both sets, the headline is: **do not bother with a graph for records like these.**
+
+**Can these questions show it?** These odds rest on guessed noise. The practice round measures the noise. They assume three builds. With one build, a true gain of 10 points for Wikontic shows as "better" 44% of the time, not 55%.
+
+| If a graph is truly | We say, on all 200 | Chance (range) |
 |---|---|---|
-| Ready-made ontologies add 8 points over clean tables | 75% to 83% | 58% to 69% |
-| They add nothing | 80% to 89% | 60% to 74% |
-| All three are equal | 63% to 78% | 32% to 52% |
-| One leads by 10 points | 59% to 71% | 36% to 50% |
-| One leads by 7 points | 22% to 31% | 12% to 18% |
+| 20 points better | "better" | 100% (94 to 100%) |
+| 15 points better | "better" | 94% (69 to 100%) |
+| 10 points better | "better" | 55% (28 to 90%) |
+| 5 points better | "better" | 10% (5 to 23%) |
+| 5 points better | "no big gain" | **41% (28 to 50%)** |
+| no better | "no big gain" | 88% (69 to 97%) |
+| 8 points behind | "worse" | 33% (16 to 68%) |
+| 15 points behind | "worse" | 94% (69 to 100%) |
 
-If the noise is bad, the first column falls to 48%, 49%, 16%, 26% and 8%. The second model nearly always agrees when a verdict is right, except for "they add nothing", where it confirms 62% to 72%.
+On the 95 linked questions we see less: a true gain of 10 points shows as "better" 24% of the time, one of 20 points 91%.
 
-So we will probably learn whether an ontology is worth it. Which one is best is harder: a small lead will end as "cannot tell". For one situation the range is about ±12 to ±17 points, so a pick per situation will be rare: even a true 20-point lead is found only 44% to 64% of the time. There the guide leans on facts that need no statistics: which terms exist, what it costs, how often it breaks.
+| Odds of the advice itself | Chance (range) |
+|---|---|
+| A graph adds nothing, and we can say "do not bother" | 63% (42 to 87%) |
+| All five add nothing, and we can say so for all five | **28% (11 to 63%)** |
+| All five are 8 points behind, like the best graph in the July test, and we say "worse" or "do not bother" for all five | 91% (63 to 100%) |
+| A graph is 5 points better, and we wrongly say "do not bother" | 21% (13 to 32%) |
+| Nothing differs, and we wrongly call any graph "better" than plain search or the database | 5% |
+| One graph is 10 points ahead of the other four, and we say "pick it" | 24% (6 to 73%) |
+| All five are equal, and we say "the choice hardly matters" | 25% (1 to 73%) |
+| A true 10-point "better" is confirmed by DeepSeek | 81% (65 to 94%) |
 
-**Option for firmer odds:** 8 builds instead of 5, for about $80 more. A 10-point leader would then be found 74% to 88% of the time.
+**In plain words:** we very likely spot a big gain or a big loss. If the graphs are about as good as plain search, we will often have to write "cannot tell" for some of them.
 
-# 4. Sample questions
+**Which one for which situation?** The guide on page 2 covers eight: one fact in one record; a fact in free text; facts that must be linked; lists and totals; a fact that is missing; one supplier under several names; the same answer every time; and the smallest budget. Only "linked" gets a real verdict. The others are marked as **hints**, because with 20 to 30 questions a gap is only known to about 17 to 21 points.
 
-The sample questions stay private until the test is finished, so that no tested model can have seen them.
+# 4. Our own framework
 
-# 5. Steps, cost and time
-| Step | What | Expected | Limit |
-|---|---|---|---|
-| 1. Practice | 40 practice questions on all data, 7 set-ups, 2 builds; title screening | $37 | $40 |
-| 2. Main test | 264 questions, 5 builds; fit test for 4 more | $146 | $150 |
-| 3. Second model and graph check | DeepSeek builds and answers for clean tables, home-made, schema.org, gist and FIBO, 3 builds; SPARQL check, 2 builds | $60 | $60 |
-| Total | | **$243** | **$250** |
+It comes last in the report, but it is frozen before the hidden questions open, so it cannot learn from them.
 
-- "Expected" holds a 15% reserve. Without the stop, the range would be $108 to $766, because nobody has measured these exact questions. The practice round shows the true price before step 2.
-- If money runs short, we cut in this order: fit test, ePO, second build of the graph check. If that is not enough, we stop and ask. Baselines, the 5 builds and the second model are never cut.
-- If prices turn out lower, the money left in step 2 buys more builds, up to 8. This is decided on noise and price only, before looking at any gap.
-- Assumed for one question: 7 steps, about 12,000 tokens (word pieces) of fixed text, 1,200 per result. Haiku 5.5 about $0.007, DeepSeek about $0.008, one build with Sonnet 5.6 about $1.
-- Runpod: $0. Building and scoring run on this machine (4 cores are enough, since models run elsewhere).
-- Optional extra: does a stronger model make the ontology unnecessary? Buyers will ask. Sonnet 5.6 on half the questions, about $90, not in this approval.
+**Working idea, called "names first":**
 
-**By 10 AM on December 28 we promise:** the full search, run and screened by the models; data and answer key built and frozen; the practice round done and checked by two critics. The main test starts in the night if the practice round passes, but its results may come later.
+1. Read plain fields with fixed rules. Use the AI only for free text.
+2. Join the spellings of one company before linking anything. The AI looks only at unclear pairs.
+3. Find a starting point with keyword and meaning search, then follow one or two links.
+4. Answer from the original records, and say "not in the data" when they do not hold the answer.
 
-**Your time: about 2 hours.** Tonight 10 minutes for the sample questions. Later 20 minutes for 20 answers, 60 minutes for 75 screening decisions, 30 minutes for 8 study summaries. If you strike more than 8 of the 42 sample questions, we rewrite the whole list before the main test.
+**Why this:** names are the main mess here, plain search is strong, and few AI calls make it cheap. None of the steps is new by itself. The practice round may change the idea; the final version is written down before the main test.
 
-# 6. The report
+**We are not neutral.** We design it, we know these records, and we also wrote the questions. So the best it can earn is "**promising, needs an outside test**". For that it must be better than all five and than plain search here, and also ahead of plain search on the e-mails without any change. If it fails, the report says so.
 
-- About 18 pages, plus up to 12 pages of appendix. Page 2 is a stand-alone guide: at most 7 situations, each with a pick or "no evidence of a difference", the cost, "skip it if" and how sure we are.
-- Its place: your manuscripts repository, on a new branch, after your yes to the finished text.
-- Best second place: a talk at the Knowledge Graph Conference (New York, May 3 to 7, 2027; **300 words due January 15, 2027**). It does not clash with a public report.
-- Two others want unpublished work, so **choose before the report goes public**: California Management Review Spotlight (3,000 to 4,000 words, $150) and the ESWC 2027 industry track (4 pages, due March 18, a non-academic author, attendance). We suggest the public report plus the talk.
-- arXiv's computer science section takes reviews only after a journal or conference accepted them.
-- The report says plainly that Claude, an Anthropic model, built the set-ups, answered questions and helped to write, and that AI critics are not peer reviewers.
+# 5. The extra: an AI agent on a graph, or on plain search
 
-**Starting guess for the guide, from reading only (the test may overturn it):**
+**Your question:** what do AI agents do when they are given a graph? We found 25 sources that measured this, 19 of them from 2026. They report wasted moves, loops, stopping too early, and agents that ignore the graph.
 
-| Situation | First look | Why |
-|---|---|---|
-| Product and shop data for the web | schema.org | Widest use, very stable; has no contract class |
-| Contracts, ownership, regulated finance | FIBO, one slice | Rich on companies and contracts; no order or invoice; very large |
-| A small core for internal data | gist | 96 classes; no customer, supplier or invoice; names changed a lot |
-| Public purchasing in Europe | ePO | Already holds 5.6 million contracts |
-| Health, manufacturing | HL7 FHIR; IOF | Sector standards; not tested here |
-| Totals from one clean system | None | Plain reports do this |
+**What is known:** the July test put one agent on graphs from three frameworks, built from the same made-up files. The agent gained 22 to 30 points with LightRAG, at most 15 with HippoRAG 2 and nothing with GraphRAG. In a separate check there, an agent with keyword search beat both one-shot keyword search and an agent that reads the files. **What is open:** real records, made-up answers when the fact is missing, and wasted or repeated moves. We found no study that shows these for several frameworks side by side.
 
-# 7. Alternatives we ranked lower
+**The test:** one agent, four tools (find, list neighbours, read record, answer), on the graphs already built and on plain search. 120 questions, 3 tries each: 80 hidden ones with an answer, the 30 hidden ones without, and 10 more without, written in advance.
 
-1. **Extend OntologyBench with ready-made ontologies.** Fastest, but its data licence is non-commercial and it tests no business mess of our kind.
-2. **Review only, no test.** Costs nothing, but no source compares ready-made ontologies, so it could not answer your question.
-3. **Test ten ontologies lightly.** Looks complete, but the noise would hide real differences.
+**Three findings a manager can use:**
 
-# 8. Risks
+1. Does the agent do better with a graph, or with plain search?
+2. When the fact is missing, does it say so, or make something up?
+3. How many moves does it waste, and does it take the same path twice?
+
+**Cost:** $16 at most, and no time from you. If it proves dearer (our high estimate is $36), we ask each question fewer times. It can only prove gaps of about 12 points or more. **Our advice:** yes, as two pages at the end: a check on real records, not a new discovery. We start it only after the main test. With several agents or planted false facts it becomes a paper of its own, and we would suggest that as a future study.
+
+# 6. Steps, cost and time
+
+| Step | What | Expected | Limit | What you hold if we stop here |
+|---|---|---|---|---|
+| 1. Practice | Start check with 30 records each; tuning; 60 questions; small graphs, built twice (GraphRAG and Wikontic once); finish the search | $38 | $50 | The finished search, real prices, a first picture |
+| 2. Main test | 200 hidden questions; 3 builds each, Wikontic once; one update | $125 | | The main result |
+| 3. Cross-checks | DeepSeek; the made-up e-mails | $24 | $200 for steps 2 and 3 | The full report |
+| **Total** | | **$187** ($215 with a reserve of 15%) | **$250** | |
+| Two more Wikontic builds, if the money allows | Gives Wikontic a consistency score | $56 | inside the $250 | |
+| Extra, only with your yes | Agent on graphs and on plain search | $14 | $16 | |
+
+- **How sure is this?** Nobody has measured these frameworks on records like these. Our low and high estimates are $81 and $347, or $399 with the reserve. Wikontic is the hardest to guess: its makers claim that it builds cheaply, but Samsung's team measured 2.3 times as many word pieces as for GraphRAG. So the first dollar goes to a start check: 30 records and 10 questions for each framework, with every call counted.
+- **If practice looks dearer than $50** after the start check, we tune 5 times instead of 10 and ask each practice question once. If that is not enough, we stop and ask you.
+- **The main test starts only if its forecast fits,** with a reserve of 15%. What practice does not use moves on to the main test; the total never passes $250. The gateway that counts the calls stops at the limit. As a second lock, please set the same limit in both AI accounts.
+- **If the main test does not fit,** we cut in this order: GraphRAG gets 2 builds and loses its consistency score (saves $21); then the e-mails go ($14), and our own framework gets no verdict. That brings our expected case to $153, but our high case only to $290. Then we stop and ask you, with at most $50 spent. We never cut the opponents or the hidden questions.
+- **A cap for Wikontic:** at most 90,000 word pieces per question, because the AI model costs five times more above 100,000.
+- **What a buyer would pay for AI,** one build of these records: about $20 each for GraphRAG and Wikontic, $2 for HippoRAG 2, $1 for Lightfoot, close to $0 for LinearRAG. 1,000 questions: about $11 for Wikontic, $1 to $2 for the others and for plain search. Set-up work costs far more than this.
+- **Not counted:** this chat's own work, which runs on your Claude plan. Runpod is not needed.
+- **First after your yes:** the questions and answer key, the start check, then the practice round. We give no end date yet: the start check measures the speed.
+
+**Your time: about 30 minutes.** 10 minutes now for the 20 sample questions, and later 20 minutes to check 20 answers.
+
+**We stop and ask you if**
+
+1. handed the right records, the AI still gets under 85% right in practice, even after one repair;
+2. plain search or the database already gets over 90% right in practice. That would itself be the answer: do not bother. You then decide if a harder test is worth paying for;
+3. more than 2% of the 200 hidden answers are wrong at the source, even after one repair of the whole key;
+4. we cannot prove 150 hidden questions, or the linked ones rest on fewer than 50 suppliers;
+5. the forecast passes $250 after the fixed cuts;
+6. a new study already answers the question.
+
+# 7. The report
+
+- About 18 pages plus an appendix. Page 2 stands alone: whether any graph is worth it, what it costs, when not to bother, and hints on which one for which situation.
+- **Its place:** your manuscripts repository, on a new branch, after your yes to the finished text.
+- **Best second place:** a talk at the Knowledge Graph Conference (New York, May 3 to 7, 2027). It wants 300 words by January 15.
+- The report says plainly that Claude, made by Anthropic, built the graphs, answered the questions and helped to write.
+
+# 8. What changed from the first plan, and what we ranked lower
+
+**Stays:** public council data, answers proven by official numbers, practice first, plain search and a database as opponents, a second AI maker, fixed verdicts. **Goes:** the race between ready-made ontologies (schema.org, gist, FIBO), the 604,646 single payment lines (too many for these frameworks; we use yearly summaries), and the sample bicycle company.
+
+**Ranked lower:**
+
+1. **A side test on ontologies** (Wikontic with its fixed list, with none, and with our own; about $47). It keeps your first question alive, but 60 questions give only a hint. We advise deciding after the practice round.
+2. **More frameworks, fewer repeats.** Then nothing could be said about consistency.
+3. **A ready benchmark only.** Cheaper, but it is made-up data, and the July test already did it.
+4. **A review without a test.** Costs almost nothing, but it repeats the makers' own numbers.
+
+# 9. Risks
+
 | Risk | What we do |
 |---|---|
-| Result is "cannot tell" | Likely for small gaps. Noise is measured first; the range is always printed |
-| One council is not every business | A second, commercial data set; advice is limited to the situations tested |
-| Claude may know schema.org better than gist | Same term search for all; second maker; say it in the report |
-| AI maps worse than an expert | Say so. This tests what a small team with AI gets, not the best possible |
-| Answer key has errors | Two programs, 150 answers traced by a separate AI helper, your 20, published error rate; new scores are free |
-| Shared cleaning hides the effect | Only questions that pass the "two sensible maps" test are scored; minimum of 80 types |
-| The questions give the meaning away, which helps plain tables | Half of them use everyday words, with one glossary for all; results shown apart |
-| The worst supplier mess is left out | Only 37 of 102 suppliers with several names have a key we can prove. Results may look better than life; the report says so |
-| Added mess is not real mess | Rates copied from real files; natural and added mess reported apart |
-| You are the only human checker | Stated as a limit |
+| The database wins, because most records come from tables and so does most of our answer key | We say so beside the result, and report the free-text questions apart |
+| One council's records may not speak for your business | We say so on page 2, and add a look at e-mails |
+| About half of the suppliers in the newest register have no matched company number (89 of them) | We use only matched ones for linked questions, and say that this leaves out some hard names |
+| A framework breaks, changes or is too slow | Fixed versions, five repairs, 8 hours a build, then the fallback in section 2 |
+| The AI model is too weak for good graphs | The "right records handed over" test shows it early |
+| LinearRAG's licence (GPL-3.0) can bind companies that share changed code | We copy none of it and tell readers |
+| Personal data in public records | Taken out by a filter; about 160 supplier names are still to be checked by hand |
+| Makers praise their own work | Their numbers are marked as their own claims |
 
-# 9. What we could not check
+# 10. What we could not check
 
-- Companies House's own licence page (blocked); its data is listed as "Creative Commons Attribution" on data.gov.uk.
-- The article behind the 174-study review (only its data package), and one 2026 thesis on business benefits of graphs (only its abstract).
-- US company filings, SAM.gov and several paid standards (ACORD, ECLASS).
-- Ownership data is thin: of 900 sampled suppliers, 127 have a public company record (LEI) and 33 of those name a top parent. The full sample holds 4,447 companies, so we expect about 160 with a parent and ask only about those. If there are too few, the family shrinks to 10 types and keeps its weight.
-- Our sample held only 3 Trafford tender notices; we must pull all of them before relying on that link.
+- Whether the five start and finish on these records. All five install here, but for most of them we left out the large AI libraries they also need. Nothing has been started.
+- The true cost and speed. The token counts come from the makers' tests and one Samsung test on other texts.
+- Papers behind failed searches, some conference lists, and a Gothenburg thesis on graphs and consistency.
+- The exact licence version of the UK company records. We settle it before we share any data.
+- Whether DeepSeek works in all five. Their code accepts other makers' models; we have not tried it.

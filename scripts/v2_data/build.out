@@ -1,0 +1,10 @@
+register supplier names 326 linked to one company number 151
+notice supplier names 416 linked to one company number 232
+ledger supplier names 3548 linked to one company number 688
+distinct linked companies 842 | ledger&register 87 | ledger&notice 81 | register&notice 68 | all three 47
+companies by number of parts (ledger, register, notice, slavery entry, payment report): {1: 475, 2: 215, 4: 29, 3: 117, 5: 6} | with slavery entry 142 | with payment report 229
+names after dropping Ltd etc: in 2+ of ledger/register/notice 260 in all 3 72
+companies in 2+ parts 367 {'case or punctuation only': 98, 'Ltd/Limited or "The" only': 177, 'really different names': 48, 'one spelling': 44}
+register docs 1921 chars 1009991 tokens 280369
+notice_cf docs 388 chars 440103 tokens 106185
+notice_fts docs 358 chars 1033893 tokens 229062
