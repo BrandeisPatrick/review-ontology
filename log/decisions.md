@@ -19,3 +19,5 @@ Who decided what, newest at the end. New York time. Only add, never edit. "Owner
 | 2026-12-28 15:59 | Owner | "Keep one repo per research no separate private repo". "Use hugging face for private database or models" |
 | 2026-12-28 16:08 | Agent | This repository becomes the only source. The private copy it was built from is closed and archived in the private storage. A `main` branch waits for the owner: a yes was reported from another chat without the question it answered |
 | 2026-12-28 16:14 | Owner | `main` becomes the branch with the current version, and the default: "Yes, all four", then "For review-ontology, you'd then make main the default in GitHub's settings. Can u do this" |
+| 2026-12-28 16:50 | Owner | A better data set for the handoff: "curate data set, put it on Hugging Face, so the takeover session agents can just take over that with well-curated data set" |
+| 2026-12-28 17:05 | Owner | "Yes, all my research projects may update their main or default branch on GitHub with the data card, handoff notes and logs once their datasets are ready. Nothing private, nothing deleted, no runs, no spending." |

@@ -156,11 +156,11 @@ Licences are as shown on each Hugging Face page, read today. The Narita and CEUR
 ## 5. Personal data and licences
 
 - **Payments:** redacted lines are removed. 718 supplier names with no business word and no company number were also left out, because they may be private people. This is a rough rule and also removes some real firms.
-- **Still to check by hand:** 88 of 326 register names and 74 of 416 notice names have no business word. We did not look at them one by one; sole traders may be among them.
-- **Officers' names:** contract managers, statement signers and notice contacts are not in the texts. Five notice texts still contain a titled name such as "Mr ...". Remove these before use.
+- **State of the drafts; the curated set was read by AI, not by a person:** 88 of 326 register names and 74 of 416 notice names have no business word. We did not look at them one by one; sole traders may be among them.
+- **Officers' names:** contract managers, statement signers and notice contacts are not in the texts. Names found in the notice texts were masked in the curated set.
 - **Raw downloads still hold public contact names and e-mails** (Find a Tender). Do not publish them. The saved package `draft_inputs.tar.gz` holds them without those fields.
 - **Care contracts** can point to a small home by street name. Do not write questions about single homes.
-- **Licences:** Trafford, both notice sites, slavery register and payment reports: Open Government Licence v3.0, which does not cover personal data. Ownership: CC0. Company records: "Creative Commons Attribution"; the licence page itself was blocked, so confirm before publishing. Details: `paper/licences-data.md`.
+- **Licences:** Trafford, both notice sites, slavery register and payment reports: Open Government Licence, which does not cover personal data. Trafford and Find a Tender state no version, the others v3.0. Ownership: CC0. Company records: "Creative Commons Attribution"; the licence page itself was blocked, so confirm before publishing. Details: `paper/licences-data.md`.
 - **Our own set can be published** with source lines, after the checks above.
 - **Models may know the big firms.** Ask every question once without the corpus and report that score.
 
@@ -173,8 +173,8 @@ Licences are as shown on each Hugging Face page, read today. The Narita and CEUR
 
 ## Files
 - Build: `build_corpus.py`, then `measure_corpus.py`; link check: `check_links.py`; pulls: `pull_*.py`, `resume_fts.py`.
-- Draft texts: `draft_records/records.jsonl` in the private storage (see `work/DATA.md`; the lists for each size are in `size_ids.json` beside it).
-- The draft file also holds the hidden numbers. Remove that field before giving it to any framework.
+- **Use the curated records:** folder `dataset/` in the private storage (see `work/DATA.md`), made by `curate_dataset.py`.
+- The drafts lie in `draft_records/` there. They also hold the hidden numbers and are needed only to make the curated set again.
 
 ## Sources
 CorporateBench: https://huggingface.co/datasets/epiq-ai-labs/corporatebench , https://arxiv.org/abs/2608.27391

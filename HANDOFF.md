@@ -1,6 +1,6 @@
 # Handoff
 
-**Last change:** December 28, 2026, 16:15 New York time. Update this page in the same commit as the work.
+**Last change:** December 28, 2026, 17:06 New York time. Update this page in the same commit as the work.
 
 ## Where we are
 
@@ -8,7 +8,7 @@
 
 The goal and the plan are approved, **not started**. All ten checkpoints are written and proposed; none is approved or started. No AI model has been called by the test, no framework has been started, and $0 has been spent. The budget is at most $250, plus at most $16 for the AI agent extra.
 
-**Ready:** first search and the choice of five frameworks, draft records (not cleaned), scoring sheet, costs and odds. Every data file, its place and its checksum stand in [work/DATA.md](work/DATA.md). All five frameworks were installed once, most of them without the large AI libraries they also need; none was started.
+**Ready:** first search and the choice of five frameworks, the curated data set, scoring sheet, costs and odds. **Start from the data set:** folder `dataset/` in the private storage. Its `README.md` says what each file holds, the licences, the weak spots and what is missing. Every data file, its place and its checksum stand in [work/DATA.md](work/DATA.md). All five frameworks were installed once, most of them without the large AI libraries they also need; none was started.
 
 ## Next step
 
@@ -52,7 +52,8 @@ A yes to the checkpoints and the stop rule was reported from another chat, but t
 | "Trafford Council" links everything to everything | Things found in over 2% of all records do not count as a way through |
 | Nobody knows yet if the five finish on these records, or what Wikontic costs | Checkpoint 4 finds out. Do not promise dates before |
 | All odds rest on guessed noise | "Cannot tell" is a likely answer. Say so |
-| The draft records still hold a few e-mail addresses and phone numbers, and about 160 supplier names may be private persons | Keep them private until S2 in the design is done |
+| Folder `keys/` of the curated data set holds the firm links that the systems must find themselves | Give a system only `id` and `text` |
+| The curated records are cleaned by program and AI. No person has checked them for private names, and they are not frozen | Keep them private. Freeze them in checkpoint 2, after the owner's yes |
 | The licence version of the UK company records is still open | Settle it before any record is shared |
 | About half of the suppliers in the newest register have no company number | Linked questions leave them out. The report must say so |
 
@@ -73,7 +74,7 @@ Nothing. The hourly check ended on December 28, 2026, at 10 AM New York time and
 
 **Keep it clean.** Drafts, duplicates and notes that no page needs leave the repository. Logs and old goals stay.
 
-**Branch.** Work on `main`. The older branch `project` has the same content. Until the owner has made `main` the default in GitHub's settings, push every change to both: `git push origin main main:project`. After that, leave `project` alone.
+**Branch.** Work on `main`, the default branch since December 28, 2026. The branch `project` is an older copy: leave it alone.
 
 **One repository.** This repository is the only source since December 28, 2026. Private files go to the private storage, never here. Before every push, run the privacy check that lies there, with this folder as its argument: `python3 tools/privacy_check.py <folder of this repository>`. It must say "clean". Without access to the private storage you can still improve pages here; read each change for private content and say so in the commit message.
 

@@ -2,11 +2,33 @@
 
 Checked on December 28, 2026. Checksums are the first 16 characters of SHA-256. "Private storage" is the Hugging Face data set `BrandeisPatrick/review-ontology-private`, which only the owner can open. It also holds other private project files. Its own `MANIFEST.csv` lists every file with its full checksum.
 
-## Our data
+## Start here: the curated data set
+
+Private storage, folder `dataset/`, version 1, not frozen. Its `README.md` is the data card: columns, licences, weak spots, what is missing. Not public.
+
+| What | File | Rows | Size | Checksum |
+|---|---|---|---|---|
+| Main records | `records.jsonl` | 2,717 | 2.8 MB | `19b4d4f740e469b4` |
+| Extra records for the update test | `update_records.jsonl` | 190 | 0.1 MB | `b4dea36f184d002b` |
+| Made-up e-mails | `emails/documents.jsonl` | 353 | 0.6 MB | `76ed91ddd4013c36` |
+| Their questions and answers, from the maker | `emails/questions.jsonl` | 750, 494 usable | 0.2 MB | `e28ca4608ba5a716` |
+| Sources, licences, allowed use | `sources.csv` | 9 | 0.0 MB | `6f700b053b6aa72c` |
+| Firm links for each record, secret | `keys/record_keys.jsonl` | 2,907 | 0.6 MB | `93c91b8745cb280d` |
+| Firms, secret | `keys/companies.jsonl` | 517 | 0.3 MB | `beb7511bd82fc06b` |
+| Records that nearly repeat each other | `keys/near_copies.jsonl` | 41 groups | 0.0 MB | `494abc1c56ddfa2c` |
+| What was left out, and why | `left_out.csv` | 7 | 0.0 MB | `17ce617dbaa8708f` |
+
+**In short:** real public records about the suppliers of one English council, with contact details, private names and home addresses masked, and the natural mess left in. Eight public sources, mostly under the Open Government Licence, plus made-up e-mails under Apache 2.0.
+
+**Weak spots:** no person has checked the private names; 298 records name a supplier without a trusted company number; the licence version of the UK company records is open.
+
+The folder `keys/` holds the answers to "which records belong to the same firm". Never show it to a system under test. Made by `work/scripts/v2_data/curate_dataset.py`.
+
+## Behind it: drafts and input files
 
 | What | Where | Public | Size | Checksum |
 |---|---|---|---|---|
-| Draft records `records.jsonl`: 13,321 texts, not cleaned. The main set of 2,717 is a part of them | Private storage, `draft_records/` | No | 13.1 MB | `3de5a2b400651416` |
+| Draft records `records.jsonl`: 13,321 texts, not cleaned. Needed only to make the curated set again | Private storage, `draft_records/` | No | 13.1 MB | `3de5a2b400651416` |
 | Which records belong to which size, `size_ids.json` | Same | No | 0.3 MB | `c41c617207cc33e5` |
 | Company records `ch_records.json` | Same | No | 0.7 MB | `5cda4d28a2c9567e` |
 | Links between firms and records, `links.json` and `linked_numbers.json` | Same | No | 0.2 MB | `622c017557e7235b`, `69ba8ce67e880f39` |
@@ -37,7 +59,7 @@ No test has run, so there are no results. These files hold calculations and coun
 
 ## Does not exist yet
 
-The cleaned records, the 60 practice and 200 hidden questions with their answers, graphs, answers and call logs.
+The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The records are not frozen yet.
 
 ## Only on the temporary machine, not saved on purpose
 

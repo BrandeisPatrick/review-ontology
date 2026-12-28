@@ -1,6 +1,6 @@
 # Design: how the test is built
 
-For the agent who builds it. **Nothing on this page has been built, except the scripts that make the draft records.** Why we do it this way stands in [PLAN.md](PLAN.md). How answers are scored stands in [scoring.md](scoring.md).
+For the agent who builds it. **Nothing on this page has been built, except the scripts that make the records.** Why we do it this way stands in [PLAN.md](PLAN.md). How answers are scored stands in [scoring.md](scoring.md).
 
 ## The whole test in one picture
 
@@ -27,7 +27,7 @@ These are the chores behind the [checkpoints](../checkpoints/README.md). "For" n
 | Step | What | For | Goes in | Comes out | Done when |
 |---|---|---|---|---|---|
 | S1 | Finish the search | 1 | Search strings and list of holes in `paper/12-frameworks.md`; raw results (private) | Updated list of frameworks and counts | 3 failed strings, 401 uncollected hits, about 410 unread titles and conference lists are done; two AI models screened each record (about $0.60) |
-| S2 | Clean the records | 2 | Draft records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons, and a name that is one replaced by a neutral label, so that the number of records stays the same; sister firms (other companies of the same group, which no question uses) left out; about 190 extra records set aside for the update in S8, taken from suppliers outside the main set |
+| S2 | Check and freeze the records. The cleaning is done (curated version 1) | 2 | Curated records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons, and a name that is one replaced by a neutral label, so that the number of records stays the same; sister firms (other companies of the same group, which no question uses) left out; about 190 extra records set aside for the update in S8, taken from suppliers outside the main set |
 | S3 | Questions and key, written by a separate agent who neither tunes a system nor designs our own framework | 2 | Records, official company numbers; the made-up e-mails | 60 practice and 200 hidden questions with proofs; 60 of the hidden ones in two other wordings; 100 questions on the e-mails (all private) | A helper who has not seen the key answers all 200; at most 2% wrong; the owner checks 20, after checkpoint 3 has passed |
 | S4 | Gateway and scoring program | 2, 3 | `scoring.md` | Code and 30 hand-made cases | All 30 cases score as expected |
 | S5 | One adapter for each system, ours included (idea in PLAN.md, section 4) | 3, 4 | Framework code, fixed versions | Same four commands for all (below) | The mini company of checkpoint 4 (200 made-up texts) is written; each runs on it, on 30 records and 10 questions; real cost and speed known |
@@ -55,7 +55,8 @@ Every framework and every opponent gets a small wrapper with the same four comma
 
 | File | One line holds | Where |
 |---|---|---|
-| `records.jsonl` | `id`, `part` (which source), `text`, `tok`, `hidden_numbers` (official company numbers; **never shown to any system**) | Draft: private storage |
+| `records.jsonl`, `update_records.jsonl` | `id`, `source`, `set`, `period`, `text`, `tokens`, `cleaned`. A system gets only `id` and `text` | Private storage, `dataset/` |
+| `record_keys.jsonl`, `companies.jsonl` | Official company numbers, and the names and records of each firm. **Never shown to any system** | Private storage, `dataset/keys/` |
 | `questions.jsonl` | `id`, `kind`, `text`, `start` (the thing meant), `needed_records`, `needed_values`, `answer`, `accepted`, `proof` | Private only |
 | `answers.jsonl` | `system`, `build` (A, B, C), `try` (1, 2, 3), `question`, `answer`, `evidence` | Private until the test is over |
 | `graph_things.jsonl`, `graph_links.jsonl` | Name, type, `records` | After the test |
@@ -76,7 +77,11 @@ Every framework and every opponent gets a small wrapper with the same four comma
 
 Main AI model: Claude Haiku 5.5. Second maker: DeepSeek. Machine: 4 processor cores, 15 GB of memory, no graphics card.
 
-## Make the draft records again
+## Make the records again
+
+**Curated data set from the drafts:** `python work/scripts/v2_data/curate_dataset.py <private storage> <folder with the CorporateBench files>`. It needs only tiktoken, calls no AI, takes a few seconds and gives the same files each time.
+
+### Make the draft records again
 
 Scripts are in `work/scripts/v2_data/`; what each source is and its licence stands in `paper/16-data.md`. Order: `pull_cf_details.py` and `pull_fts_trafford.py` (notices), `build_corpus.py`, which also writes the list of company numbers, then `pull_company_records.py` and `pull_gleif_parents.py`, which need that list, then `measure_corpus.py` and `count_supply.py`. The first lines of each script say how to run it. `measure_corpus.py` makes three sizes: S (1,242, the practice set), M (3,358) and L (11,745). The main set of 2,717 is size M without the part `slavery_sister`, the sister firms. The finished draft is saved too, so there is no need to download everything again (see [work/DATA.md](../work/DATA.md)).
 
