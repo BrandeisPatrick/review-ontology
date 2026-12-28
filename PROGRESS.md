@@ -1,0 +1,63 @@
+# Progress
+
+**Last updated:** December 28, 2026, 00:45 New York time. Change this page in the same commit as the work.
+
+**In one line:** the plan is finished and two AI critics back it. The owner has not approved it. Nothing has been launched, and $0 has been spent on AI calls.
+
+## Where we are
+
+| No. | Step (details in [plan/DESIGN.md](plan/DESIGN.md)) | State |
+|---|---|---|
+| | Read what exists, first search, choice of five | Done |
+| | Draft records built and measured, no AI used | Done, not cleaned yet |
+| | Plan, goal, scoring sheet, costs, odds | Done, version 2 |
+| | Review by three pairs of fresh AI critics | Done, the last pair backs it |
+| **0** | **Owner's yes** | **Waiting. Everything below waits for it** |
+| 1 | Finish the search | Not started |
+| 2 | Clean the records | Not started |
+| 3 | Questions and key | Not started; 20 sample questions wait for the owner's yes or no (private) |
+| 4 | Gateway and scoring program | Not started |
+| 5 | Adapters and start check | Not started; all five frameworks were installed once, none was started |
+| 6 | Practice round | Not started |
+| 7 to 9 | Freeze, main test, cross-checks | Not started |
+| 10 | AI agent extra | Not decided |
+| 11 | Report | Not started |
+
+## Open decisions, only for the owner
+
+| Decision | Our advice |
+|---|---|
+| Approve the goal and up to $250 for AI calls, or only the practice round for up to $50 | The full $250. It stops by itself if practice shows that it will not fit |
+| AI agent extra, up to $16 | Yes, after the main test |
+| Side test on ontologies, about $47 | Decide after the practice round |
+| Which sample questions no business would ask | Strike them before the real questions are written |
+
+Also needed from the owner after a yes: `DEEPSEEK_API_KEY` with about $20 of credit (only for step 9), and a spending limit in both AI accounts.
+
+## Next step
+
+- **Now:** wait for the owner. Checking sources and improving the plan are fine. Start nothing.
+- **After a yes:** make `GOAL.md`, then steps 1 to 4. They cost next to nothing. Step 5 is the first that costs money.
+
+## What we know so far
+
+- In a July 2026 test on made-up company files, simple keyword search beat all four graph frameworks (2607.26497).
+- The closest study on real business pages (Samsung, 2605.27164) had no keyword search and showed no result on hops, consistency or money.
+- We expect costs of $190 to $215. In the worst case the test could need up to $400; then we cut or stop at $250.
+- Our odds rest on guessed noise. "Cannot tell" is a likely answer for some frameworks.
+
+## Known holes
+
+- Nobody knows if the five finish on these records, or what Wikontic costs. Step 5 finds out.
+- A few e-mail addresses and phone numbers are still in the draft records, and about 160 supplier names may be private persons. So the records are not public yet.
+- The exact licence of the UK company records is still open.
+- About half of the suppliers in the newest register have no company number, so linked questions leave them out.
+
+## History
+
+| Date | What |
+|---|---|
+| December 27, 2026 | Project started as a review of ready-made ontologies. First plan written; never approved |
+| December 27, late evening | The owner turned the question to knowledge graph frameworks: five of them, on real data, measured by right answers, cost, hops and consistency |
+| December 28, 00:41 | New plan backed by both critics and brought to the owner |
+| December 28, 00:45 | The owner asked for instructions, design and progress in the repository, and for nothing to be launched |

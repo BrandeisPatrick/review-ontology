@@ -2,11 +2,22 @@
 
 A search for frameworks that turn business records into a knowledge graph, and a side-by-side test of five of them against plain search and a normal database. Written for business readers.
 
-**Status, December 28, 2026:** plan proposed, not yet approved. No test has been run. The project began as a review of ready-made ontologies; those notes are kept.
+**Status, December 28, 2026:** plan proposed, not yet approved. Nothing has been launched. The project began as a review of ready-made ontologies; those notes are kept.
+
+## Start here
+
+| If you want to | Open |
+|---|---|
+| Take over the work, as an agent or a person | [AGENTS.md](AGENTS.md): what we do, what is allowed, how to work |
+| See what is done and what comes next | [PROGRESS.md](PROGRESS.md) |
+| Read the plan | [plan/PLAN.md](plan/PLAN.md), page one first |
+| Build the test | [plan/DESIGN.md](plan/DESIGN.md) and [plan/scoring.md](plan/scoring.md) |
+
+## Folders
 
 | Folder | What it holds |
 |---|---|
-| `plan/` | The proposed plan and goal, with the budget and odds calculations |
+| `plan/` | The proposed plan and goal, the design, the scoring sheet, and the budget and odds calculations |
 | `notes/v2/` | Reading notes for this plan: frameworks, comparisons, hops and consistency, data, agent behaviour |
 | `notes/` | Earlier notes on ontologies, data, cost and tools |
 | `licences/` | Licence of each ontology and data set we looked at |
