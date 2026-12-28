@@ -36,8 +36,8 @@ if __name__=='__main__':
     R=[run(k) for k in range(3)]
     print(f"{'US$':78s}  low   middle    high")
     for n in R[0]: print(f"{n:78s}"+''.join(f"{r[n]:8.1f}" for r in R))
-    for st in '123AB': print(f"{'Step '+st+' with 15% reserve':78s}"+''.join(f"{1.15*sum(v for n,v in r.items() if n[0]==st):8.1f}" for r in R))
-    t=[sum(v for n,v in r.items() if n[0] in '123') for r in R]; print(f"{'Steps 1 to 3':78s}"+''.join(f"{x:8.1f}" for x in t)); print(f"{'Steps 1 to 3 with 15% reserve':78s}"+''.join(f"{x*1.15:8.1f}" for x in t))
+    for st in '123AB': print(f"{'Stage '+st+' with 15% reserve':78s}"+''.join(f"{1.15*sum(v for n,v in r.items() if n[0]==st):8.1f}" for r in R))
+    t=[sum(v for n,v in r.items() if n[0] in '123') for r in R]; print(f"{'Stages 1 to 3':78s}"+''.join(f"{x:8.1f}" for x in t)); print(f"{'Stages 1 to 3 with 15% reserve':78s}"+''.join(f"{x*1.15:8.1f}" for x in t))
     print('\nFor a manager (Haiku 5.5, main set): one build | 1,000 questions | first year = 1 build + 12 updates of 7% + 12,000 questions')
     for f in SIX: print(f"  {f:11s}",' | '.join('/'.join(f"{x:.2f}" for x in v) for v in ([b(f,'medium','haiku',k) for k in range(3)],[1000*c('haiku',ASK[f][k]) for k in range(3)],[b(f,'medium','haiku',k)*1.84+12000*c('haiku',ASK[f][k]) for k in range(3)])))
     for f,v in RESERVE_BUILD.items(): print(f'  reserve {f}: one build','/'.join(f"{TEXTS['medium']*c('haiku',x):.2f}" for x in v))
@@ -47,5 +47,5 @@ if __name__=='__main__':
     wa=[200*6*c('haiku',ASK['Wikontic'][k]) for k in range(3)]; ga=[200*3*c('haiku',ASK['GraphRAG'][k]) for k in range(3)]
     print('  OPTION, two more Wikontic builds and their answers:',f3([w[k]+wa[k] for k in range(3)]),'| total with it:',f3([t[k]+w[k]+wa[k] for k in range(3)]))
     print('  cut 1, one GraphRAG build and its answers less:',f3([g[k]+ga[k] for k in range(3)]),'| cut 2, no e-mails:',f3(e)); print('  total after cut 1 / after cut 2:',f3([t[k]-g[k]-ga[k] for k in range(3)]),'|',f3([t[k]-g[k]-ga[k]-e[k] for k in range(3)]))
-    print('  step 1:',f3(step1),'| after the practice cut (5 settings, one try each):',f3([step1[k]-half[k] for k in range(3)])); print('  DeepSeek alone:',f3([r['3 Second maker (DeepSeek): builds the cheap graphs, answers 200 on all'] for r in R]))
+    print('  stage 1:',f3(step1),'| after the practice cut (5 settings, one try each):',f3([step1[k]-half[k] for k in range(3)])); print('  DeepSeek alone:',f3([r['3 Second maker (DeepSeek): builds the cheap graphs, answers 200 on all'] for r in R]))
     print('  plain search',' | - | '+'/'.join(f"{1000*c('haiku',PLAIN[k]):.2f}" for k in range(3)),'| first year','/'.join(f"{12000*c('haiku',PLAIN[k]):.0f}" for k in range(3)))

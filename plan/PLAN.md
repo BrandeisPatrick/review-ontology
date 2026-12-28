@@ -123,7 +123,7 @@ All systems, graphs and opponents, answer in **one go**. An AI agent that search
 
 | Verdict | Rule, checked in this order |
 |---|---|
-| Better | At least 5 ahead, and the whole 95% range above zero, widened because ten comparisons are made (five frameworks, two question sets) |
+| Better | At least 5 ahead, and the whole 95% range above zero, widened because ten comparisons are made against each opponent (five frameworks, two question sets) |
 | Worse | At least 5 behind, and the whole widened range below zero |
 | No big gain | Less than 5 ahead, and the top of the 90% range under 10. A gain of 10 or more is very unlikely. **A gain of 5 to 9 is not ruled out** |
 | Cannot tell | Anything else |
@@ -217,13 +217,13 @@ It comes last in the report, but it is frozen before the hidden questions open, 
 
 **Cost:** $16 at most, and no time from you. If it proves dearer (our high estimate is $36), we ask each question fewer times. It can only prove gaps of about 12 points or more. **Our advice:** yes, as two pages at the end: a check on real records, not a new discovery. We start it only after the main test. With several agents or planted false facts it becomes a paper of its own, and we would suggest that as a future study.
 
-# 6. Steps, cost and time
+# 6. Stages, cost and time
 
-| Step | What | Expected | Limit | What you hold if we stop here |
+| Stage | What | Expected | Limit | What you hold if we stop here |
 |---|---|---|---|---|
 | 1. Practice | Start check with 30 records each; tuning; 60 questions; small graphs, built twice (GraphRAG and Wikontic once); finish the search | $38 | $50 | The finished search, real prices, a first picture |
 | 2. Main test | 200 hidden questions; 3 builds each, Wikontic once; one update | $125 | | The main result |
-| 3. Cross-checks | DeepSeek; the made-up e-mails | $24 | $200 for steps 2 and 3 | The full report |
+| 3. Cross-checks | DeepSeek; the made-up e-mails | $24 | $200 for stages 2 and 3 | The full report |
 | **Total** | | **$187** ($215 with a reserve of 15%) | **$250** | |
 | Two more Wikontic builds, if the money allows | Gives Wikontic a consistency score | $56 | inside the $250 | |
 | Extra, only with your yes | Agent on graphs and on plain search | $14 | $16 | |
@@ -235,7 +235,7 @@ It comes last in the report, but it is frozen before the hidden questions open, 
 - **A cap for Wikontic:** at most 90,000 word pieces per question, because the AI model costs five times more above 100,000.
 - **What a buyer would pay for AI,** one build of these records: about $20 each for GraphRAG and Wikontic, $2 for HippoRAG 2, $1 for Lightfoot, close to $0 for LinearRAG. 1,000 questions: about $11 for Wikontic, $1 to $2 for the others and for plain search. Set-up work costs far more than this.
 - **Not counted:** this chat's own work, which runs on your Claude plan. Runpod is not needed.
-- **First after your yes:** the questions and answer key, the start check, then the practice round. We give no end date yet: the start check measures the speed.
+- **First after your yes:** finish the search, clean the records, write the questions and the answer key, then the start check and the practice round. We give no end date yet: the start check measures the speed.
 
 **Your time: about 30 minutes.** 10 minutes now for the 20 sample questions, and later 20 minutes to check 20 answers.
 
@@ -246,7 +246,8 @@ It comes last in the report, but it is frozen before the hidden questions open, 
 3. more than 2% of the 200 hidden answers are wrong at the source, even after one repair of the whole key;
 4. we cannot prove 150 hidden questions, or the linked ones rest on fewer than 50 suppliers;
 5. the forecast passes $250 after the fixed cuts;
-6. a new study already answers the question.
+6. a new study already answers the question;
+7. the work can go on only by changing the goal.
 
 # 7. The report
 

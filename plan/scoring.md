@@ -77,4 +77,4 @@ One gateway passes every call to the AI model: lowest thinking level, no randomn
 | HippoRAG 2, LinearRAG, Lightfoot | The maker's normal question mode |
 | Wikontic | One question to the graph, one answer; its mode that splits a question into up to five rounds is off |
 | Database | One query written by the AI; one more try only if the query fails to run |
-| Keyword and combined search | One search with the question as it stands, then one answer |
+| Keyword search, and combined search (keywords plus meaning, best hits sorted again) | One search with the question as it stands, then one answer |

@@ -12,7 +12,7 @@ We test whether turning messy business records into a knowledge graph beats plai
 
 | Allowed now | Not allowed before the owner's yes |
 |---|---|
-| Read, search, check sources | Any call to a paid AI model |
+| Read, check sources, look things up (the counted search of step 1 waits) | Any call to a paid AI model |
 | Improve the plan, the notes and these pages | Starting a framework, a test or a practice run |
 | Have the plan reviewed | Writing the real test questions |
 | | Renting machines, spending, training a model |
@@ -26,19 +26,19 @@ Always ask the owner before you: spend more than the approved limit, publish or 
 | Place | What | Who can see it |
 |---|---|---|
 | This repository, branch `project` | Plan, design, notes, code, shareable data | Everyone |
-| Hugging Face data set `review-ontology-private`, on the owner's account | Test questions and answers, ratings, critics' reviews, work log, draft records, full project history | Only the owner |
+| Hugging Face data set `BrandeisPatrick/review-ontology-private` | Test questions and answers, ratings, critics' reviews, work log, draft records, full project history | Only the owner |
 | The owner's `manuscripts` repository | The finished report, only after the owner's yes to the text | Everyone |
 
 - **With access to the private data set:** download it and run `git clone project_full_history.bundle ontology-review`. Work there. `private_tools/build_public.py` makes this public copy; do not edit the public copy by hand, or your change is lost at the next build.
-- **Without it:** you can still check sources, improve notes and build code. Leave the questions and the log to an agent who has access.
-- **Machines are wiped.** Save to both places after each step.
+- **Without it:** you can still check sources, notes and plan. Commit your change here on `project` and say in the commit message that it must be copied into the private project, or the next build removes it. Leave the questions and the log to an agent who has access.
+- **Machines are wiped.** Save to both places after each step. The owner has allowed this for plans, code, notes and shareable data here, and for everything private there. Anything else that would become public needs a new yes.
 
 ## How to work
 
 1. Read `GOAL.md` (once it exists) before each step and after each break. Only the owner can change it.
 2. Take the next open step in PROGRESS.md. DESIGN.md says what goes in, what comes out and when it is done.
 3. Small steps. Log each one with date, time, settings and versions in the private `LOG.md`. Report failures as they are.
-4. **Never move a threshold.** The verdict rules, the scoring sheet and the hidden questions are frozen before the main test.
+4. **Never move a threshold.** The verdict rules lock with the goal. The scoring sheet is frozen after its test on 30 hand-made cases, before the practice round. The hidden questions and all settings are frozen before the main test.
 5. At each checkpoint (plan, first results, main claims, final text), two fresh critics with no background read only the goal and the work: one as a paying manager, one as the data engineer who must build it. Fix what is valid, write down why the rest was not taken, and check again.
 6. Update PROGRESS.md in the same commit as the work.
 7. Write to the owner in a few short lines: the result first, then what you need. The owner has little time and is not a specialist.

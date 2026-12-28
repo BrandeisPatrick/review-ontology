@@ -7,18 +7,18 @@
 **Scope.**
 - A systematic search for frameworks that build a knowledge graph with an AI model and answer from it, with written rules and counts.
 - A fair test of five: GraphRAG, HippoRAG 2, LinearRAG, Wikontic, Lightfoot. Reserves: LightRAG, RAGU.
-- Opponents: keyword search; combined search; a database with SQL; no records; the right records handed over.
+- Opponents: keyword search; combined search (keywords plus meaning, best hits sorted again); a database with SQL; no records; the right records handed over.
 - At the end, one framework of our own, frozen before the hidden questions open.
 - Real, public, messy records about Trafford Council's suppliers: short records, mostly from tables, plus notices with free text. 200 hidden questions, 95 of them linked (facts from two to four records). A look at 353 made-up e-mails as a separate hint.
 - Only if the owner says yes: one AI agent (a helper that searches step by step) on the graphs against the same agent on plain search.
 
-**Measures.** Right answers. Cost (build, update, 1,000 questions, and from how many questions a month it pays off). Found within the needed hops, and right evidence reached. Same answer 3 times, dependable (right 3 times), same but wrong. The exact rules stand in the scoring sheet (scoring.md), locked with this goal.
+**Measures.** Right answers. Cost (build, update, 1,000 questions, and from how many questions a month it pays off). Found within the needed hops, and right evidence reached. Same answer 3 times, dependable (right 3 times), same but wrong. The exact rules stand in the scoring sheet (scoring.md). It is frozen after a test on 30 hand-made cases, before the practice round.
 
 **Verdict rules, fixed before any run.** A **gap** is a difference in right answers, in points out of 100. Each framework gets four verdicts by the same rules: against plain search and against the database, each on all 200 questions and on the 95 linked ones.
 
 | Verdict | Rule, checked in this order |
 |---|---|
-| Better | At least 5 ahead, and the whole 95% range above zero, widened because ten comparisons are made (five frameworks, two question sets) |
+| Better | At least 5 ahead, and the whole 95% range above zero, widened because ten comparisons are made against each opponent (five frameworks, two question sets) |
 | Worse | At least 5 behind, and the whole widened range below zero |
 | No big gain | Less than 5 ahead, and the top of the 90% range under 10. A gain of 10 or more is very unlikely. **A gain of 5 to 9 is not ruled out** |
 | Cannot tell | Anything else |
@@ -61,11 +61,11 @@ If the graph does not beat plain search, we only state the result: "Against a no
 2. plain search or the database already gets over 90% right in practice: that would itself be the answer, and the owner decides if a harder test is worth paying for;
 3. more than 2% of the 200 hidden answers are wrong at the source, even after one repair of the whole key;
 4. we cannot prove 150 hidden questions, or the linked ones rest on fewer than 50 suppliers;
-5. the forecast passes $250 after the fixed cuts;
+5. the forecast passes $250 after the cuts listed in the plan, section 6;
 6. a new study already answers the question;
 7. the work can go on only by changing this goal.
 
-**Budget.** At most $250 for paid model calls: $50 practice, $200 main test and cross-checks. The main test starts only if its forecast fits after the fixed cuts. Agent test: at most $16 more, only with the owner's yes. Runpod share: $0. No model training.
+**Budget.** At most $250 for paid model calls: $50 practice, $200 main test and cross-checks. The main test starts only if its forecast fits after those cuts. If the owner approves only the practice round, the limit is $50, the work stops after it, and the rest needs a new yes. Agent test: at most $16 more, only with the owner's yes. Rented machines (Runpod): $0. No model training.
 
 **Limits.** No employer or client data. Licences written down. No vendor claim stands as a finding. Claude's role is stated. Thresholds never move.
 

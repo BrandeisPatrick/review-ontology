@@ -53,8 +53,11 @@ Plus five general web searches (new frameworks 2026; enterprise and schema-guide
 **Holes in the search**
 
 - Three arXiv strings failed (the site refused with "too many requests"): GraphRAG from June 2026; graph plus retrieval from June 2026; knowledge graph construction for enterprise. OpenAlex B1, B2, B3 and B6 cover much of the same ground.
+  - A1: `all:GraphRAG AND submittedDate:[202606010000 TO 202612312359]`
+  - A2: `(ti:"graph" AND abs:"retrieval-augmented generation" AND (abs:"knowledge graph" OR abs:hypergraph)) AND submittedDate:[202606010000 TO 202612312359]`
+  - A5: `(abs:"knowledge graph construction" AND abs:"large language model" AND (abs:enterprise OR abs:business OR abs:industrial)) AND submittedDate:[202501010000 TO 202612312359]`
 - OpenAlex B1 had 601 hits; I took 200. So 401 records from June to December 2026 were not seen under that string.
-- The other 665 joined records were passed over by a machine rule (title does not start with a method name), not by reading. A framework with a plain title can be missed.
+- The other 665 joined records were passed over by a machine rule (title does not start with a method name), not by reading. A framework with a plain title can be missed. On December 28 about 250 of these titles were read by eye: no better candidate. About 410 are still unread.
 - Semantic Scholar refused the request. I did not go through the ACL, VLDB, ICLR, NeurIPS, KDD or WWW lists page by page.
 - GitHub web pages were blocked here. I read licence files, readme files and last-commit dates instead. Star counts are not available.
 

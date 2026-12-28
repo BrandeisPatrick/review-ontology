@@ -7,7 +7,7 @@ For the agent who builds it. **Nothing on this page has been built, except the s
 ```mermaid
 flowchart TD
   R["2,717 records<br/>one text each"] --> F["Five frameworks<br/>and our own"]
-  R --> O["Opponents:<br/>keyword, combined, database"]
+  R --> O["Opponents: keyword, combined,<br/>database, no records,<br/>right records handed over"]
   Q["200 hidden questions<br/>private"] --> F
   Q --> O
   G["One gateway:<br/>counts every AI call"] --- F
@@ -27,19 +27,19 @@ Do them in this order. A step is done only when its last column is true.
 | No. | Step | Goes in | Comes out | Done when |
 |---|---|---|---|---|
 | 0 | **Owner's yes** | `GOAL-PROPOSED.md` | `GOAL.md` with date and words | The owner approved in the main chat |
-| 1 | Finish the search | Search strings in `notes/v2/12-frameworks.md` | Updated list of frameworks and counts | 3 failed strings, 401 uncollected hits, about 410 unread titles and conference lists are done |
-| 2 | Clean the records | Draft records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons; sister firms left out |
-| 3 | Questions and key | Records, official company numbers | 60 practice and 200 hidden questions with proofs (private) | A helper who has not seen the key answers all 200; at most 2% wrong; the owner checked 20 |
+| 1 | Finish the search | Search strings and list of holes in `notes/v2/12-frameworks.md`; raw results (private) | Updated list of frameworks and counts | 3 failed strings, 401 uncollected hits, about 410 unread titles and conference lists are done; two AI models screened each record (about $0.60) |
+| 2 | Clean the records | Draft records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons; sister firms (other companies of the same group, which no question uses) left out; about 190 extra records set aside for the update in step 8, taken from suppliers outside the main set |
+| 3 | Questions and key | Records, official company numbers; the made-up e-mails | 60 practice and 200 hidden questions with proofs; 60 of the hidden ones in two other wordings; 100 questions on the e-mails (all private) | A helper who has not seen the key answers all 200; at most 2% wrong; the owner checked 20 |
 | 4 | Gateway and scoring program | `scoring.md` | Code and 30 hand-made cases | All 30 cases score as expected |
-| 5 | One adapter for each system | Framework code, fixed versions | Same four commands for all (below) | Each runs on 30 records and 10 questions; real cost and speed known |
-| 6 | Practice round | 1,242 records, 60 questions | First picture, measured noise, forecast | At most $50 spent; stop rules checked; first two critics have read it |
+| 5 | One adapter for each system, ours included (idea in PLAN.md, section 4) | Framework code, fixed versions | Same four commands for all (below) | Each runs on 30 records and 10 questions; real cost and speed known |
+| 6 | Practice round | 1,242 records for all, then the full 2,717 for the opponents only; 60 questions; at most 10 tuning tries for each system | First picture, measured noise, forecast | At most $50 spent; stop rules checked; first two critics have read it |
 | 7 | Freeze | All settings, our own framework | A tagged commit | Nothing changes after this |
-| 8 | Main test | 2,717 records, 200 hidden questions | Answers, graphs, costs | 3 builds each, Wikontic probably 1; one update of 7% new records |
+| 8 | Main test | 2,717 records, 200 hidden questions, 60 reworded | Answers, graphs, costs | 3 builds each, Wikontic probably 1; 3 tries for each build; one update with the 190 extra records |
 | 9 | Cross-checks | DeepSeek; 353 made-up e-mails | "Confirmed" or "not confirmed" | Both are scored |
 | 10 | AI agent extra | Finished graphs | Two pages | **Only if the owner said yes to it** |
 | 11 | Report | All results | Text for business readers | Two critics back it, then the owner says yes |
 
-The start check (step 5) is the first step that costs money. Before step 8, the forecast with a reserve of 15% must fit under $250. The cuts, if it does not, stand in PLAN.md, section 6.
+PLAN.md, section 6, groups these steps into three **stages** with a budget each: practice (steps 1 to 6), main test (7 and 8), cross-checks (9). Apart from about $0.60 for screening in step 1, the start check in step 5 is the first spending. Before step 8, the forecast with a reserve of 15% must fit under $250. The cuts, if it does not, stand in PLAN.md, section 6.
 
 ## One adapter for each system
 
@@ -71,14 +71,15 @@ Every framework and every opponent gets a small wrapper with the same four comma
 | LinearRAG | github.com/DEEP-PolyU/LinearRAG at `bcc94e6` | GPL-3.0 |
 | Wikontic | github.com/screemix/Wikontic at `6c72b69` | MIT |
 | Lightfoot | github.com/udayallu-ml/Lightfoot-GraphRAG at `fbba969` | MIT |
-| Reserve: RAGU | github.com/RaguTeam/RAGU at `abd3f29` | MIT |
-| Reserve: LightRAG | Package version to be fixed at step 5 | MIT |
+| First reserve: LightRAG | Package version to be fixed at step 5 | MIT |
+| Second reserve (first for Wikontic): RAGU | github.com/RaguTeam/RAGU at `abd3f29` | MIT |
+| Model for meaning search | **Not chosen yet.** Choose in step 4: open licence, runs without a graphics card, works with all systems that let you choose. Write it here | |
 
 Main AI model: Claude Haiku 5.5. Second maker: DeepSeek. Machine: 4 processor cores, 15 GB of memory, no graphics card.
 
 ## Make the draft records again
 
-Scripts are in `scripts/v2_data/`; what each source is and its licence stands in `notes/v2/16-data.md`. Order: the `pull_*.py` scripts, `build_corpus.py`, `measure_corpus.py`, `count_supply.py`. The first lines of each script say how to run it. `measure_corpus.py` still puts the sister firms into size M (3,358 texts); leave out the part `slavery_sister` to get the main set of 2,717. The finished draft is also in the private data set, so there is no need to download everything again.
+Scripts are in `scripts/v2_data/`; what each source is and its licence stands in `notes/v2/16-data.md`. Order: `pull_cf_details.py` and `pull_fts_trafford.py` (notices), `build_corpus.py`, which also writes the list of company numbers, then `pull_company_records.py` and `pull_gleif_parents.py`, which need that list, then `measure_corpus.py` and `count_supply.py`. The first lines of each script say how to run it. `measure_corpus.py` makes three sizes: S (1,242, the practice set), M (3,358) and L (11,745). The main set of 2,717 is size M without the part `slavery_sister`, the sister firms. The finished draft is also in the private data set, so there is no need to download everything again.
 
 ## Traps we already know
 

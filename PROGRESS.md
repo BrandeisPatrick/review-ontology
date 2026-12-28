@@ -1,6 +1,6 @@
 # Progress
 
-**Last updated:** December 28, 2026, 00:45 New York time. Change this page in the same commit as the work.
+**Last updated:** December 28, 2026, 00:50 New York time. Change this page in the same commit as the work.
 
 **In one line:** the plan is finished and two AI critics back it. The owner has not approved it. Nothing has been launched, and $0 has been spent on AI calls.
 
@@ -32,12 +32,13 @@
 | Side test on ontologies, about $47 | Decide after the practice round |
 | Which sample questions no business would ask | Strike them before the real questions are written |
 
-Also needed from the owner after a yes: `DEEPSEEK_API_KEY` with about $20 of credit (only for step 9), and a spending limit in both AI accounts.
+Also needed from the owner after a yes: `DEEPSEEK_API_KEY` with about $20 of credit (a few cents of it in step 1, the rest in step 9), and a spending limit in both AI accounts.
 
 ## Next step
 
 - **Now:** wait for the owner. Checking sources and improving the plan are fine. Start nothing.
-- **After a yes:** make `GOAL.md`, then steps 1 to 4. They cost next to nothing. Step 5 is the first that costs money.
+- **After a yes to $250:** make `GOAL.md`, then steps 1 to 4. They cost under $1 (two AI models screen titles and abstracts in step 1). Step 5 is the first real spending.
+- **After a yes to the $50 practice round only:** the same, but stop after step 6, report the first picture and the real prices, and ask again.
 
 ## What we know so far
 
