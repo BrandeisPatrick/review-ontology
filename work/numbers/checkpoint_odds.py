@@ -1,4 +1,4 @@
-"""Odds and costs behind the pass rules in CHECKPOINTS.md. No model is called. Costs come from cost.py; noise guesses from power.py (0.33, 0.42, 0.50)."""
+"""Odds and costs behind the pass rules in checkpoints/. No model is called. Costs come from cost.py; noise guesses from power.py (0.33, 0.42, 0.50)."""
 import sys; sys.dont_write_bytecode=True
 from math import comb,sqrt,erf
 from cost import *

@@ -1,0 +1,978 @@
+date,title,found_in,link
+2024-04-24,From Local to Global: A Graph RAG Approach to Query-Focused Summarization,arXiv,https://arxiv.org/abs/2404.16130
+2024-08-08,Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2408.04187
+2024-08-18,Enhancing Startup Success Predictions in Venture Capital: A GraphRAG Augmented Multivariate Time Series Method,arXiv,https://arxiv.org/abs/2408.09420
+2024-09-26,Enhancing Structured-Data Retrieval with GraphRAG: Soccer Data Case Study,arXiv,https://arxiv.org/abs/2409.17580
+2024-11-06,LEGO-GraphRAG: Modularizing Graph-based Retrieval-Augmented Generation for Design Space Exploration,arXiv,https://arxiv.org/abs/2411.05844
+2024-11-07,AMSnet-KG: A Netlist Dataset for LLM-based AMS Circuit Auto-Design Using Knowledge Graph RAG,arXiv,https://arxiv.org/abs/2411.13560
+2024-11-29,Knowledge Management for Automobile Failure Analysis Using Graph RAG,arXiv,https://arxiv.org/abs/2411.19539
+2024-12-08,"Mixture-of-PageRanks: Replacing Long-Context with Real-Time, Sparse GraphRAG",arXiv,https://arxiv.org/abs/2412.06078
+2024-12-11,Leveraging Graph-RAG and Prompt Engineering to Enhance LLM-Based Automated Requirement Traceability and Compliance Checks,arXiv,https://arxiv.org/abs/2412.08593
+2024-12-12,OG-RAG: Ontology-Grounded Retrieval-Augmented Generation For Large Language Models,both,https://arxiv.org/abs/2412.15235
+2024-12-31,Retrieval-Augmented Generation with Graphs (GraphRAG),arXiv,https://arxiv.org/abs/2501.00309
+2025-01-01,HG-InsightLog: Context Prioritization and Reduction for Question Answering with Non-Natural Language Construct Log Data,OpenAlex,https://doi.org/10.18653/v1/2025.findings-acl.1214
+2025-01-15,Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching,arXiv,https://arxiv.org/abs/2501.08686
+2025-01-23,GraphRAG under Fire,arXiv,https://arxiv.org/abs/2501.14050
+2025-01-24,GraPPI: A Retrieve-Divide-Solve GraphRAG Framework for Large-scale Protein-protein Interaction Exploration,arXiv,https://arxiv.org/abs/2501.16382
+2025-01-26,How to Mitigate Information Loss in Knowledge Graphs for GraphRAG: Leveraging Triple Context Restoration and Query-Driven Feedback,arXiv,https://arxiv.org/abs/2501.15378
+2025-01-30,Leveraging LLM Agents for Automated Optimization Modeling for SASP Problems: A Graph-RAG based Approach,arXiv,https://arxiv.org/abs/2501.18320
+2025-02-11,Graph RAG-Tool Fusion,arXiv,https://arxiv.org/abs/2502.07223
+2025-02-13,KET-RAG: A Cost-Efficient Multi-Granular Indexing Framework for Graph-RAG,arXiv,https://arxiv.org/abs/2502.09304
+2025-02-17,RAG vs. GraphRAG: A Systematic Evaluation and Key Insights,both,https://arxiv.org/abs/2502.11371
+2025-02-26,OntologyRAG: Better and Faster Biomedical Code Mapping with Retrieval-Augmented Generation (RAG) Leveraging Ontology Knowledge Graphs and Large Language Models,arXiv,https://arxiv.org/abs/2502.18992
+2025-03-02,ER-RAG: Enhance RAG with ER-Based Unified Modeling of Heterogeneous Data Sources,arXiv,https://arxiv.org/abs/2504.06271
+2025-03-06,In-depth Analysis of Graph-based RAG in a Unified Framework,arXiv,https://arxiv.org/abs/2503.04338
+2025-03-09,ROGRAG: A Robustly Optimized GraphRAG Framework,arXiv,https://arxiv.org/abs/2503.06474
+2025-03-10,Talking to GDELT Through Knowledge Graphs,arXiv,https://arxiv.org/abs/2503.07584
+2025-03-12,What's In Your Field? Mapping Scientific Research with Knowledge Graphs and Large Language Models,arXiv,https://arxiv.org/abs/2503.09894
+2025-03-13,FG-RAG: Enhancing Query-Focused Summarization with Context-Aware Fine-Grained Graph RAG,arXiv,https://arxiv.org/abs/2504.07103
+2025-03-18,Empowering GraphRAG with Knowledge Filtering and Integration,arXiv,https://arxiv.org/abs/2503.13804
+2025-03-18,Enhancing LLM Generation with Knowledge Hypergraph for Evidence-Based Medicine,both,https://arxiv.org/abs/2503.16530
+2025-03-25,Motif Counting in Complex Networks: A Comprehensive Survey,arXiv,https://arxiv.org/abs/2503.19573
+2025-03-27,HyperGraphRAG: Retrieval-Augmented Generation via Hypergraph-Structured Knowledge Representation,both,https://arxiv.org/abs/2503.21322
+2025-03-30,Hyper-RAG: Combating LLM Hallucinations using Hypergraph-Driven Retrieval-Augmented Generation,both,https://arxiv.org/abs/2504.08758
+2025-04-02,PolyG: Adaptive Graph Traversal for Diverse GraphRAG Questions,arXiv,https://arxiv.org/abs/2504.02112
+2025-04-06,Hierarchical Planning for Complex Tasks with Knowledge Graph-RAG and Symbolic Verification,arXiv,https://arxiv.org/abs/2504.04578
+2025-04-12,Semantic Commit: Helping Users Update Intent Specifications for AI Memory at Scale,arXiv,https://arxiv.org/abs/2504.09283
+2025-04-14,RAKG:Document-level Retrieval Augmented Knowledge Graph Construction,arXiv,https://arxiv.org/abs/2504.09823
+2025-04-15,Exploring the Role of Knowledge Graph-Based RAG in Japanese Medical Question Answering with Small-Scale LLMs,arXiv,https://arxiv.org/abs/2504.10982
+2025-04-15,NodeRAG: Structuring Graph-based RAG with Heterogeneous Nodes,arXiv,https://arxiv.org/abs/2504.11544
+2025-04-20,"Impacto neurofisiológico de XAI em tarefas de programação: uma avaliação crossmodal de Guardrails, RAG, RAFT, MoE e HoT",OpenAlex,https://openalex.org/W7215731316
+2025-04-23,LLM-assisted Graph-RAG Information Extraction from IFC Data,arXiv,https://arxiv.org/abs/2504.16813
+2025-04-28,OpenTCM: A GraphRAG-Empowered LLM-based System for Traditional Chinese Medicine Knowledge Retrieval and Diagnosis,arXiv,https://arxiv.org/abs/2504.20118
+2025-04-28,Tripartite-GraphRAG via Plugin Ontologies,arXiv,https://arxiv.org/abs/2504.19667
+2025-04-29,"An Ontology-Driven Graph RAG for Legal Norms: A Structural, Temporal, and Deterministic Approach",arXiv,https://arxiv.org/abs/2505.00039
+2025-05-16,SubGCache: Accelerating Graph-based RAG with Subgraph-level KV Cache,arXiv,https://arxiv.org/abs/2505.10951
+2025-05-22,Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization,arXiv,https://arxiv.org/abs/2505.16348
+2025-05-30,E^2GraphRAG: Advancing the Empirical Pareto Frontier in Efficiency and Effectiveness for Graph-based RAG,arXiv,https://arxiv.org/abs/2505.24226
+2025-05-31,How Significant Are the Real Performance Gains? An Unbiased Evaluation Framework for GraphRAG,arXiv,https://arxiv.org/abs/2506.06331
+2025-06-02,Retrieval-Augmented Generation of Ontologies from Relational Databases,arXiv,https://arxiv.org/abs/2506.01232
+2025-06-03,GraphRAG-Bench: Challenging Domain-Specific Reasoning for Evaluating Graph Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2506.02404
+2025-06-04,Stronger Baselines for Retrieval-Augmented Generation with Long-Context Language Models,arXiv,https://arxiv.org/abs/2506.03989
+2025-06-09,"LlamaRec-LKG-RAG: A Single-Pass, Learnable Knowledge Graph-RAG Framework for LLM-Based Ranking",arXiv,https://arxiv.org/abs/2506.07449
+2025-06-11,KG-Infused RAG: Augmenting Corpus-Based RAG with External Knowledge Graphs,both,https://arxiv.org/abs/2506.09542
+2025-06-13,GraphRAG-Causal: A novel graph-augmented framework for causal reasoning and annotation in news,arXiv,https://arxiv.org/abs/2506.11600
+2025-06-24,CID-GraphRAG: Enhancing Multi-Turn Dialogue Systems through Dual-Pathway Retrieval of Conversation Flow and Context Semantics,arXiv,https://arxiv.org/abs/2506.19385
+2025-06-24,Inference Scaled GraphRAG: Improving Multi Hop Question Answering on Knowledge Graphs,arXiv,https://arxiv.org/abs/2506.19967
+2025-06-25,水稻分子育种科技文献图谱式摘要生成实验数据集,OpenAlex,https://doi.org/10.57760/sciencedb.27118
+2025-06-26,Weak-to-Strong GraphRAG: Aligning Weak Retrievers with Large Language Models for Graph-based Retrieval Augmented Generation,arXiv,https://arxiv.org/abs/2506.22518
+2025-06-27,GraphRAG-Induced Dual Knowledge Structure Graphs for Personalized Learning Path Recommendation,arXiv,https://arxiv.org/abs/2506.22303
+2025-07-04,"Benchmarking Vector, Graph and Hybrid Retrieval Augmented Generation (RAG) Pipelines for Open Radio Access Networks (ORAN)",arXiv,https://arxiv.org/abs/2507.03608
+2025-07-04,Towards Practical GraphRAG: Efficient Knowledge Graph Construction and Hybrid Retrieval at Scale,arXiv,https://arxiv.org/abs/2507.03226
+2025-07-05,BYOKG-RAG: Multi-Strategy Graph Retrieval for Knowledge Graph Question Answering,arXiv,https://arxiv.org/abs/2507.04127
+2025-07-07,RAPTOR: Practical Numerical Profiling of Scientific Applications,arXiv,https://arxiv.org/abs/2507.04647
+2025-07-11,Clue-RAG: Towards Accurate and Cost-Efficient Graph-based RAG via Multi-Partite Graph and Query-Driven Iterative Retrieval,arXiv,https://arxiv.org/abs/2507.08445
+2025-07-11,Raptor: Scalable Train-Free Embeddings for 3D Medical Volumes Leveraging Pretrained 2D Foundation Models,arXiv,https://arxiv.org/abs/2507.08254
+2025-07-15,Integrating Generative AI Graph-Network of Agents for Advanced Optimization in Software Development Processes,OpenAlex,https://openalex.org/W7236946608
+2025-07-18,RAG-based Architectures for Drug Side Effect Retrieval in LLMs,arXiv,https://arxiv.org/abs/2507.13822
+2025-07-19,Towards Temporal Knowledge Graph Alignment in the Wild,both,https://arxiv.org/abs/2507.14475
+2025-07-20,Med-GRIM: Enhanced Zero-Shot Medical VQA using prompt-embedded Multimodal Graph RAG,arXiv,https://arxiv.org/abs/2508.06496
+2025-07-23,Millions of $\text{GeAR}$-s: Extending GraphRAG to Millions of Documents,arXiv,https://arxiv.org/abs/2507.17399
+2025-07-29,Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning,arXiv,https://arxiv.org/abs/2507.21892
+2025-07-30,Open-Source Agentic Hybrid RAG Framework for Scientific Literature Review,arXiv,https://arxiv.org/abs/2508.05660
+2025-07-31,GraphRAG-R1: Graph Retrieval-Augmented Generation with Process-Constrained Reinforcement Learning,arXiv,https://arxiv.org/abs/2507.23581
+2025-08-03,T-GRAG: A Dynamic GraphRAG Framework for Resolving Temporal Conflicts and Redundancy in Knowledge Retrieval,arXiv,https://arxiv.org/abs/2508.01680
+2025-08-06,KG-Augmented Executable CoT for Mathematical Coding,arXiv,https://arxiv.org/abs/2508.04072
+2025-08-11,What Breaks Knowledge Graph based RAG? Benchmarking and Empirical Insights into Reasoning under Incomplete Knowledge,arXiv,https://arxiv.org/abs/2508.08344
+2025-08-14,FIRESPARQL: A LLM-based Framework for SPARQL Query Generation over Scholarly Knowledge Graphs,arXiv,https://arxiv.org/abs/2508.10467
+2025-08-15,Cross-Granularity Hypergraph Retrieval-Augmented Generation for Multi-hop Question Answering,both,https://arxiv.org/abs/2508.11247
+2025-08-15,TenderGraphRAG: An Enhancement Framework for Question Answering Systems Based on a Tendering and Bidding Knowledge Graph,OpenAlex,https://doi.org/10.1109/iccia67866.2025.00035
+2025-08-18,GridCodex: A RAG-Driven AI Framework for Power Grid Code Reasoning and Compliance,arXiv,https://arxiv.org/abs/2508.12682
+2025-08-19,EEG-MedRAG: Enhancing EEG-based Clinical Decision-Making via Hierarchical Hypergraph Retrieval-Augmented Generation,both,https://arxiv.org/abs/2508.13735
+2025-08-22,Analyzing Retrieval Scaling in RAG Systems for Complex QA Benchmarks,OpenAlex,https://doi.org/10.1007/s42979-025-04302-9
+2025-08-22,Graph RAG as Human Choice Model: Building a Data-Driven Mobility Agent with Preference Chain,arXiv,https://arxiv.org/abs/2508.16172
+2025-08-25,ST-Raptor: LLM-Powered Semi-Structured Table Question Answering,arXiv,https://arxiv.org/abs/2508.18190
+2025-08-27,Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning,arXiv,https://arxiv.org/abs/2508.19855
+2025-08-28,Addressing accuracy and hallucination of LLMs in Alzheimer's disease research through knowledge graphs,arXiv,https://arxiv.org/abs/2508.21238
+2025-08-30,GOSU: Retrieval-Augmented Generation with Global-Level Optimized Semantic Unit-Centric Framework,both,https://arxiv.org/abs/2509.00449
+2025-09-05,KERAG: Knowledge-Enhanced Retrieval-Augmented Generation for Advanced Question Answering,arXiv,https://arxiv.org/abs/2509.04716
+2025-09-05,KGRAG-SC: Knowledge Graph RAG-Assisted Semantic Communication,arXiv,https://arxiv.org/abs/2509.04801
+2025-09-09,Aligning LLMs for the Classroom with Knowledge-Based Retrieval -- A Comparative RAG Study,arXiv,https://arxiv.org/abs/2509.07846
+2025-09-11,Fusing Knowledge and Language: A Comparative Study of Knowledge Graph-Based Question Answering with LLMs,arXiv,https://arxiv.org/abs/2509.09272
+2025-09-12,RDMSFR-RAG: Reasoning RAG Based on Relation Disambiguation and Multi-Scale Fusion for Complex Multi-Hop QA,OpenAlex,https://doi.org/10.1109/acait67930.2025.11522098
+2025-09-15,Graph-Enhanced Retrieval-Augmented Question Answering for E-Commerce Customer Support,arXiv,https://arxiv.org/abs/2509.14267
+2025-09-15,RAPTOR: A Foundation Policy for Quadrotor Control,arXiv,https://arxiv.org/abs/2509.11481
+2025-09-20,Comparing RAG and GraphRAG for Page-Level Retrieval Question Answering on a Math Textbook,arXiv,https://arxiv.org/abs/2509.16780
+2025-09-23,TERAG: Token-Efficient Graph-Based Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2509.18667
+2025-09-25,RAPTOR-GEN: RApid PosTeriOR GENerator for Bayesian Learning in Biomanufacturing,arXiv,https://arxiv.org/abs/2509.20753
+2025-09-26,GraphSearch: An Agentic Deep Searching Workflow for Graph Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2509.22009
+2025-09-26,Think-on-Graph 3.0: Efficient and Adaptive LLM Reasoning on Heterogeneous Graphs via Multi-Agent Dual-Evolving Context Retrieval,arXiv,https://arxiv.org/abs/2509.21710
+2025-09-27,LightRAG-Enhanced Automated Question Generation System for Multi-Domain Educational Assessments,OpenAlex,https://doi.org/10.1109/waie67422.2025.11381179
+2025-09-29,Beyond Static Retrieval: Opportunities and Pitfalls of Iterative Retrieval in GraphRAG,arXiv,https://arxiv.org/abs/2509.25530
+2025-09-29,G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge,arXiv,https://arxiv.org/abs/2509.24276
+2025-09-30,Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning,arXiv,https://arxiv.org/abs/2509.26383
+2025-10-02,Fusing Geoscience Large Language Models and Lightweight RAG for Enhanced Geological Question Answering,OpenAlex,https://doi.org/10.3390/geosciences15100382
+2025-10-02,Knowledge-Graph Based RAG System Evaluation Framework,arXiv,https://arxiv.org/abs/2510.02549
+2025-10-03,StepChain GraphRAG: Reasoning Over Knowledge Graphs for Multi-Hop Question Answering,arXiv,https://arxiv.org/abs/2510.02827
+2025-10-06,From RAG to Memory: Non-Parametric Continual Learning for Large Language Models,OpenAlex,https://doi.org/10.48550/arxiv.2502.14802
+2025-10-09,SUBQRAG: Sub-Question Driven Dynamic Graph RAG,arXiv,https://arxiv.org/abs/2510.07718
+2025-10-10,Agentic-KGR: Co-evolutionary Knowledge Graph Construction through Multi-Agent Reinforcement Learning,arXiv,https://arxiv.org/abs/2510.09156
+2025-10-10,EcphoryRAG: Re-Imagining Knowledge-Graph RAG via Human Associative Memory,both,https://arxiv.org/abs/2510.08958
+2025-10-10,LightRAG: Simple and Fast Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.48448/wkvp-ww90
+2025-10-10,PropRAG: Guiding Retrieval with Beam Search over Proposition Paths,OpenAlex,https://doi.org/10.48448/mx4d-5e97
+2025-10-14,PRoH: Dynamic Planning and Reasoning over Knowledge Hypergraphs for Retrieval-Augmented Generation,both,https://arxiv.org/abs/2510.12434
+2025-10-15,RAG Meets Temporal Graphs: Time-Sensitive Modeling and Retrieval for Evolving Knowledge,arXiv,https://arxiv.org/abs/2510.13590
+2025-10-18,$ρ$Hammer: Reviving RowHammer Attacks on New Architectures via Prefetching,arXiv,https://arxiv.org/abs/2510.16544
+2025-10-19,See or Say Graphs: Agent-Driven Scalable Graph Structure Understanding with Vision-Language Models,arXiv,https://arxiv.org/abs/2510.16769
+2025-10-24,Conversational System Specialized in Fee Reports and Medical Ethics Using Knowledge Graphs,OpenAlex,https://openalex.org/W7117341857
+2025-10-27,Benchmarking KG-based RAG Systems: A Case Study of Legal Documents,OpenAlex,https://openalex.org/W7239584716
+2025-10-27,Statistical Network Analysis for LLMs via Knowledge Graphs,OpenAlex,https://doi.org/10.36227/techrxiv.176157891.17942553/v2
+2025-10-28,Cloud Era: An AI-driven multilingual chatbot for intelligent multi-cloud resource guidance,OpenAlex,https://doi.org/10.66281/70130/8929
+2025-10-28,R2D-EQ: a two-stage workflow for risk reasoning and decision-making in earthquake emergency scenarios,OpenAlex,https://doi.org/10.1016/j.eswa.2025.130178
+2025-10-30,RAP-RAG: A Retrieval-Augmented Generation Framework with Adaptive Retrieval Task Planning,OpenAlex,https://doi.org/10.3390/electronics14214269
+2025-10-31,Question Answering System Based on Retrieval-augmented Generation,OpenAlex,https://doi.org/10.1145/3783669.3783745
+2025-11-03,A Graph-based RAG for Energy Efficiency Question Answering,arXiv,https://arxiv.org/abs/2511.01643
+2025-11-03,PROPEX-RAG: Enhanced GraphRAG using Prompt-Driven Prompt Execution,arXiv,https://arxiv.org/abs/2511.01802
+2025-11-05,Quasi-Periodic Polarized Emissions from Kink Structure in Magnetized Relativistic Jets,arXiv,https://arxiv.org/abs/2511.03140
+2025-11-09,Entity Similarity RAG: Enhancing LLM Answers with Precise Knowledge Graph Retrieval,OpenAlex,https://doi.org/10.1007/978-981-95-4088-4_16
+2025-11-11,VeriCypher: Named-Entity Verification for GraphRAG via Text-to-Cypher Generation,arXiv,https://arxiv.org/abs/2511.08274
+2025-11-13,fastbmRAG: A Fast Graph-Based RAG Framework for Efficient Processing of Large-Scale Biomedical Literature,arXiv,https://arxiv.org/abs/2511.10014
+2025-11-17,Automated Construction of Medical Indicator Knowledge Graphs Using Retrieval Augmented Large Language Models,arXiv,https://arxiv.org/abs/2511.13526
+2025-11-17,Cog-RAG: Cognitive-Inspired Dual-Hypergraph with Theme Alignment Retrieval-Augmented Generation,both,https://arxiv.org/abs/2511.13201
+2025-11-17,Grounded by Experience: Generative Healthcare Prediction Augmented with Hierarchical Agentic Retrieval,arXiv,https://arxiv.org/abs/2511.13293
+2025-11-20,Lightweight multimodal LLM-empowered dual-agent collaboration for reliable defect detection and maintenance recommendation in tunnel infrastructure,OpenAlex,https://doi.org/10.1016/j.ress.2025.111973
+2025-11-21,LightRAG-Driven Medical QA: Leveraging Domain-Specific for Efficient LLM Reasoning,OpenAlex,https://doi.org/10.1109/aece67531.2025.11386653
+2025-11-21,PersonaAgent with GraphRAG: Community-Aware Knowledge Graphs for Personalized LLM,arXiv,https://arxiv.org/abs/2511.17467
+2025-11-24,领域知识驱动的LightRAG方法应用——以南水北调中线工程巡检决策为例,OpenAlex,https://doi.org/10.13476/j.cnki.nsbdqk.2025.0133
+2025-11-25,GC-1144 Meetless: The Operating System for Business in the AI Age,OpenAlex,https://openalex.org/W7127204650
+2025-11-26,Influence of Knowledge Extraction Methods on the Effectiveness of Graph-Based Rag Systems,OpenAlex,https://doi.org/10.18523/2617-3808.2025.8.84-87
+2025-11-27,Unlocking Electronic Health Records: A Hybrid Graph RAG Approach to Safe Clinical AI for Patient QA,arXiv,https://arxiv.org/abs/2602.00009
+2025-11-29,"Wikontic: Constructing Wikidata-Aligned, Ontology-Aware Knowledge Graphs with Large Language Models",arXiv,https://arxiv.org/abs/2512.00590
+2025-12-03,Think Before You Drive: World Model-Inspired Multimodal Grounding for Autonomous Vehicles,arXiv,https://arxiv.org/abs/2512.03454
+2025-12-05,Graph Your Way to Inspiration: Integrating Co-Author Graphs with Retrieval-Augmented Generation for Large Language Model Based Scientific Idea Generation,arXiv,https://arxiv.org/abs/2602.22215
+2025-12-05,Hypergraph Retrieval and Distilled LLMs for Efficient Financial Question Answering,OpenAlex,https://doi.org/10.1109/icftic68075.2025.11325000
+2025-12-07,FGE: A Fast Free-Boundary Grad-Shafranov Evolutive Solver,arXiv,https://arxiv.org/abs/2512.06847
+2025-12-09,Leveraging Retrieval-Augmented Generation to Accelerate Discoveries on Mealworm Larvae and Plastic Degradation,OpenAlex,https://doi.org/10.1021/acs.est.5c14258
+2025-12-10,Knowledge Graph Enrichment and Reasoning for Nobel Laureates,arXiv,https://arxiv.org/abs/2512.09707
+2025-12-13,Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy,arXiv,https://arxiv.org/abs/2512.13725
+2025-12-14,Memoria: A Scalable Agentic Memory Framework for Personalized Conversational AI,arXiv,https://arxiv.org/abs/2512.12686
+2025-12-15,Beyond Training: Enabling Self-Evolution of Agents with MOBIMEM,arXiv,https://arxiv.org/abs/2512.15784
+2025-12-17,Bilateral Spatial Reasoning about Street Networks: Graph-based RAG with Qualitative Spatial Representations,arXiv,https://arxiv.org/abs/2512.15388
+2025-12-17,Leveraging Spreading Activation for Improved Document Retrieval in Knowledge-Graph-Based RAG Systems,arXiv,https://arxiv.org/abs/2512.15922
+2025-12-23,Block-Recurrent Dynamics in Vision Transformers,arXiv,https://arxiv.org/abs/2512.19941
+2025-12-25,RAPTOR: Real-Time High-Resolution UAV Video Prediction with Efficient Video Attention,arXiv,https://arxiv.org/abs/2512.21710
+2025-12-26,Knowledge Reasoning of Large Language Models Integrating Graph-Structured Information for Pest and Disease Control in Tobacco,arXiv,https://arxiv.org/abs/2512.21837
+2025-12-26,StructReason: A Multi-hop Retrieval-Augmented Generation Framework via Iterative Reasoning Chains and PCST Structural Refinement,OpenAlex,https://doi.org/10.1109/icctit68197.2025.11406504
+2025-12-27,"Democratizing GraphRAG: Linear, CPU-Only Graph Retrieval for Multi-Hop QA",arXiv,https://arxiv.org/abs/2602.23372
+2025-12-30,HGMEM: Hypergraph-based Working Memory to Improve Multi-step RAG for Long-Context Complex Relational Modeling,both,https://arxiv.org/abs/2512.23959
+2026-01-01,A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems,OpenAlex,https://doi.org/10.1016/j.procs.2026.09.272
+2026-01-01,AI-Driven Knowledge Retrieval for Enterprise Architecture: A Design Science Study in an Industrial Context,OpenAlex,https://openalex.org/W7225607375
+2026-01-01,Aleks 2.0: Enhanced Single Agent MCP System for Autonomous Research in Plant Science,OpenAlex,https://doi.org/10.13031/aim.202600898
+2026-01-01,AreoRAG: A Retrieval Augmented Generation Method for Multisource Mars Remote Sensing Data,OpenAlex,https://doi.org/10.1109/jstars.2026.3750403
+2026-01-01,Automating Threat-Aligned Testflows Generation Using Ontology-Grounded RAG From CTI Reports,OpenAlex,https://doi.org/10.1109/tnsm.2026.3684808
+2026-01-01,BRIDGE: Quantized Inter-Document Graph With Personalized PageRank for Training-Free Multi-Hop Passage Augmented Retrieval,OpenAlex,https://doi.org/10.1109/access.2026.3716001
+2026-01-01,"Blogger as an AI Knowledge Base: Transforming Free Google Infrastructure into a High-Speed, Globally Indexed Knowledge Engine and Autonomous AI Retrieval API",OpenAlex,https://doi.org/10.5281/zenodo.22105296
+2026-01-01,Breaking the Static Graph: Context-Aware Traversal for Graph-Based RAG,OpenAlex,https://doi.org/10.18653/v1/2026.findings-acl.290
+2026-01-01,Building Epistemic Infrastructure for Enterprise AI Search: Why Retrieval Is Not Enough,OpenAlex,https://doi.org/10.2139/ssrn.6585978
+2026-01-01,"Context Objects: A Temporal, Provenance-Aware Memory Primitive for Enterprise AI Agents",OpenAlex,https://doi.org/10.2139/ssrn.6775102
+2026-01-01,Contextual Integrity in Enterprise RAG: Bridging the Semantic-Relational Gap in SAP BTP via Metadata-Weighted Knowledge Graphs,OpenAlex,https://doi.org/10.2139/ssrn.6510205
+2026-01-01,DELTA-RAG: Document Evolution via Linked Temporal Architecture for Retrieval-Augmented Generation Over Temporal Knowledge Graphs,OpenAlex,https://doi.org/10.1109/access.2026.3757920
+2026-01-01,Design and Optimization of a RAG Knowledge Base for Knowledge Management in Chip Testing Enterprises,OpenAlex,https://doi.org/10.25236/ajcis.2026.090906
+2026-01-01,Enhancing CTI Awareness of Small and Medium Enterprises with LLMs and Knowledge Graphs,OpenAlex,https://openalex.org/W7133444082
+2026-01-01,Enhancing Large Language Model Performance in Hydrology and Water Resources through Retrieval-Augmented Domain Knowledge,OpenAlex,https://doi.org/10.2139/ssrn.7180408
+2026-01-01,Enhancing legal question answering in India using lightrag and knowledge graphs,OpenAlex,https://openalex.org/W7161929120
+2026-01-01,Epistemic Knowledge Graphs: An Approach for Grounding and Explaining AI Claims,OpenAlex,https://doi.org/10.2139/ssrn.7525242
+2026-01-01,Ett enhetligt benchmarkingsystem för sökförstärkt generering : Komponentnivå och end-to-end-utvärderingar,OpenAlex,https://openalex.org/W7208939059
+2026-01-01,FHGRAG: Fact-Centric Hypergraph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.1109/tkde.2026.3759411
+2026-01-01,From Evidence-Based Medicine to Knowledge Graph: Retrieval-Augmented Generation for Sports Rehabilitation and a Domain Benchmark,arXiv,https://arxiv.org/abs/2601.00216
+2026-01-01,From Knowledge Architecture to Differential Knowledge Architecture: Governing AI Reasoning in Connected Enterprises,OpenAlex,https://doi.org/10.2139/ssrn.7766959
+2026-01-01,From Pages to Graphs: Intelligent Retrieval of Geoscience Knowledge using Graph RAG,OpenAlex,https://doi.org/10.3997/2214-4609.202639017
+2026-01-01,Graph-Augmented RAG for Multimodal Document Question Answering,OpenAlex,https://openalex.org/W7165431895
+2026-01-01,"Graph-Based Retrieval-Augmented Generation for IFC/BIM Data: Representation, Implementation, and Comparative Evaluation with Vector-Based Approaches",OpenAlex,https://openalex.org/W7237318902
+2026-01-01,Graph-Grounded Retrieval-Augmented Generation for S2B2C Industrial Safety: A Knowledge-Centric and Auditable Framework,OpenAlex,https://doi.org/10.30919/es2128
+2026-01-01,Graph-Oriented Artificial Intelligence: An Integrated GNN–RAG–KG–LLM Architecture for Developing Trustworthy Enterprise Artificial Intelligence,OpenAlex,https://doi.org/10.61838/bmfopen.658
+2026-01-01,HEAR-RAG: A Hypergraph-Based Evidence-Aware Retrieval-Augmented Generation Framework for Multi-Hop Question Answering,OpenAlex,https://doi.org/10.18653/2026.emnlp-main.2210
+2026-01-01,HyperRAG-IHM: Incremental Hyperedge Maintenance for Hypergraph RAG under Corpus Expansion,OpenAlex,https://doi.org/10.18653/2026.emnlp-main.898
+2026-01-01,Identification And Description Of Smart Services In Manufacturing Through Domain-Specific Knowledge Provision In A Hybrid Retrieval-Augmented Generation System,OpenAlex,https://doi.org/10.15488/23332
+2026-01-01,Knowledge Graph-Augmented RAG Approach: For Compliance Risk Identification and ESG Governance Assessment in Multinational Enterprises,OpenAlex,https://doi.org/10.25236/fsst.2026.080403
+2026-01-01,Knowledge Graph-Enhanced RAG for Enterprise Question-Answering Systems,OpenAlex,https://openalex.org/W7132944066
+2026-01-01,Knowledge Graphs for Engineering Competency Upskilling in Large Enterprises,OpenAlex,https://doi.org/10.5220/0015341800004985
+2026-01-01,Knowledge graph-based retrieval-augmented generation on enterprise knowledge graphs,OpenAlex,https://doi.org/10.18419/opus-18226
+2026-01-01,Layered Convergence in Autonomous Agent Memory: A Multi-Model Cognitive Architecture for Persistent Recall in Long-Running LLM Agents,OpenAlex,https://doi.org/10.2139/ssrn.6616122
+2026-01-01,Making Theft Useless: Adulteration-Based Protection of Proprietary Knowledge Graphs in GraphRAG Systems,both,https://arxiv.org/abs/2601.00274
+2026-01-01,"Multimodal Graph Intelligence: Reasoning, Prediction, and Generation",OpenAlex,https://doi.org/10.14711/thesis-hdl174849
+2026-01-01,RAGU: A Multi-Step GraphRAG Engine with a Compact Domain-Adapted LLM,OpenAlex,https://doi.org/10.18653/2026.emnlp-demos.83
+2026-01-01,"Retrieval-Augmented Generation in Finance: A Comparative Evaluation of Vector, Hierarchical, and Graph-Based RAG Models",OpenAlex,https://doi.org/10.2139/ssrn.6293920
+2026-01-01,Retrieval-Augmented Question Answering using the EU AI Act,OpenAlex,https://openalex.org/W7213994771
+2026-01-01,"SAPGenie: An End-to-End Agentic AI Platform for SAP Requirement Engineering, Solution Design, Code Generation, Testing, Governance, and Knowledge Assistance",OpenAlex,https://doi.org/10.2139/ssrn.7533718
+2026-01-01,SCAIR: Schema-Conditioned Agentic Iterative Reasoning for Enterprise Knowledge Graphs,OpenAlex,https://doi.org/10.18653/v1/2026.acl-industry.76
+2026-01-01,Sistema de Consulta Intel·ligent de Documentació Tècnica Ferroviària mitjançant RAG,OpenAlex,https://openalex.org/W7140241425
+2026-01-01,Symmetry-Aware Knowledge Graph Compression for LLM Grounding via Symbolic Retrieval,OpenAlex,https://doi.org/10.2139/ssrn.6826298
+2026-01-01,TSLBench: A Source-Grounded Benchmark for Retrieval-Augmented Question-Answering on Turkish Sports Legislation,OpenAlex,https://doi.org/10.1109/access.2026.3763736
+2026-01-01,Temporally-aware LLM-based root cause analysis for microservice systems,OpenAlex,https://openalex.org/W7215167472
+2026-01-01,The Cognitive Lattice: A Neuro-Symbolic Hypergraph Architecture for Deterministic Reasoning and Autonomous Knowledge Topology,OpenAlex,https://doi.org/10.2139/ssrn.5898022
+2026-01-01,The Impact of LLMs on Product Structure Representation: Challenges and Opportunities in the Solutions Business,OpenAlex,https://doi.org/10.35199/dfx2026.10
+2026-01-01,Towards Trustworthy Llm-Driven Knowledge Management Systems: A Cross-Context Evaluation And Governance Framework For Smes And Large Enterprises,OpenAlex,https://doi.org/10.66669/cineforum.v66is6.1599
+2026-01-01,Unifying large language models with knowledge graphs for reliable chatbot interactions,OpenAlex,https://openalex.org/W7163783731
+2026-01-01,Using Knowledge Graphs to Test for the Presence of Hallucinations in Closed RAG-based and Custom GPT-based LLM Systems,OpenAlex,https://doi.org/10.24251/hicss.2026.141
+2026-01-01,VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization,OpenAlex,https://doi.org/10.18653/2026.findings-emnlp.1518
+2026-01-01,When Does Graph RAG Pay Off?,OpenAlex,https://openalex.org/W7165239157
+2026-01-01,When Semantics Meets Structure: Dual-Channel Heterogeneous Retrieval-Augmented Generation for Faithful Multimodal Reasoning,OpenAlex,https://doi.org/10.2139/ssrn.6906942
+2026-01-01,"XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program for Persistent Memory and Agents",OpenAlex,https://doi.org/10.2139/ssrn.7517899
+2026-01-01,Оптимізація розміру та структури графа знань для RAG систем,OpenAlex,https://openalex.org/W7202428706
+2026-01-01,Применение подходов повышения качества генерируемых ответов LLM-систем искусственного интеллекта при использовании накопленной информации предприятия,OpenAlex,https://openalex.org/W7223530012
+2026-01-01,Розробка та дослідження багатомовних retrieval-augmented generation моделей для підвищення якості обробки українськомовних даних,OpenAlex,https://openalex.org/W7204618342
+2026-01-02,Admin Assist: An AI – Driven Configuration and Orchestration for Enterprise Application,OpenAlex,https://doi.org/10.59256/indjcst.20260501001
+2026-01-02,GraphMem: Self-Evolving Graph-Based Memory for Production AI Agents,OpenAlex,https://doi.org/10.5281/zenodo.18131571
+2026-01-03,Evidence-Grounded Multi-Agent Planning Support for Urban Carbon Governance via RAG,arXiv,https://arxiv.org/abs/2601.11587
+2026-01-05,Clinical Knowledge Graph Construction and Evaluation with Multi-LLMs via Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2601.01844
+2026-01-08,Higher-Order Knowledge Representations for Agentic Scientific Reasoning,arXiv,https://arxiv.org/abs/2601.04878
+2026-01-08,HyperTSRAG: Temporal-Spatial Reasoning over Hypergraph Knowledge Structures for Multimodal Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.5281/zenodo.18181183
+2026-01-12,Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG,arXiv,https://arxiv.org/abs/2601.07192
+2026-01-13,Reliable Graph-RAG for Codebases: AST-Derived Graphs vs LLM-Extracted Knowledge Graphs,arXiv,https://arxiv.org/abs/2601.08773
+2026-01-16,AI Memory Architecture for Large Language Models,OpenAlex,https://doi.org/10.5281/zenodo.18274600
+2026-01-16,Deep GraphRAG: A Balanced Approach to Hierarchical Retrieval and Adaptive Integration,arXiv,https://arxiv.org/abs/2601.11144
+2026-01-18,Native Multimodal Knowledge Graph Construction Using Hypergraph Structures for Enhanced Retrieval-Augmented Generation Systems,OpenAlex,https://doi.org/10.5281/zenodo.18290633
+2026-01-18,RAPTOR-AI for Disaster OODA Loop: Hierarchical Multimodal RAG with Experience-Driven Agentic Decision-Making,arXiv,https://arxiv.org/abs/2602.00030
+2026-01-21,Query-Efficient Agentic Graph Extraction Attacks on GraphRAG Systems,both,https://arxiv.org/abs/2601.14662
+2026-01-23,Domain Knowledge graph enhancement method,OpenAlex,https://doi.org/10.1109/iccece69169.2026.11399755
+2026-01-25,HyperGraphPro: Progress-Aware Reinforcement Learning for Structure-Guided Hypergraph RAG,arXiv,https://arxiv.org/abs/2601.17755
+2026-01-26,GraFine: Retrieval-Time Refinement for Efficient Graph RAG over Corpus Graphs,arXiv,https://arxiv.org/abs/2601.18579
+2026-01-28,UltRAG: a Universal Simple Scalable Recipe for Knowledge Graph RAG,arXiv,https://arxiv.org/abs/2603.28773
+2026-01-29,RAPTOR: Ridge-Adaptive Logistic Probes,arXiv,https://arxiv.org/abs/2602.00158
+2026-01-30,"Retrieval Augmented (Knowledge Graph), and Large Language Model-Driven Design Structure Matrix (DSM) Generation of Cyber-Physical Systems",arXiv,https://arxiv.org/abs/2602.16715
+2026-02-01,Enhanced Repository-Level Code Comprehension through Knowledge Graphs for Large Language Models,OpenAlex,https://doi.org/10.34726/hss.2026.137228
+2026-02-01,FlexStructRAG: Flexible Structure-Aware Multi-Granular Relational Retrieval for RAG,both,https://arxiv.org/abs/2604.16312
+2026-02-01,MoInSe - Daten- und Modellbasiertes Informationsmanagement für die Systementwicklung,OpenAlex,https://doi.org/10.34657/30691
+2026-02-02,Breaking the Static Graph: Context-Aware Traversal for Robust Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2602.01965
+2026-02-02,WildGraphBench: Benchmarking GraphRAG with Wild-Source Corpora,arXiv,https://arxiv.org/abs/2602.02053
+2026-02-03,Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity,arXiv,https://arxiv.org/abs/2602.03315
+2026-02-03,ST-Raptor: An Agentic System for Semi-Structured Table QA,arXiv,https://arxiv.org/abs/2602.07034
+2026-02-03,Use Graph When It Needs: Efficiently and Adaptively Integrating Retrieval-Augmented Generation with Graphs,arXiv,https://arxiv.org/abs/2602.03578
+2026-02-06,DAEDALUS Research Convergence Matrices: Multi-Model Analysis of Cognitive Architecture Patterns for AI Agents,OpenAlex,https://doi.org/10.5281/zenodo.18507521
+2026-02-06,Graphs Don't Stay Secret: Practical Subgraph Reconstruction Attacks on Defended Graph RAG,arXiv,https://arxiv.org/abs/2602.06495
+2026-02-06,PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents,arXiv,https://arxiv.org/abs/2603.03296
+2026-02-06,UnWeaving the knots of GraphRAG -- turns out VectorRAG is almost enough,arXiv,https://arxiv.org/abs/2603.29875
+2026-02-07,IGMiRAG: Intuition-Guided Retrieval-Augmented Generation with Adaptive Mining of In-Depth Memory,both,https://arxiv.org/abs/2602.07525
+2026-02-09,Retrieval Pivot Attacks in Hybrid RAG: Measuring and Mitigating Amplified Leakage from Vector Seeds to Graph Expansion,OpenAlex,https://doi.org/10.48550/arxiv.2602.08668
+2026-02-09,SCOUT-RAG: Scalable and Cost-Efficient Unifying Traversal for Agentic Graph-RAG over Distributed Domains,arXiv,https://arxiv.org/abs/2602.08400
+2026-02-10,AtomicRAG: Atom-Entity Graphs for Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2604.20844
+2026-02-12,HLCRL: Hierarchical pruning temporal knowledge graph reasoning model based on reinforcement learning,OpenAlex,https://doi.org/10.1016/j.eswa.2026.131638
+2026-02-13,REMem: Reasoning with Episodic Memory in Language Agent,both,https://arxiv.org/abs/2602.13530
+2026-02-14,Hippocampus: An Efficient and Scalable Memory Module for Agentic AI,arXiv,https://arxiv.org/abs/2602.13594
+2026-02-16,HyperRAG: Reasoning N-ary Facts over Hypergraphs for Retrieval Augmented Generation,both,https://arxiv.org/abs/2602.14470
+2026-02-17,BRIDGING THE GAP BETWEEN GENAI HYPE AND SCM REALITY,OpenAlex,https://doi.org/10.5281/zenodo.18672781
+2026-02-18,Retrieval Augmented Generation of Literature-derived Polymer Knowledge: The Example of a Biodegradable Polymer Expert System,arXiv,https://arxiv.org/abs/2602.16650
+2026-02-20,CUICurate: A GraphRAG-based Framework for Automated Clinical Concept Curation for NLP applications,both,https://arxiv.org/abs/2602.17949
+2026-02-20,Kontext-Engineering in einem Multi-Agenten-System zur Ontologiegenerierung für historische Quellen,OpenAlex,https://doi.org/10.5281/zenodo.18702854
+2026-02-24,HELP: HyperNode Expansion and Logical Path-Guided Evidence Localization for Accurate and Efficient GraphRAG,arXiv,https://arxiv.org/abs/2602.20926
+2026-02-25,Automating information extraction from Emails using Large Language Models,OpenAlex,https://doi.org/10.26233/heallink.tuc.105396
+2026-02-25,DualGraphRAG: A Dual-View Graph-Enhanced Retrieval-Augmented Generation Framework for Reliable and Efficient Question Answering,OpenAlex,https://doi.org/10.3390/app16052221
+2026-02-27,NGDBench: Towards Neural Graph Data Management,arXiv,https://arxiv.org/abs/2603.05529
+2026-02-28,From Flat to Structural: Enhancing Automated Short Answer Grading with GraphRAG,both,https://arxiv.org/abs/2603.19276
+2026-02-28,MED-COPILOT: A Medical Assistant Powered by GraphRAG and Similar Patient Case Retrieval,both,https://arxiv.org/abs/2603.00460
+2026-03-01,Jigsaw-like knowledge graph generation: a study on generalization patterns with a LightRAG implementation,OpenAlex,https://doi.org/10.1088/3050-287x/ae4a3e
+2026-03-01,Kinetic Equilibrium Prediction at TCV using RAPTOR and FBT,arXiv,https://arxiv.org/abs/2603.01210
+2026-03-02,KGiRAG: An Iterative GraphRAG Approach for Responding Sensemaking Queries,arXiv,https://arxiv.org/abs/2604.20859
+2026-03-02,NICO-RAG: Multimodal Hypergraph Retrieval-Augmented Generation for Understanding the Nicotine Public Health Crisis,both,https://arxiv.org/abs/2603.02047
+2026-03-03,CraniMem: Cranial Inspired Gated and Bounded Memory for Agentic Systems,arXiv,https://arxiv.org/abs/2603.15642
+2026-03-03,Saarthi for AGI: Towards Domain-Specific General Intelligence for Formal Verification,arXiv,https://arxiv.org/abs/2603.03175
+2026-03-03,Suppressing Domain-Specific Hallucination in Construction LLMs: A Knowledge Graph Foundation for GraphRAG and QLoRA on River and Sediment Control Technical Standards,arXiv,https://arxiv.org/abs/2603.13307
+2026-03-05,Core-based Hierarchies for Efficient GraphRAG,both,https://arxiv.org/abs/2603.05207
+2026-03-05,Towards Robust Retrieval-Augmented Generation Based on Knowledge Graph: A Comparative Analysis,arXiv,https://arxiv.org/abs/2603.05698
+2026-03-06,Do Compact SSL Backbones Matter for Audio Deepfake Detection? A Controlled Study with RAPTOR,arXiv,https://arxiv.org/abs/2603.06164
+2026-03-06,H2RAG: A Hub-Aware Hypergraph Retrieval-Augmented Generation Framework for Multi-Hop Reasoning,OpenAlex,https://doi.org/10.1109/etai68332.2026.11485319
+2026-03-07,Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG,arXiv,https://arxiv.org/abs/2603.07179
+2026-03-11,FinReflectKG -- HalluBench: GraphRAG Hallucination Benchmark for Financial Question Answering Systems,arXiv,https://arxiv.org/abs/2603.20252
+2026-03-12,Adapting Dijkstra for Buffers and Unlimited Transfers,arXiv,https://arxiv.org/abs/2603.11729
+2026-03-12,HyperSynergyX: Synergistic Drug Combination Prediction via Hypergraph Modeling and Knowledge Graph-Enhanced Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.1109/jbhi.2026.3673550
+2026-03-13,Early Pruning for Public Transport Routing,arXiv,https://arxiv.org/abs/2603.12592
+2026-03-13,On the timescales of controlled termination of tokamak plasmas,arXiv,https://arxiv.org/abs/2603.12972
+2026-03-14,Beyond Explicit Edges: Robust Reasoning over Noisy and Sparse Knowledge Graphs,arXiv,https://arxiv.org/abs/2603.14006
+2026-03-14,The Reasoning Bottleneck in Graph-RAG: Structured Prompting and Context Compression for Multi-Hop QA,both,https://arxiv.org/abs/2603.14045
+2026-03-15,D-MEM: Dopamine-Gated Agentic Memory via Reward Prediction Error Routing,arXiv,https://arxiv.org/abs/2603.14597
+2026-03-16,Don't Worry About Quality: Robust Multi-Hop Retrieval despite Issues in Knowledge Graphs,arXiv,https://arxiv.org/abs/2603.14828
+2026-03-16,KNOWL: Retrieval-augmented generation and hybrid knowledge-graph retrieval for more reliable enterprise LLM applications — Context and state of the art,OpenAlex,https://doi.org/10.5281/zenodo.19046679
+2026-03-18,"Evaluating Multi-Hop Question Answering Performance Across Vector-Based, Graph-Based, and Hybrid RAG Architectures",OpenAlex,https://doi.org/10.1109/infoteh68759.2026.11477693
+2026-03-19,BubbleRAG: Evidence-Driven Retrieval-Augmented Generation for Black-Box Knowledge Graphs,arXiv,https://arxiv.org/abs/2603.20309
+2026-03-20,Memory Keeper: AI for Organizational Decision Traceability,OpenAlex,https://doi.org/10.71097/ijsat.v17.i1.10526
+2026-03-21,Graphs RAG at Scale: Beyond Retrieval-Augmented Generation With Labeled Property Graphs and Resource Description Framework for Complex and Unknown Search Spaces,arXiv,https://arxiv.org/abs/2603.22340
+2026-03-23,GraphRAG for Engineering Diagrams: ChatP&ID Enables LLM Interaction with P&IDs,both,https://arxiv.org/abs/2603.22528
+2026-03-23,Mixture of Demonstrations for Textual Graph Understanding and Question Answering,arXiv,https://arxiv.org/abs/2603.23554
+2026-03-24,Towards a Unified Coding Scheme for 6G,arXiv,https://arxiv.org/abs/2603.23123
+2026-03-26,ElephantBroker: A Knowledge-Grounded Cognitive Runtime for Trustworthy AI Agents,arXiv,https://arxiv.org/abs/2603.25097
+2026-03-26,"OMD-GraphRAG: Enhancing GraphRAG with Ontology-Guided Extraction, Multi-Dimensional Clustering and Dual-Channel Fusion",both,https://arxiv.org/abs/2603.25152
+2026-03-28,"AI TEACH Innovators: A Privacy-First Conversational Business Intelligence Platform using Hybrid RAG, Knowledge Graphs, and Agentic AI with Local LLM Inference",OpenAlex,https://doi.org/10.15662/ijeetr.2026.0802390
+2026-03-28,Development and Preliminary Evaluation of a Domain-Specific Large Language Model for Tuberculosis Care in South Africa,arXiv,https://arxiv.org/abs/2604.19776
+2026-03-30,Calibrated Fusion for Heterogeneous Graph-Vector Retrieval in Multi-Hop QA,both,https://arxiv.org/abs/2603.28886
+2026-03-30,From PDF to RAG-Ready: Evaluating Document Conversion Frameworks for Domain-Specific Question Answering,arXiv,https://arxiv.org/abs/2604.04948
+2026-03-30,HG-RAG: Hierarchical Graph-Enhanced Retrieval-Augmented Generation for Power Systems,OpenAlex,https://doi.org/10.3390/electronics15071445
+2026-03-30,Patent Recommendation Methods for Heterogeneous Enterprise Technology Demands in the Lithium Battery Industry,OpenAlex,https://doi.org/10.3390/su18073339
+2026-03-31,GraphRAG-Router: Learning Cost-Efficient Routing over GraphRAGs and LLMs with Reinforcement Learning,arXiv,https://arxiv.org/abs/2604.16401
+2026-03-31,H2Media: Wasserstoff in deutschen Printmedien,OpenAlex,https://doi.org/10.34657/33398
+2026-04-01,Do We Still Need GraphRAG? Benchmarking RAG and GraphRAG for Agentic Search Systems,arXiv,https://arxiv.org/abs/2604.09666
+2026-04-01,HabitatAgent: An End-to-End Multi-Agent System for Housing Consultation,arXiv,https://arxiv.org/abs/2604.00556
+2026-04-02,Chatty-KG: A Multi-Agent AI System for On-Demand Conversational Question Answering over Knowledge Graphs,OpenAlex,https://doi.org/10.1145/3786632
+2026-04-02,Design of a RAG-Based Customer Service Chatbot Enhanced with Knowledge Graph and GPT Evaluation: A Case Study in the Import Trade Industry,OpenAlex,https://doi.org/10.3390/software5020015
+2026-04-02,Opal: Private Memory for Personal AI,arXiv,https://arxiv.org/abs/2604.02522
+2026-04-03,Decision-Theoretic Safety Assessment of Persona-Driven Multi-Agent Systems in O-RAN,arXiv,https://arxiv.org/abs/2604.09682
+2026-04-03,Injecting Structured Biomedical Knowledge into Language Models: Continual Pretraining vs. GraphRAG,arXiv,https://arxiv.org/abs/2604.16422
+2026-04-03,LogicPoison: Logical Attacks on Graph Retrieval-Augmented Generation,both,https://arxiv.org/abs/2604.02954
+2026-04-05,A unified multimodal GenAI platform integrating GraphRAG multi-agent systems and custom language models for intelligent document processing and knowledge synthesis,OpenAlex,https://doi.org/10.1038/s41598-026-47145-x
+2026-04-05,MisEdu-RAG: A Misconception-Aware Dual-Hypergraph RAG for Novice Math Teachers,both,https://arxiv.org/abs/2604.04036
+2026-04-07,AgentGL: Towards Agentic Graph Learning with LLMs via Reinforcement Learning,arXiv,https://arxiv.org/abs/2604.05846
+2026-04-07,Plasma GraphRAG: Physics-Grounded Parameter Selection for Gyrokinetic Simulations,both,https://arxiv.org/abs/2604.06279
+2026-04-09,HyperMem: Hypergraph Memory for Long-Term Conversations,both,https://arxiv.org/abs/2604.08256
+2026-04-11,STAR: Semantic-Tuned and Tail-Adaptive Retriever for Graph-Augmented Generation,arXiv,https://arxiv.org/abs/2605.18765
+2026-04-13,Time is Not a Label: Continuous Phase Rotation for Temporal Knowledge Graphs and Agentic Memory,both,https://arxiv.org/abs/2604.11544
+2026-04-14,Knowledge Graph RAG: Agentic Crawling and Graph Construction in Enterprise Documents,both,https://arxiv.org/abs/2604.14220
+2026-04-14,Knowledge Is Not Static: Order-Aware Hypergraph RAG for Language Models,both,https://arxiv.org/abs/2604.12185
+2026-04-15,Agentic Graph Retrieval-Augmented Generation for Auditable Commercial Registry Analysis,arXiv,https://arxiv.org/abs/2605.18770
+2026-04-15,TCAR-Gen: Temporal Graph Retrieval with Evidence Fusion for Knowledge-Grounded Generation,arXiv,https://arxiv.org/abs/2606.00029
+2026-04-17,EvoRAG: Making Knowledge Graph-based RAG Automatically Evolve through Feedback Backpropagation,arXiv,https://arxiv.org/abs/2604.15676
+2026-04-17,Fast and Memory Efficient Multimodal Journey Planning with Delays,arXiv,https://arxiv.org/abs/2604.16149
+2026-04-19,EHRAG: Bridging Semantic Gaps in Lightweight GraphRAG via Hybrid Hypergraph Construction and Retrieval,both,https://arxiv.org/abs/2604.17458
+2026-04-20,An Empirical Study of Knowledge Graph-Enhanced RAG for Information Security Compliance,OpenAlex,https://doi.org/10.3390/info17040389
+2026-04-21,GraphRAG-IRL: Personalized Recommendation with Graph-Grounded Inverse Reinforcement Learning and LLM Re-ranking,arXiv,https://arxiv.org/abs/2604.19128
+2026-04-21,Multimodal Knowledge Graph–Guided RAG-LLM for Clinical Decision Support in Pediatric Leukemia,OpenAlex,https://doi.org/10.4143/crt.2026.0047
+2026-04-21,Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees,arXiv,https://arxiv.org/abs/2605.18775
+2026-04-22,Automatic Ontology Construction Using LLMs as an External Layer of Memory,OpenAlex,https://doi.org/10.5281/zenodo.19696042
+2026-04-22,"Automatic Ontology Construction Using LLMs as an External Layer of Memory, Verification, and Planning for Hybrid Intelligent Systems",OpenAlex,https://doi.org/10.48550/arxiv.2604.20795
+2026-04-22,Knowledge Capsules: Structured Nonparametric Memory Units for LLMs,arXiv,https://arxiv.org/abs/2604.20487
+2026-04-22,"Self-Aware Vector Embeddings for Retrieval-Augmented Generation: A Neuroscience-Inspired Framework for Temporal, Confidence-Weighted, and Relational Knowledge",both,https://arxiv.org/abs/2604.20598
+2026-04-23,Memanto: Typed Semantic Memory with Information-Theoretic Retrieval for Long-Horizon Agents,arXiv,https://arxiv.org/abs/2604.22085
+2026-04-24,A Standardized Mechanical Design System for LLMs Based on Finite State Machine Constraints and Tool Augmentation,OpenAlex,https://doi.org/10.1145/3829918.3829978
+2026-04-27,Medical HyperRAG: A Hypergraph-Enhanced Retrieval-Augmented Generation Framework for Clinical Question Answering,OpenAlex,https://doi.org/10.21203/rs.3.rs-8497459/v1
+2026-04-27,XGRAG: A Graph-Native Framework for Explaining KG-based Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2604.24623
+2026-04-28,CacheRAG: A Semantic Caching System for Retrieval-Augmented Generation in Knowledge Graph Question Answering,arXiv,https://arxiv.org/abs/2604.26176
+2026-05-01,A Hybrid TF-IDF and Knowledge Graph-Enhanced Retrieval-Augmented Generation Framework with Large Language Models for Domain-Aware Question Answering,OpenAlex,https://doi.org/10.47738/jads.v7i2.1136
+2026-05-01,AIMS: An Agentic AI-Powered Incident Management Suite on Oracle APEX for Enterprise Operational Resilience,OpenAlex,https://doi.org/10.1109/icetm68138.2026.11648141
+2026-05-01,Design and Implementation of an Intelligent System for Generating Railway Subgrade Construction Organization Schemes Based on Graph-Model Fusion,OpenAlex,https://doi.org/10.1109/icaibd69640.2026.11637321
+2026-05-01,GalaxyRAG: Graph Retrieval-Augmented Generation for Enterprise Knowledge Systems,OpenAlex,https://doi.org/10.1109/icde65706.2026.00302
+2026-05-01,Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation,both,https://arxiv.org/abs/2605.00529
+2026-05-01,Real-Time Profile Generation for Command and Control Systems Based on Large Language Models,OpenAlex,https://doi.org/10.1007/978-981-95-7656-2_15
+2026-05-05,CuraView: A Multi-Agent Framework for Medical Hallucination Detection with GraphRAG-Enhanced Knowledge Verification,arXiv,https://arxiv.org/abs/2605.03476
+2026-05-06,AUGMANITAI GraphRAG Variants — Microsoft + FalkorDB + HippoRAG + LangGraph + LazyGraphRAG + LlamaIndex + Benchmarks + Export,OpenAlex,https://doi.org/10.5281/zenodo.20060925
+2026-05-06,Dynamics and Radiative Signatures of Accretion Flows onto a Kerr-like Wormhole,arXiv,https://arxiv.org/abs/2605.04631
+2026-05-07,"Non-Associative Knowledge Hypergraphs: Fano-Structured RAG, Irreducible Ternary Relations, and Thermodynamic Retrieval via the MGE Router",OpenAlex,https://doi.org/10.5281/zenodo.20060285
+2026-05-08,Adaptive Knowledge Retrieval in Multimodal GraphRAG via Cross-Modal Relationship Learning,OpenAlex,https://doi.org/10.1109/cai68641.2026.11536532
+2026-05-08,When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory,both,https://arxiv.org/abs/2605.07313
+2026-05-09,ColGraphRAG: Late-Interaction Evidence Retrieval for Multimodal GraphRAG,arXiv,https://arxiv.org/abs/2607.16208
+2026-05-09,The Interference Gap: Comparing Retrieval Bounds in Human Memory and RAG Systems,both,https://arxiv.org/abs/2606.28327
+2026-05-11,SEP-LLM: Professional QA in the SEP Domain Using Retrieval-Augmented LLMs,OpenAlex,https://doi.org/10.4108/eetsis.10653
+2026-05-11,Teaching LLMs to See Graphs: Unifying Text and Structural Reasoning,arXiv,https://arxiv.org/abs/2605.10247
+2026-05-11,TopoGuard: Training-Free Hallucination Detection in Graph-Grounded Question Answering; LLM Hallucinations in Academic Research,OpenAlex,https://doi.org/10.18130/xmj4-m547
+2026-05-12,Executable Agentic Memory for GUI Agent,arXiv,https://arxiv.org/abs/2605.12294
+2026-05-12,SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory,arXiv,https://arxiv.org/abs/2605.12061
+2026-05-13,From Descriptive to Prescriptive: Uncover the Social Value Alignment of LLM-based Agents,arXiv,https://arxiv.org/abs/2605.14034
+2026-05-13,PersonalAI 2.0: Enhancing knowledge graph traversal/retrieval with planning mechanism for Personalized LLM Agents,both,https://arxiv.org/abs/2605.13481
+2026-05-13,Thinking Ahead: Prospection-Guided Retrieval of Memory with Language Models,arXiv,https://arxiv.org/abs/2605.14177
+2026-05-13,Transient-RAG: Ephemeral Graph Topology for Dynamic Reasoning,OpenAlex,https://doi.org/10.1109/cscwd68734.2026.11582182
+2026-05-14,Correctness-Aware Repository Filtering Under Maximum Effective Context Window Constraints,arXiv,https://arxiv.org/abs/2605.14362
+2026-05-14,Hypergraph Enterprise Agentic Reasoner over Heterogeneous Business Systems,arXiv,https://arxiv.org/abs/2605.14259
+2026-05-14,Why Neighborhoods Matter: Traversal Context and Provenance in Agentic GraphRAG,both,https://arxiv.org/abs/2605.15109
+2026-05-15,A Reflexive Retrieval-Augmented Generation Framework for Optimizing Natural Disaster Emergency Decision-Making,OpenAlex,https://doi.org/10.1145/3838457.3838567
+2026-05-15,Enhancing Metacognitive AI: Knowledge-Graph Population with Graph-Theoretic LLM Enrichment,arXiv,https://arxiv.org/abs/2605.16676
+2026-05-15,H-Mem: A Novel Memory Mechanism for Evolving and Retrieving Agent Memory via a Hybrid Structure,arXiv,https://arxiv.org/abs/2605.15701
+2026-05-18,Design of a GenAI-based KMS in Practice,OpenAlex,https://doi.org/10.4324/9781003640929-6
+2026-05-18,From Node2Vec to GPT-based GraphRAG: scientific impact prediction across graph and language models,arXiv,https://arxiv.org/abs/2605.18410
+2026-05-19,Chunking German Legal Code,arXiv,https://arxiv.org/abs/2605.19806
+2026-05-20,"Agentic Command Center for Legal & Compliance: A Production-Grade AI Flight Computer for Governed, Auditable, and Self-Healing Enterprise Legal Workflows",OpenAlex,https://doi.org/10.5281/zenodo.20320122
+2026-05-20,GraphRAG on Consumer Hardware: Benchmarking Local LLMs for Healthcare EHR Schema Retrieval,arXiv,https://arxiv.org/abs/2605.20815
+2026-05-21,Ex-GraphRAG: Interpretable Evidence Routing for Graph-Augmented LLMs,arXiv,https://arxiv.org/abs/2605.21994
+2026-05-21,Format-Constraint Coupling in Knowledge Graph Construction from Statistical Tables,arXiv,https://arxiv.org/abs/2605.21974
+2026-05-21,Knowledge Graphs for CI Failure Prediction Under Data Scarcity,OpenAlex,https://openalex.org/W7165077784
+2026-05-21,Short-Term-to-Long-Term Memory Transfer for Knowledge Graphs under Partial Observability,OpenAlex,https://doi.org/10.48550/arxiv.2605.22142
+2026-05-21,Spatiotemporal dynamics and ecological risk factors of highly pathogenic avian influenza A(H5N1) in Canadian wildlife: A One Health surveillance analysis,arXiv,https://arxiv.org/abs/2605.22352
+2026-05-22,FD-RAG: Federated Dual-System Retrieval-Augmented Generation,both,https://arxiv.org/abs/2605.27432
+2026-05-24,G-RAGent: Dynamic Reasoning on Hypergraphs for Retrieval-Augmented Language Models,OpenAlex,https://doi.org/10.65109/fuhd9537
+2026-05-24,SCMRAG 2.0: Efficient and Scalable Multi-hop Graph RAG with Multimodal Knowledge-Graphs and Agentic Self-Correction,OpenAlex,https://doi.org/10.65109/ayba8976
+2026-05-25,Cognitive Enterprise Architecture: Extending the Business Motivation Model through Temporal Knowledge Graphs and Agentic AI for Dynamic Strategic Alignment,OpenAlex,https://doi.org/10.1109/mipro70003.2026.11591939
+2026-05-25,RAPTOR+: A Visually Grounded Vision-Language Framework to Improve Clinical Trust and Auditability in Automated Cancer Referral Processing,arXiv,https://arxiv.org/abs/2605.25956
+2026-05-25,Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki,both,https://arxiv.org/abs/2605.25480
+2026-05-25,The Company Brain-Building Institutional Memory That Outlives Employee Turnover,OpenAlex,https://doi.org/10.5281/zenodo.20415477
+2026-05-26,A Responsible LLM-RAG Social-Semantic Knowledge Graph Framework for Monitoring Youth Wellness and Vulnerabilities Across Multimodal Social Platforms,OpenAlex,https://doi.org/10.36190/2026.21
+2026-05-26,Query Symbolically or Retrieve Semantically? A Dataset and Method for Semi-Structured Question Answering,arXiv,https://arxiv.org/abs/2605.27164
+2026-05-27,Beyond Chunk-Local Extraction: Cross-Chunk Graph Augmentation for GraphRAG,arXiv,https://arxiv.org/abs/2605.28004
+2026-05-27,GraphSteal: Structural Knowledge Stealing from Graph RAG via Traversal Reconstruction,arXiv,https://arxiv.org/abs/2605.28645
+2026-05-28,AID: Hypothesis-Grounded Probing for Conversational Recommendation,OpenAlex,https://doi.org/10.1145/3774905.3795726
+2026-05-28,DisasterLex: An Expert Concept-to-Schema Knowledge Graph for Geospatial Reasoning in Disaster Analytics,both,https://arxiv.org/abs/2605.30538
+2026-05-28,"Teleological Fabric: A Successor Framework to SECI for the Age of Generative AI: Why Knowledge Management Needs Purpose-Aligned Substrate, Not More Repositories",OpenAlex,https://doi.org/10.5281/zenodo.20500953
+2026-05-28,Unstructured to Structured: Building Knowledge Graphs from Documents for Web Applications,OpenAlex,https://doi.org/10.1145/3774905.3793920
+2026-05-30,Governed Enterprise AI Memory Beyond RAG: From Vector Retrieval to Permissioned Knowledge Graphs,OpenAlex,https://doi.org/10.5281/zenodo.20469577
+2026-05-30,MemGraphRAG: Memory-based Multi-Agent System for Graph Retrieval-Augmented Generation,both,https://arxiv.org/abs/2606.00610
+2026-05-31,Modeling Inter-Enterprise Technological Relatedness from Patent Systems: An LLM-PKG Approach,OpenAlex,https://doi.org/10.21203/rs.3.rs-9516952/v1
+2026-06-01,A GraphRAG-Based Dual-Path Structural Diffusion Retrieval Framework for Requirement-Code Traceability Link Recovery,OpenAlex,https://doi.org/10.3390/info17060541
+2026-06-01,A GraphRAG-Based Method for Constructing and Diagnosing Cloud Platform Component State Graphs,OpenAlex,https://doi.org/10.1109/aiea70743.2026.11632920
+2026-06-01,"A dataset of rice breeding experimental events for drought tolerance, salinity tolerance, and low cadmium accumulation",OpenAlex,https://doi.org/10.11922/11-6035.nasdc.2025.0140.zh
+2026-06-01,ActiveIter-ED: An enhanced entity disambiguation method for knowledge graph construction based on active task disambiguation,OpenAlex,https://doi.org/10.3724/jtke-20250007
+2026-06-01,An Intelligent Information Analysis Method in the Energy Sector Based on Retrieval-Augmented Generation and Multi-Source Knowledge Graphs,OpenAlex,https://doi.org/10.1109/seai70065.2026.11751176
+2026-06-01,Bridging Formal Syntax and LLM Semantics: Extracting Knowledge Graphs for Legacy Code Understanding,OpenAlex,https://doi.org/10.1109/icsa-c68850.2026.00086
+2026-06-01,Dynamic Retrieval-Reasoning Framework on Hypergraphs for Complex Question Answering,OpenAlex,https://doi.org/10.1109/ijcnn69854.2026.11728690
+2026-06-01,GCP-GraphRAG: A Multimodal and Multilingual Graph-Based Retrieval-Augmented Generation Framework with Graph Context Pruning,OpenAlex,https://doi.org/10.1109/gcon69192.2026.11649060
+2026-06-01,Graph-Based Consistency Verification for A Reliable Knowledge-Augmented Question-Answering System,OpenAlex,https://doi.org/10.1109/ijcnn69854.2026.11728711
+2026-06-01,Hierarchical Code Abstraction via Unified GraphRAG on Multi-Grained Graphs,OpenAlex,https://doi.org/10.1109/ijcnn69854.2026.11729626
+2026-06-01,KG-ESG: Explainable Real-Time ESG News Intelligence with Knowledge Graphs and GraphRAG,OpenAlex,https://doi.org/10.1109/isades69945.2026.11608094
+2026-06-01,Knowledge-Augmented Language Models for Intelligent Information Retrieval,OpenAlex,https://doi.org/10.1109/icdca69396.2026.11620095
+2026-06-01,LLM-Assisted Knowledge Graph Construction and Intelligent QA System for University Physics,OpenAlex,https://doi.org/10.1109/icdel70250.2026.11663754
+2026-06-01,Profile-Graph Memory for LLM Agents: Implicit Cross-Entity Traversal through Narrative Profiles,both,https://arxiv.org/abs/2607.19359
+2026-06-01,Research on Power Emergency Knowledge Question Answering Methods Based on LLM GraphRAG,OpenAlex,https://doi.org/10.1109/icesep70386.2026.11607917
+2026-06-01,Smalltalk-KG: A Knowledge Graph Construction Framework for Dialog Personalization in Human-Robot Interaction,OpenAlex,https://doi.org/10.1109/arso68304.2026.11536127
+2026-06-01,Temporal Knowledge Graph Construction for Dynamic Context Expansion in Graph-Based RAG,OpenAlex,https://doi.org/10.1007/978-3-032-24804-6_40
+2026-06-01,The Human as Stochastic Oracle: Distributed Computation in Synthetic Social Networks,OpenAlex,https://doi.org/10.1109/synchroinfo70145.2026.11613420
+2026-06-01,Think Before You Drive: World Model-Inspired Multimodal Grounding,OpenAlex,https://doi.org/10.1109/cvpr54509.2026.00347
+2026-06-01,Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic Approach for Reasoning,OpenAlex,https://doi.org/10.1109/iscc70364.2026.11739974
+2026-06-01,jakir-sust/Kcore-GraphRAG: v1.0 — Core-based Hierarchies for Efficient GraphRAG,OpenAlex,https://doi.org/10.5281/zenodo.20499926
+2026-06-02,Prisca-GraphRAG: Knowledge Retrieval via Ancient Lineage-Boosted Graph Augmented Generation with Federated Privacy,OpenAlex,https://doi.org/10.5281/zenodo.20499316
+2026-06-02,eMEM: A Hybrid Spatio-Temporal Memory System For Embodied Agents,arXiv,https://arxiv.org/abs/2606.03374
+2026-06-03,AutoGraph-R1: End-to-End Reinforcement Learning for Knowledge Graph Construction,OpenAlex,https://doi.org/10.48448/9j2k-0544
+2026-06-03,Defense Against Knowledge Poisoning Attack on GraphRAG,OpenAlex,https://doi.org/10.48448/a2dt-7d72
+2026-06-03,Dissecting GraphRAG: A Modular Analysis of Knowledge Structuring for Factoid Question Answering,OpenAlex,https://doi.org/10.48448/6efb-8h31
+2026-06-03,HC-RAG: Evidence-Centric Retrieval-Augmented Generation over Heterogeneous Financial Filings,arXiv,https://arxiv.org/abs/2608.12335
+2026-06-03,HyperSU: Corpus-Driven Semantic-Unit Hypergraph for Retrieval-Augmented Generation,both,https://arxiv.org/abs/2606.28351
+2026-06-03,LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning,OpenAlex,https://doi.org/10.48448/m829-bz97
+2026-06-03,MeAI: Integrating Reinforcement Learning in Graph Retrieval Augmented Generation to Enhance the Performance of Question Answering System,OpenAlex,https://doi.org/10.1007/978-3-032-24399-7_10
+2026-06-03,QO-Bench: Diagnosing Query-Operator-Preserving Retrieval over Typed Event Tuples,arXiv,https://arxiv.org/abs/2606.04646
+2026-06-04,DUAL-Know: A Description-Augmented and Uncertainty-Aware GraphRAG Framework for Anesthesiology Question Answering,OpenAlex,https://doi.org/10.1109/tkde.2026.3700611
+2026-06-05,1467-P: Construction and Evaluation of T1Diabot: A Large Language Model Agent for Type 1 Diabetes Self-Management Support among Adolescents,OpenAlex,https://doi.org/10.2337/db26-1467-p
+2026-06-05,"Less Context, More Accuracy: A Bi-Temporal Memory Engine for LLM Agents Where a Lean Retrieved Context Beats the Full History",OpenAlex,https://doi.org/10.48550/arxiv.2606.09900
+2026-06-05,Named Entity Recognition Method for Natural Disaster Emergencies Based on Instruction Tuning and Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.3390/bdcc10060185
+2026-06-05,PDE-Agents: An LLM-Orchestrated Multi-Agent Framework for Automated Finite Element Simulations with Knowledge Graph-Augmented Reasoning,arXiv,https://arxiv.org/abs/2606.07850
+2026-06-05,Trauma Stream: Event-Driven Persistent Memory for Long-Term LLM Agent Continuity,OpenAlex,https://doi.org/10.5281/zenodo.20554486
+2026-06-08,A Graph Retrieval-Augmented Generation Framework for AI-Powered Supplier Discovery,OpenAlex,https://doi.org/10.17148/ijarcce.2026.15618
+2026-06-08,Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis,arXiv,https://arxiv.org/abs/2608.00006
+2026-06-08,Multimodal GraphRAG for Course Question Answering: A Controlled Comparison with Region RAG,OpenAlex,https://openalex.org/W7236928483
+2026-06-09,$$\text {H}^{2}$$RAG: A Hierarchical Knowledge and Hypergraph Reasoning Framework for Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.1007/978-981-92-1468-6_14
+2026-06-09,A Practical Study of Accuracy-Latency-Robustness Trade-offs between Text-RAG and GraphRAG,OpenAlex,https://doi.org/10.1109/meco70748.2026.11579073
+2026-06-09,Memory-Augmented Evidence Graphs for Verifiable AI Reasoning in High-Stakes Domains,OpenAlex,https://doi.org/10.15662/ijeetr.2026.0803016
+2026-06-09,Trace Only What You Need: Structure-Aware On-Demand Hypergraph Memory for Long-Document Question Answering,both,https://arxiv.org/abs/2606.10921
+2026-06-10,GraphInfer-Bench: Benchmarking LLM's Inference Capability on Graphs,arXiv,https://arxiv.org/abs/2606.11562
+2026-06-10,Knowledge-Guided Large Language Model for Automatic Pediatric Dental Record Understanding and Safe Antibiotic Recommendation,OpenAlex,https://doi.org/10.66238/fsrma91
+2026-06-10,Structure Over Scale: Schema-Constrained Causal Graphs for RAG,arXiv,https://arxiv.org/abs/2607.22592
+2026-06-12,CGMES GraphRAG Bench: artifact for 'Trustworthy Knowledge Graphs for Grid Digitalization: Standards-Native CIM/CGMES vs. LLM-Extracted Graphs in Power-System GraphRAG',OpenAlex,https://doi.org/10.5281/zenodo.20671115
+2026-06-12,HyCE-RAG: Hypergraph Chain-of-Evidence Retrieval-Augmented Generation for Explainable Multi-hop Question Answering,both,https://arxiv.org/abs/2607.22597
+2026-06-12,Research on GraphRAG Knowledge Base Construction Technology and Optimization for Multi-source Heterogeneous Knowledge,OpenAlex,https://doi.org/10.1145/3838323.3838335
+2026-06-14,Enhancing GraphRAG Using LLM Generated Ontology from Text,OpenAlex,https://doi.org/10.1007/978-3-032-29003-8_25
+2026-06-15,Edge-Resident GraphRAG Architecture for Conversational Smart-City Traffic Digital Twins,OpenAlex,https://doi.org/10.1109/iccspa69228.2026.11600862
+2026-06-15,PathRouter: Aligning Rewards with Retrieval Quality in Agentic Graph Retrieval-Augmented Generation,both,https://arxiv.org/abs/2606.16409
+2026-06-15,Towards Self-Evolving Knowledge Systems: Enhancing Multimodal Agentic RAG with Hyperbolic Flows,OpenAlex,https://doi.org/10.1145/3805622.3810427
+2026-06-16,AgentMemBench: A Systematic Benchmark for Evaluating Long-Term Memory Management Strategies in Conversational AI Agents,both,https://arxiv.org/abs/2608.00009
+2026-06-16,FlowRAG: Synergizing Explicit Reasoning via Frequency-Aware Multi-Granularity Graph Flow,arXiv,https://arxiv.org/abs/2606.17856
+2026-06-16,"Investigations into Mealworm-based Plastic Degradation by Knowledge Graphs, Microbiome and Metabolomic profiling",OpenAlex,https://doi.org/10.7936/yns7-s432
+2026-06-17,Beyond Memory: Emergent Self-Reflection in a Hebbian Knowledge Graph,OpenAlex,https://doi.org/10.5281/zenodo.20737191
+2026-06-19,PulseCX: Breaking the Closed-World Assumption in Real-Time CX,OpenAlex,https://doi.org/10.48550/arxiv.2606.21124
+2026-06-20,"Knowledge Graph Construction for AI Governance: A Typology of Nodes and Edges — API Gateway, AI Routing, Distributed Systems, Sovereign AI, and Post-Cloud Architecture (Api-Oss-Fixed)",OpenAlex,https://doi.org/10.5281/zenodo.20775516
+2026-06-20,LLM-driven knowledge graph construction for automotive parts fault diagnosis,OpenAlex,https://doi.org/10.1016/j.dte.2026.100137
+2026-06-20,rainlove1101/GraphRAG-Gene: GraphRAG-Gene v1.0.1,OpenAlex,https://doi.org/10.5281/zenodo.20769379
+2026-06-22,A Graph-RAG Framework for Natural Language Interaction with Dynamic Construction Project Graphs,OpenAlex,https://doi.org/10.22260/isarc2026/0254
+2026-06-22,DeepDiscovery: A Location-Inference Framework for Task-Level Repository Understanding,arXiv,https://arxiv.org/abs/2606.22906
+2026-06-22,GraphRAG for Multi-Modal Construction and Demolition Waste Data Integration Toward Traceable Disposal Recommendations,OpenAlex,https://doi.org/10.22260/isarc2026/0114
+2026-06-22,TailorMind: Towards Preference-Aligned Multimodal Content Generation,both,https://arxiv.org/abs/2606.23643
+2026-06-23,CodeFeedback-KG: A Semantic Educational Knowledge Graph with GraphRAG for Programming Feedback,OpenAlex,https://doi.org/10.5281/zenodo.20804436
+2026-06-24,Is GraphRAG Needed? From Basic RAG to Graph-/Agentic Solutions with Context Optimization,both,https://arxiv.org/abs/2606.25656
+2026-06-24,Persistent memory for AI coding agents: a pre-registered SWE-bench Verified benchmark,OpenAlex,https://doi.org/10.5281/zenodo.20834508
+2026-06-25,A multimodal GraphRAG engine for semantic knowledge extraction in industrial environments,OpenAlex,https://doi.org/10.1016/j.eswa.2026.133441
+2026-06-28,Interpretable root-cause analysis of construction defects via knowledge-enhanced causal reasoning with large language models,OpenAlex,https://doi.org/10.1007/s44163-026-01640-2
+2026-06-28,LLM-Guided Planning for Multi-hop Reasoning over Multimodal Nuclear Regulatory Documents,both,https://arxiv.org/abs/2606.29399
+2026-06-29,Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs,arXiv,https://arxiv.org/abs/2606.30093
+2026-06-29,"Les systèmes GraphRAG en pratique : vers une taxonomie des questions, des méthodes et défis d'évaluation",OpenAlex,https://openalex.org/W7172234398
+2026-06-29,Query-Aware Spreading Activation for Multi-Hop Retrieval over Knowledge Graphs,both,https://arxiv.org/abs/2606.30133
+2026-06-29,The Impact of Chunking Granularity on Hybrid GraphRAG Architecture Performance in Mitigating Hallucinations,OpenAlex,https://doi.org/10.26760/mindjournal.v11i1.88-101
+2026-06-29,Zongyv/TMS-GraphRAG: First release of code for GraphRAG-TMS paper,OpenAlex,https://doi.org/10.5281/zenodo.21028810
+2026-06-30,AGE: Adaptive-masking for Graph Embedding in Graph Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2607.00052
+2026-06-30,Advanced Retrieval‐Augmented Generation: Bridging Large Language Models and Knowledge Graphs,OpenAlex,https://doi.org/10.1002/9781394374717
+2026-06-30,"Hybrid Retrieval-Augmented Generation with Knowledge Graph Expansion, RRF Fusion, and Per-Chunk Grounded Evaluation for Enterprise Document Search",OpenAlex,https://doi.org/10.48550/arxiv.2609.01617
+2026-06-30,Multi-Agent Retrieval-Augmented Generation for Efficient Cloud Knowledge Base Search in Telecom SNOC Environment,OpenAlex,https://doi.org/10.48550/arxiv.2609.01618
+2026-07-01,A Biomedical Informatics Framework for AI-Assisted Literature Knowledge Graph Construction to Support Evidence-Based Nanomaterial Discovery,OpenAlex,https://doi.org/10.66224/ist.202603.13.02
+2026-07-01,A CLS-Inspired Bicameral Memory Architecture with Iterative Bidirectional Querying for Agricultural Diagnostic Agents,OpenAlex,https://doi.org/10.1109/aims71270.2026.11712645
+2026-07-01,Agentic RAG for Structure Aware Long Document Reasoning,OpenAlex,https://doi.org/10.1109/atigb70203.2026.11628415
+2026-07-01,Application de modèles d'IA fondateurs et d'architectures RAG à l'identification des sources de contamination et à la recommandation des systèmes de traitement pour les puits privés québécois,OpenAlex,https://openalex.org/W7239988182
+2026-07-01,Enterprise Knowledge Graphs and LLM Integration for Oracle Fusion Decision Intelligence,OpenAlex,https://doi.org/10.5281/zenodo.21577753
+2026-07-01,Explainable Graphrag for Precision Agriculture via Knowledge Graph Grounding and Subgraph Visualization,OpenAlex,https://doi.org/10.1109/ciacon70148.2026.11688584
+2026-07-01,From Symbols to Signals: Representation Learning in Conceptual Modeling - A Generic Framework For Learning Semantics and Structure For Modeling Assistance,OpenAlex,https://doi.org/10.34726/hss.2026.106743
+2026-07-01,Implementación de memoria a largo plazo en agentes empresariales mediante grafos de conocimiento temporales y ontologías,OpenAlex,https://openalex.org/W7213383992
+2026-07-01,Integrating Knowledge Graph and Retrieval-Augmented Generation for fault reasoning of CNC Machine Tools,OpenAlex,https://doi.org/10.1109/icre70812.2026.11836174
+2026-07-01,Intelligent Researcher Recommendation Based on Hybrid GraphRAG and Semantic Knowledge Graph Fusion,OpenAlex,https://doi.org/10.1109/ecnct70535.2026.11661455
+2026-07-01,Intent-Driven GraphRAG for LLM-Based Analysis of Online Conversations,OpenAlex,https://doi.org/10.1109/ecai69016.2026.11613653
+2026-07-01,LightRAG-Based Automated Modeling for Formal Verification of MQTT Protocol Security Analysis,OpenAlex,https://doi.org/10.3778/j.issn.1673-9418.2507078
+2026-07-01,RAG vs. GraphRAG for Industrial Technical Documentation: A Controlled Evaluation on Laser Manufacturing Manuals,OpenAlex,https://doi.org/10.1109/indin68935.2026.11802587
+2026-07-01,Research on Knowledge Enhancement Reasoning Framework Based on GraphRAG and Multi-Agent Collaboration,OpenAlex,https://doi.org/10.1109/cisat71030.2026.11682399
+2026-07-01,TopoRAG: Topology-Aware RAG for Enterprise Document Question Answering,OpenAlex,https://doi.org/10.1109/icsip70099.2026.11744278
+2026-07-01,VERIFY-RAG: An Agentic Framework for Trustworthy Cybersecurity Knowledge Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.1109/icaims70921.2026.11767137
+2026-07-01,eGoT: enhanced graph-of-thoughts for multi-hop knowledge retrieval and hypothesis generation in biomedicine,OpenAlex,https://doi.org/10.1093/bioinformatics/btag216
+2026-07-02,Casbin: A Graph-Based Approach for Efficient and Verifiable Cloud Authorization,OpenAlex,https://doi.org/10.1109/tdsc.2026.3709803
+2026-07-02,EPKG: A Energy Policy Knowledge Graph Construction Approach,OpenAlex,https://doi.org/10.1007/978-3-032-25613-3_9
+2026-07-02,From social interaction graphs to knowledge graphs: enabling GraphRAG for LLM-based analysis of online conversations,OpenAlex,https://doi.org/10.59476/ilpmt2026.v2i1.793
+2026-07-02,Knowledge Graph-Augmented Generation and GraphRAG,OpenAlex,https://doi.org/10.1007/978-981-95-7346-2_9
+2026-07-02,"Natural Language to SQL (NL2SQL): A Comprehensive Study of Text-to-SQL Systems, Conversational AI for Databases, Enterprise Architectures, Challenges, and Future Directions",OpenAlex,https://doi.org/10.48175/ijarsct-37344
+2026-07-02,Self-organizing search on hierarchical normative hypergraphs for decision support in disaster medicine,OpenAlex,https://doi.org/10.1140/epjs/s11734-026-02476-8
+2026-07-02,Starmate: A Lightweight AI Assistant for Autism Caregivers Developed and Evaluated Through a User-Centered Mixed-Methods Framework,OpenAlex,https://doi.org/10.1007/s10916-026-02433-x
+2026-07-03,A graph retrieval-augmented generation pipeline for systematic drug target discovery: validation and application to ocular neovascularization,OpenAlex,https://doi.org/10.1093/bib/bbag343
+2026-07-03,TRIAGE: Trustworthy Retrieval Instrumentation And Graph Evaluation,arXiv,https://arxiv.org/abs/2607.03447
+2026-07-04,"Knowledge graphs and large language models: Construction paradigms, integration approaches, and emerging applications",OpenAlex,https://doi.org/10.1016/j.knosys.2026.116601
+2026-07-05,"Borrowable Skills as Lean Un-Ganglia Subgraphs: trainable, composable, bounded-loop standard operating procedures in a co-located, owner-held, indelible knowledge multi-graph",OpenAlex,https://doi.org/10.5281/zenodo.21205598
+2026-07-06,CKG Benchmark v0.6.2: Knowledge Retrieval Benchmark — CKG vs RAG vs GraphRAG,OpenAlex,https://doi.org/10.5281/zenodo.21222964
+2026-07-06,Narrative World Model: Narratology-Grounded Writer Memory for Long-Form Fiction,both,https://arxiv.org/abs/2607.05577
+2026-07-06,Seed-Anchored Retrieval over CIM/CGMES Power-Grid Models for Budget-Bounded GraphRAG,OpenAlex,https://doi.org/10.5281/zenodo.21224880
+2026-07-07,Research and Implementation of Enterprise-level Private Knowledge Base in the Construction Field Based on GraphRAG Technology,OpenAlex,https://openalex.org/W7220038449
+2026-07-07,"Retrieval-Augmented Generation for Curated Thematic Corpora: A Critical Survey, Bibliometric Evidence, and the ThemePath-RAG Framework",OpenAlex,https://doi.org/10.3390/info17070660
+2026-07-09,Bridging Structured and Unstructured Knowledge: A Comparative Study of Retrieval-Augmented Generation and Open Knowledge Formats for Enterprise AI Systems,OpenAlex,https://doi.org/10.5281/zenodo.21272279
+2026-07-10,Automated Meta-Analysis of Transcranial Magnetic Stimulation Based on GraphRAG: A Methodology Study,OpenAlex,https://doi.org/10.21203/rs.3.rs-10200494/v1
+2026-07-10,FluctlightDB: A Memory Model of Data for AI Agents,both,https://arxiv.org/abs/2608.12365
+2026-07-10,Multi-Lingual Personalized Recommendation System for Cross-Border Cultural Tourism Resources Based on Multi-Ethnic Central Asian Silk Road Knowledge Graph,OpenAlex,https://doi.org/10.1145/3848774.3848852
+2026-07-11,SVD-RAG: Efficient Tree-Organized Retrieval-Augmented Generation via Singular Value Decomposition,arXiv,https://arxiv.org/abs/2607.10316
+2026-07-12,AdaSSF: A Token-Efficient Adaptive Framework for Document-Level Knowledge Graph Extraction via Semantic-Spatial Fusion,OpenAlex,https://doi.org/10.1007/978-981-92-2856-0_30
+2026-07-12,ID-GraphRAG: An Incremental Construction Framework of Document-Level Retrieval-Augmented Knowledge Graphs with Multi-agent Verification,OpenAlex,https://doi.org/10.1007/978-981-92-2856-0_11
+2026-07-13,AutoCode4HW: Knowledge-Graph Enhanced Multimodal LLM Agents for Generating Medical Hemodynamics CFD Workflow Software,OpenAlex,https://doi.org/10.1007/978-981-92-2864-5_33
+2026-07-13,Beyond AI Visibility: Extending the Knowledge Structuring Model (KSM™) to Enterprise Knowledge Readiness (EKR) for Agentic Artificial Intelligence,OpenAlex,https://doi.org/10.2139/ssrn.7113181
+2026-07-13,FAIR GraphRAG: A Retrieval-Augmented Generation Approach for Semantic Data Analysis,arXiv,https://arxiv.org/abs/2607.11464
+2026-07-13,NGM-RAG: Neural Graph Matching based Retrieval-Augmented Generation,both,https://arxiv.org/abs/2607.11159
+2026-07-14,DS-HyperGraph: Addressing Complex Reasoning in Knowledge-Based Question Answering with Dual-Modal Stratified Hypergraphs,OpenAlex,https://doi.org/10.1007/978-981-92-3492-9_9
+2026-07-14,ES-RAG: Event-Entity Subgraph-Guided Retrieval-Augmented Generation Over Knowledge Graphs,OpenAlex,https://doi.org/10.1007/978-981-92-3432-5_27
+2026-07-14,EvoGraph-R1: Self-Evolving Multimodal Knowledge Hypergraphs for Agentic Retrieval,both,https://arxiv.org/abs/2607.12764
+2026-07-14,GraphRAG-Based Adaptive Educational Intelligence Framework for UK Entrance Examination Preparation,OpenAlex,https://doi.org/10.5281/zenodo.21356197
+2026-07-14,When Should RAG Use Graphs? Complexity-Aware GraphRAG Routing and Answer Quality Prediction on GraphRAG-Bench-H,OpenAlex,https://openalex.org/W7216046959
+2026-07-15,GraphRAG or Fine-Tuning? Evaluating Knowledge Integration via Manually Extracted Graphs in Traditional Chinese Medicine,OpenAlex,https://doi.org/10.1007/978-981-92-3495-0_22
+2026-07-15,Recrutamento Automatizado para Ensaios Clínicos com GenAI e graphRAG,OpenAlex,https://openalex.org/W7202012933
+2026-07-16,Reachability-Aware Pretraining for Efficient Target-Oriented Path Exploration in Temporal Knowledge Graph Reasoning,arXiv,https://arxiv.org/abs/2607.14886
+2026-07-17,A Knowledge Hypergraph-Based Planning and Reasoning Framework for Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.26190/unsworks/32507
+2026-07-17,Agent-GRAFT: Agent-Driven Dynamic Graph Repair for Multi-Hop Question Answering Over Fragmented Knowledge Graphs,OpenAlex,https://doi.org/10.1007/978-981-92-3417-2_49
+2026-07-17,Avaliação do LightRAG na Resolução de Questões do datset médico MedQA,OpenAlex,https://doi.org/10.5281/zenodo.21403543
+2026-07-17,Cache-Aware Prompt Compression:A Two-Tier Cost Model for LLM API Caching,OpenAlex,https://doi.org/10.48550/arxiv.2607.15516
+2026-07-17,grafo_indexado_medqa,OpenAlex,https://doi.org/10.5281/zenodo.21403954
+2026-07-19,MatGraphRAG: Orchestrating Structured Retrieval and Multi-agent Planning for Constraint-Aware Material Formulation Design,OpenAlex,https://doi.org/10.1007/978-981-92-3403-5_3
+2026-07-19,StAR: Adaptive Structure-Aware Reranking for Semantic–Structural Alignment in GraphRAG,OpenAlex,https://doi.org/10.1145/3805712.3809897
+2026-07-21,T-HiGra: Temporal Reasoning over Hierarchical Knowledge Graphs for Time-Constrained Open-Domain QA,OpenAlex,https://doi.org/10.1007/978-3-032-32643-0_2
+2026-07-22,GraphRAG and Knowledge Grounding for Agentic Systems in SAP Environments,OpenAlex,https://doi.org/10.14293/pr2199.004145.v1
+2026-07-22,KnowPro: A Confidence-Aware Knowledge Graph Construction and Graph-RAG Retrieval Framework for Unstructured Scientific Text,OpenAlex,https://doi.org/10.5281/zenodo.21484888
+2026-07-23,Classic RAG vs GraphRAG vs Agentic RAG: Choosing the Right Retrieval Pattern,OpenAlex,https://doi.org/10.5281/zenodo.23963848
+2026-07-23,HippoRAG-Edu: Hippocampus-Inspired Memory-Graph Retrieval-Augmented Generation for Multimodal Cognitive–Affective–Behavioral Trajectory Modeling and Context-Aware Intelligent Tutoring,OpenAlex,https://doi.org/10.6084/m9.figshare.33070097
+2026-07-24,Controllable Reasoning Framework for Multi-hop Question Answering Based on Brain-inspired Dual Memory Architecture,OpenAlex,https://doi.org/10.1145/3849106.3849116
+2026-07-24,Towards Trustworthy and Cost-Efficient Data Integration: From Naïve RAG to Agentic RAG,OpenAlex,https://doi.org/10.48550/arxiv.2607.22319
+2026-07-25,VecTree-RAG: An Agentic Retrieval-Augmented Generation Framework Combining Vector and Tree Retrieval for Efficiency and Accuracy,arXiv,https://arxiv.org/abs/2607.23006
+2026-07-26,HVM-GraphRAG: Holistic-View Multimodal Graph Retrieval-Augmented Generation on Complex Document,both,https://arxiv.org/abs/2607.24861
+2026-07-27,A corrective agentic hybrid RAG and an operations-grounded evaluation for a scientific facility,arXiv,https://arxiv.org/abs/2607.24663
+2026-07-27,Automatic Knowledge Graph Construction and Query for Earthquake Catalogs,arXiv,https://arxiv.org/abs/2607.24984
+2026-07-27,Automating Heterogeneous Creep-Data Management for Aerospace Superalloy Fasteners: A Hybrid KG-RAG Framework with Iterative Prompting and Hallucination-Mitigated QA,OpenAlex,https://doi.org/10.3390/ai7080282
+2026-07-28,"Large Language Models in Nanoparticles Research: Methods, Applications, Impacts, and Future Directions",OpenAlex,https://doi.org/10.53941/aimat.2026.100011
+2026-07-28,"Lightweight Image Classification of Raptor Species for Edge Devices: Rare-Species Dataset Expansion via Video Frame Extraction, Knowledge Distillation, and TensorRT Deployment",arXiv,https://arxiv.org/abs/2607.26238
+2026-07-28,MeAI++: Improving answer quality with reinforcement learning for graph retrieval-augmented generation,OpenAlex,https://doi.org/10.1177/18758967261468810
+2026-07-29,HHS-RAG: Hierarchical hypergraph retrieval-augmented generation with hyperbolic contrastive learning and subgraph-level decision,OpenAlex,https://doi.org/10.1007/s10844-026-01077-0
+2026-07-30,A Structured Knowledge Infrastructure for Domain-Specific Data Asset Discovery,OpenAlex,https://doi.org/10.48550/arxiv.2607.27748
+2026-07-30,AI for food research: Evidence-Linked Knowledge Graph Retrieval for Food Extrusion Literature,OpenAlex,https://openalex.org/W7221267349
+2026-07-30,Enterprise Tax Systems Modernization Using Intelligent Integration Frameworks,OpenAlex,https://doi.org/10.52710/cfs.1110
+2026-07-30,Modern Retrieval-Augmented Generation Methods and Their Application in Engineering,OpenAlex,https://doi.org/10.1007/978-3-032-30639-5_30
+2026-07-30,OptGraph: Large Language Model-Enhanced Automated Optimization Modeling via Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.48550/arxiv.2607.27918
+2026-08-01,A Scenario-Aware GraphRAG Component Recommendation Framework for Industrial Equipment Maintenance and Fault Diagnosis,OpenAlex,https://doi.org/10.1109/ccsb71176.2026.11716507
+2026-08-01,AgentMoE-Test: A Mixture-of-Experts Agentic Framework with Graph Retrieval-Augmented Generation for Autonomous Sprint Automation in Playwright CI/CD Pipelines,OpenAlex,https://doi.org/10.1109/cmss69636.2026.11688408
+2026-08-01,"Comparative Evaluation of GraphRAG, Vector Based RAG, and Large Language Models for Explainable Financial Risk Assessment",OpenAlex,https://doi.org/10.1109/icsl-dsga70378.2026.11736739
+2026-08-01,Edge-AdaptiveKG: Resource-Efficient Knowledge Graph Construction for RAG on Edge Devices,OpenAlex,https://doi.org/10.1109/rtcsa71153.2026.00031
+2026-08-01,Employing Approaches of Raising Quality of Generated Answers of AI LLM-Systems when Accumulated Enterprise Information is Used,OpenAlex,https://doi.org/10.21686/2413-2829-2026-4-48-57
+2026-08-01,GraphRAG-Driven Self-Healing Multi-Agent Framework for High-Performance Resource-Efficient Modern Sustainable Software Systems,OpenAlex,https://doi.org/10.1109/cmss69636.2026.11688270
+2026-08-01,Hybrid Retrieval-Augmented Generation and Multi-Agent AI Systems for Explainable Enterprise Automation,OpenAlex,https://doi.org/10.1109/iccvbic71195.2026.11689025
+2026-08-01,Hypergraph-Enhanced Graphrag and Hierarchical Reinforcement Learning for Intelligent Operations and Maintenance in LEO Satellite Networks,OpenAlex,https://doi.org/10.1109/iccc70295.2026.11680136
+2026-08-01,RegIntel-X: A Hybrid GraphRAG Framework for Proactive Compliance Simulation and Counterfactual Attribution,OpenAlex,https://doi.org/10.1109/icesc70182.2026.11687661
+2026-08-01,SVSC-GraphRAG: A Self-Verification and Self-Correction Graph Retrieval-Augmented Generation Method Integrating Cognitive Graph Reasoning,OpenAlex,https://doi.org/10.1109/icacte71042.2026.11808682
+2026-08-01,Temporal-spatial reasoning over hypergraph knowledge structures for multimodal retrieval-augmented generation,OpenAlex,https://doi.org/10.1038/s41598-026-63525-9
+2026-08-01,Why Fluent Answers Mask Retrieval Failure in Graph-Based Rag: The Retrieval-Generation Dissociation Phenomenon,OpenAlex,https://doi.org/10.1109/isci69762.2026.11763363
+2026-08-02,ACE-GraphRAG: Agentic Context Engineering for Hierarchical GraphRAG,arXiv,https://arxiv.org/abs/2608.01269
+2026-08-02,Using GraphRAG for Context-Aware Museum Virtual Assistant: A Test Case of the Côa Park Foundation,OpenAlex,https://doi.org/10.1007/978-3-032-27837-1_13
+2026-08-03,Canonicalising Microsoft GraphRAG Output for Conventional Knowledge Graph Refinement: An automated pipeline and its effect on refinement applicability and retrieval performance,OpenAlex,https://openalex.org/W7236919457
+2026-08-03,DocNavRAG: Document-Structured Graph RAG with Stateful Evidence Construction for Complex Document Question Answering,arXiv,https://arxiv.org/abs/2608.01565
+2026-08-03,Research on an Innovation Opportunity Identification Method Based on Link Prediction in Heterogeneous Networks,OpenAlex,https://doi.org/10.3390/systems14080934
+2026-08-04,Developing an intelligent chatbot for tax planning : a GraphRAG approach,OpenAlex,https://openalex.org/W7242061480
+2026-08-04,TSG Suggester: Tree-Structured Knowledge-Graph Retrieval for Troubleshooting Guide Recommendation in Cloud Incident Management,arXiv,https://arxiv.org/abs/2609.35780
+2026-08-05,Plastic Surgery Personal Tutor: Open-Source Agentic AI Tutoring Application and Step-by-Step Deployment Guide,OpenAlex,https://doi.org/10.5281/zenodo.21808148
+2026-08-06,"ECHO: A Locally-Deployable Agentic Health Assistant with Temporal Memory, Safety Guardrails, and Speech Assessment",OpenAlex,https://doi.org/10.48550/arxiv.2608.06110
+2026-08-08,A Multi-Database Adaptive Routing and Dual-Guardrail Hierarchical Architecture for Enterprise Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.5281/zenodo.21855192
+2026-08-08,Mixture-of-Experts Knowledge Graph Retrieval-Augmented Generation for Multi-Agent LLM-based Recommendation,OpenAlex,https://doi.org/10.1145/3770855.3817630
+2026-08-08,Structure Is All You Need to Reuse: Accelerating GraphRAG via Meta-Structure-Aware KV Caching,OpenAlex,https://doi.org/10.1145/3770855.3817942
+2026-08-08,"VDGR-RAG: Vectors, Directories, Graphs, and Reflection Are All You Need for Unified Reasoning over Hierarchical Enterprise Knowledge",OpenAlex,https://doi.org/10.48550/arxiv.2608.07994
+2026-08-09,VERITAS: auditing the reasoning path of GraphRAG systems,OpenAlex,https://doi.org/10.5281/zenodo.21862324
+2026-08-10,KGCaRe: Explainable Complex Conditional Question Answering using Automatic Knowledge Graph Construction and Context Retrieval with LLMs,OpenAlex,https://doi.org/10.48550/arxiv.2608.09779
+2026-08-10,RoomKG Baselines: symbolic and neural agents for the RoomKG Benchmark,OpenAlex,https://doi.org/10.5281/zenodo.21865423
+2026-08-10,TRACE: Trustworthy Retrieval-Augmented Conversational Engine,arXiv,https://arxiv.org/abs/2608.10176
+2026-08-10,イベント開催における組織リーダー選考プロセスの自動化・構造化システム ― LightRAG・C4モデル・LangGraphによる3段階リレー方式アプローチ ― 第Ⅰ部 基礎編：事例研究論文 第Ⅱ部 実践編：現場スタッフ向け解説マニュアル,OpenAlex,https://doi.org/10.13140/rg.2.2.17460.00648
+2026-08-11,A Neuro-Symbolic GraphRAG Approach to Building Energy Modeling Automation,OpenAlex,https://doi.org/10.63044/s26hab32
+2026-08-11,Combining Generative AI and Knowledge Graphs in an Agent-Based Framework for Explainable Industrial Plant Intelligence,OpenAlex,https://doi.org/10.21203/rs.3.rs-10204134/v1
+2026-08-11,Open VideoGraph Schema v1.0.0,OpenAlex,https://doi.org/10.5281/zenodo.21888980
+2026-08-12,BadGraph: Structural Knowledge Isolation Attacks against Graph Retrieval-Augmented Generation,OpenAlex,https://openalex.org/W7242741931
+2026-08-12,From Extraction to Governed Memory: Multi-Agent Knowledge Graph Construction with Domain-Expert Review,arXiv,https://arxiv.org/abs/2608.28642
+2026-08-13,Intelligent compliance review and quality evaluation of construction organization plan based on large language models and knowledge graph,OpenAlex,https://doi.org/10.1016/j.eswa.2026.133998
+2026-08-13,Operationalizing Cyber Threat Intelligence with GraphRAG,OpenAlex,https://doi.org/10.48550/arxiv.2608.13050
+2026-08-13,When Your Agent Opens the Chat App: Agent-Controlled Search over Raw Chat Logs Rivals Structured Memory,both,https://arxiv.org/abs/2608.12888
+2026-08-14,A Five-Layer Reference Architecture for First-Party Enterprise Knowledge Graphs with GraphRAG Integration and Governance Controls,OpenAlex,https://doi.org/10.53941/aieng.2026.100014
+2026-08-14,ANALISIS KINERJA KOHERENSI NARATIF DAN FAITHFULNESS PADA SISTEM AGENTIC Al DAN LIGHTRAG UNTUK PEMBELAJARAN BERBASIS CERITA,OpenAlex,https://openalex.org/W7219502611
+2026-08-14,An ontology-guided knowledge graph and retrieval-augmented LLM framework for interpretable mental health assessment,OpenAlex,https://doi.org/10.1007/s13278-026-01625-0
+2026-08-14,post-graph-rag: A PostgreSQL-Native Bi-Temporal Graph RAG Engine with Temporal Grounding at Synthesis,both,https://arxiv.org/abs/2608.24921
+2026-08-15,Enhancing RAFT with Knowledge Graphs for Question Answering on Vietnamese Legal Texts,OpenAlex,https://doi.org/10.1007/978-981-92-2597-2_33
+2026-08-15,MaM-RAG: Closed-Domain Reproducibility Package for Mineralogical Knowledge Question Answering,OpenAlex,https://doi.org/10.5281/zenodo.21952368
+2026-08-16,A Constraint-Aware Knowledge Graph RAG Framework for Personalized Food Recommendation,OpenAlex,https://doi.org/10.63808/fewn.v2i3.428
+2026-08-17,GraphRAG-ADR: a knowledge graph–enhanced approach for extracting Adverse Drug Reactions (ADRs) from patient narratives,OpenAlex,https://doi.org/10.1186/s13040-026-00597-3
+2026-08-17,Hypergraph-based Multimodal Retrieval-Augmented Generation with Incremental Refinement,both,https://arxiv.org/abs/2608.16628
+2026-08-17,LineageRAG: Harnessing GraphRAG by Constructing Evidence Lineages with Source Grounding,OpenAlex,https://doi.org/10.48550/arxiv.2608.16004
+2026-08-17,MELD: A Protocol for Merging Knowledge Across Distributed Agentic Memories,arXiv,https://arxiv.org/abs/2608.16357
+2026-08-17,The Commercial Tax: Rent-vs-Own Blind Spots in Multi-Hop Retrieval Benchmarks,both,https://arxiv.org/abs/2608.16096
+2026-08-17,The Commercial Tax: Rent-vs-Own Blind Spots in Multi-Hop Retrieval Benchmarks — replication artifacts (v1.0-paper1),OpenAlex,https://doi.org/10.5281/zenodo.21972865
+2026-08-18,FrancescoLazzarotto/graphRAG-pipeline: v1.0.1,OpenAlex,https://doi.org/10.5281/zenodo.21996782
+2026-08-18,Governing Multimodal Knowledge Graphs: Current Challenges and Possible Solutions,OpenAlex,https://doi.org/10.48366/r1919516
+2026-08-18,GraphWake: Group Polarization via Memory-Mediated Polarization Cascade in LLM-Agent Communities,arXiv,https://arxiv.org/abs/2608.17665
+2026-08-18,KRUTRIM RAG: A Fully Offline Hybrid Retrieval-Augmented Generation Architecture for Enterprise Knowledge Retrieval and Question Answering,OpenAlex,https://doi.org/10.5281/zenodo.21989950
+2026-08-18,Knowledge-enhanced large language model construction for garlic cultivation using GraphRAG,OpenAlex,https://doi.org/10.3389/fpls.2026.1912355
+2026-08-19,Where Structure Helps: RDF vs. Property Graphs for Explainable Legal GraphRAG,OpenAlex,https://doi.org/10.48366/r1919591
+2026-08-22,Training a Knowledge Base: Supervised Structure Learning for Agent-Curated Document Stores,both,https://arxiv.org/abs/2608.21829
+2026-08-23,AI-Assisted Tolerancing and Manufacturing Decision Support Using Graphrag and Knowledge Graphs,OpenAlex,https://doi.org/10.1115/detc2026-194037
+2026-08-25,"Self-Optimizing Enterprise RAG+SQL Knowledge Agents: Unified Retrieval, Schema-Aware Query Translation, Event Graph Reasoning, and Adaptive Model Routing",OpenAlex,https://doi.org/10.21203/rs.3.rs-10798738/v1
+2026-08-26,A multi-agent GraphRAG framework for pharmacotherapy safety verification in clinical decision support systems,OpenAlex,https://doi.org/10.3389/fmed.2026.1898857
+2026-08-26,From Shop Floor to AI: Agentic GraphRAG for Industrial Knowledge Capture and Workforce Transfer,OpenAlex,https://doi.org/10.1007/978-3-032-36554-5_7
+2026-08-26,Improving GraphRAG with Multi-hop Knowledge Graph Completion on the Example of the Telecommunications Domain,OpenAlex,https://doi.org/10.1007/s10994-026-07141-8
+2026-08-26,OncoRAG: graph-based retrieval enabling clinical phenotyping from oncology notes using local mid-size language models,OpenAlex,https://doi.org/10.1038/s41746-026-03170-8
+2026-08-27,Nexus Agent: Autonomous Multi-Agent Orchestration Framework and Local GraphRAG Architecture,OpenAlex,https://doi.org/10.5281/zenodo.22118830
+2026-08-28,Three-Tier Knowledge Graph RAG for Legal Question Answering,OpenAlex,https://doi.org/10.3233/faia260735
+2026-08-29,A large language model-based agent system for interactive large-scale project scheduling,OpenAlex,https://doi.org/10.1093/jcde/qwag082
+2026-08-29,Selective Forgetting: A Graph-Based Memory Framework for Long-Term LLM Agents,arXiv,https://arxiv.org/abs/2608.28978
+2026-08-29,Validating FKG.in: Soundness Assessment in LLM-Augmented Indian Food Knowledge,OpenAlex,https://doi.org/10.48550/arxiv.2608.29249
+2026-08-30,Towards Agentic Cloud Engineering: Graph and Loop Engineering with a Zero-Trust Agent Harness,arXiv,https://arxiv.org/abs/2609.00050
+2026-08-31,Corroboration Quorums on Append-Only Memory: A Safety Architecture for Fallible LLM Extractors,OpenAlex,https://doi.org/10.1145/3806096.3844832
+2026-08-31,EvLink: Source-Grounded Evidence Linking for Graph RAG,arXiv,https://arxiv.org/abs/2609.29695
+2026-08-31,Olive: Gmail search based on GraphRAG,OpenAlex,https://doi.org/10.7236/ijibc.2026.18.4.189
+2026-08-31,RAPTOR: RAndom-projection Physics-informed Transient sOlveR,arXiv,https://arxiv.org/abs/2609.29714
+2026-08-31,Silicon Sample Benchmark — Tier 3 (direct effect forecast) submission (team team_28),OpenAlex,https://doi.org/10.5281/zenodo.22211911
+2026-08-31,Structure-Aware Counterargument Generation via GraphRAG in DNA Evidence Cases,OpenAlex,https://openalex.org/W7239462437
+2026-09-01,Adapting GraphRAG for Scenario-Based Question Answering in Indonesian Maritime Law,OpenAlex,https://doi.org/10.1109/ic3ina72033.2026.11714890
+2026-09-01,Agentic Generative AI Framework for Intelligent Mainframe Operations with Policy-Governed Autonomous Incident Resolution and Self-Healing,OpenAlex,https://doi.org/10.1109/icosics70095.2026.11746726
+2026-09-01,An Advanced AI Framework for Energy Resilience and Cost Stabilization in Post-Oil Shock Economies,OpenAlex,https://doi.org/10.1109/icicis70832.2026.11780938
+2026-09-01,Authorization-Aware Retrieval-Augmented Generation Over SAP Business Objects: A Production Architecture for Grounded Enterprise Copilots on SAP BTP,OpenAlex,https://doi.org/10.1109/icoici69824.2026.11723519
+2026-09-01,Automated Tree Knowledge Graph Construction using Ontology Expansion and Retrieval from Vietnamese History Textbooks,OpenAlex,https://doi.org/10.48550/arxiv.2609.00763
+2026-09-01,Cognitive Digital Twin of an Emergency Situation Based on a Hypergraph Model of Regulatory and Methodological Data,OpenAlex,https://doi.org/10.1109/dcna72004.2026.11733386
+2026-09-01,Dynamic knowledge fusion and attack chain inference for cybersecurity assessment using GraphRAG,OpenAlex,https://doi.org/10.1049/icp.2026.3112
+2026-09-01,Graph-Augmented Context Engineering for Radiation Oncology Guideline Retrieval: A Quantitative Failure Analysis of Dense Vector Search,OpenAlex,https://doi.org/10.1016/j.ijrobp.2026.06.1281
+2026-09-01,GraphRAG for Context-Aware Question Answering,OpenAlex,https://openalex.org/W7215552052
+2026-09-01,"GraphRAG, Taxonomies and Ontologies: Valuing the Enterprise Knowledge Platform",OpenAlex,https://doi.org/10.5281/zenodo.24380764
+2026-09-01,GraphRAG: The Next Generation of Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.55041/ijsrem67348
+2026-09-01,Intelligent Question-Answering Method for Power Regulation Knowledge Graphs Based on GraphRAG,OpenAlex,https://doi.org/10.1109/icepg71842.2026.11796044
+2026-09-01,LQ-RRAGNet: A Quantum Hypergraph and Causal RAG Framework for Explainable Legal Intelligence,OpenAlex,https://doi.org/10.1109/icosics70095.2026.11746580
+2026-09-01,"Real-Time Tacit Knowledge Capture and Integration for Industrial Operations Based on User-Centric Design, Semantic Web Standards and GraphRAG",OpenAlex,https://doi.org/10.1109/etfa68377.2026.11725207
+2026-09-01,Research on the Construction and Dynamic Evolution Analysis of Job and Competency Graphs Driven by Multi-Source Heterogeneous Data,OpenAlex,https://doi.org/10.62517/jike.202604315
+2026-09-01,SEMANTIC REASONING AND EXPLAINABLE PERSONALIZATION: A KNOWLEDGE GRAPH FRAMEWORK FOR REAL-TIME WORKPLACE PRODUCTIVITY ASSESSMENT,OpenAlex,https://doi.org/10.5281/zenodo.23019247
+2026-09-01,Synapsecode: An Autonomous Graphrag Framework for Intelligent Repository Analysis,OpenAlex,https://doi.org/10.1109/icecst70429.2026.11781353
+2026-09-02,GraphRAG Best Practices: A Modular Evaluation Framework and Regulatory Case Study,OpenAlex,https://doi.org/10.3233/ssw260013
+2026-09-02,"Retrieval-Augmented Generation in Enterprise Systems: Architectural Patterns, GraphRAG, and Implementation Challenges",OpenAlex,https://doi.org/10.70917/ijcisim-2026-5797
+2026-09-02,Seed-Anchored Budget-Bounded Graph Rendering for Question Answering on Industry-Standard Power-Grid Information and Exchange Models,both,https://arxiv.org/abs/2609.02011
+2026-09-03,"Corporate Language Model (CLM): Transforming Tacit and Fragmented Enterprise Knowledge into a Sovereign, Auditable, and Executable Corporate Intelligence Layer",OpenAlex,https://doi.org/10.48550/arxiv.2609.04377
+2026-09-04,NS-ST-GraphRAG: Neuro-Symbolic Spatio-Temporal GraphRAG for Literary Knowledge Processing,both,https://arxiv.org/abs/2609.05139
+2026-09-04,RAPTOR: Role-Aware Private Training for Mixture-of-Experts,arXiv,https://arxiv.org/abs/2609.05770
+2026-09-05,A study on the GraphRAG semantic retrieval algorithm for multimodal data,OpenAlex,https://doi.org/10.1007/s44163-026-02023-3
+2026-09-06,LightRAG empowered multi-objective optimization framework for process parameter control in polyester fiber polymerization,OpenAlex,https://doi.org/10.1007/s10845-026-02966-5
+2026-09-07,nox-mem: Pain-Weighted Hybrid Memory for LLM Agents,OpenAlex,https://doi.org/10.5281/zenodo.22649268
+2026-09-08,Application of Knowledge Graph-Based GraphRAG in Intelligent Question Answering Systems,OpenAlex,https://doi.org/10.54254/2755-2721/2026.ast36546
+2026-09-09,"A graphRAG-based framework for automated, robot-executable task planning using BIM knowledge graphs and large language models",OpenAlex,https://doi.org/10.5281/zenodo.22679823
+2026-09-09,LiteRAG: Cost-Efficient Graph-Based Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2609.10239
+2026-09-10,Enabling Knowledge Graph Understanding at Scale with the EXplore Your Graphs ENgine (EXYGEN),arXiv,https://arxiv.org/abs/2609.11569
+2026-09-10,MOSAIC: Query-Aware Exploration Policy Adaptation for GraphRAG,both,https://arxiv.org/abs/2609.11065
+2026-09-10,Ontology-aware knowledge graph retrieval-augmented generation for clinical decision support,OpenAlex,https://doi.org/10.36922/aih026210049
+2026-09-11,Algorithm-in-the-loop GraphRAG: deterministic constraint verification for operational decision support,OpenAlex,https://doi.org/10.1117/12.3116376
+2026-09-11,Knowledge Graphs for Railway Accident Profiling: Research and Applications,OpenAlex,https://doi.org/10.3390/app16189021
+2026-09-11,Lightweight Semantic Embeddings Enable Redundancy-Sensitive Knowledge Graph Construction for LLM-Based Document Processing,OpenAlex,https://doi.org/10.21203/rs.3.rs-10053420/v1
+2026-09-11,Towards knowledge graph construction for GraphRAG and reconnaissance data: a locally deployable and data-sovereign entity classification approach,OpenAlex,https://doi.org/10.1117/12.3116709
+2026-09-12,Evaluating AST-Derived Knowledge Graph Retrieval for AIOps Incident Diagnosis in Apache Kafka,both,https://arxiv.org/abs/2611.21625
+2026-09-12,HyperProve: Answer-Guided Hypergraph Expansion for Multi-Hop Question Answering,both,https://arxiv.org/abs/2609.13768
+2026-09-12,Large Language Model-driven knowledge graph construction for Qing Yongzheng imperial artifact production,OpenAlex,https://doi.org/10.1057/s41599-026-09040-8
+2026-09-13,A Modular Agentic LLM Pipeline for Hypothesis Extraction and Knowledge Graph Construction from Biomedical Literature,OpenAlex,https://doi.org/10.1007/978-3-032-37441-7_30
+2026-09-14,A Neuro-Symbolic Hybrid Framework for Automated P&ID Auditing: Integrating Graph Neural Networks with Knowledge-Grounded RAG for Human-in-the-Loop Safety Verification,OpenAlex,https://doi.org/10.1021/acs.chas.6c00094
+2026-09-15,Hybrid GraphRAG framework for semantic integration and querying of levee infrastructure data,OpenAlex,https://doi.org/10.1007/s12145-026-02234-3
+2026-09-16,IMPLEMENTATION OF DISASTER MITIGATION CHATBOT USING GRAPH RETRIEVAL-AUGMENTED GENERATION (GraphRAG) FOR BPBD KABUPATEN BOGOR,OpenAlex,https://doi.org/10.34288/jri.v8i4.650
+2026-09-16,When Is Graph Structure Worth Its Cost? The Case for Structure Pricing in Retrieval-Augmented Generation,both,https://arxiv.org/abs/2609.18099
+2026-09-17,An explainable integrated early-warning method for coal and gas outburst risk based on multimodal transfer learning,OpenAlex,https://doi.org/10.1016/j.ijrmms.2026.106701
+2026-09-17,Integrating a Security Framework for Graph-Augmented LLM Generation in Connective Intelligence Systems,OpenAlex,https://openalex.org/W7225842138
+2026-09-17,MHGraphRAG: Multimodal Hypergraph-Based Retrieval-Augmented Generation via Community Detection,OpenAlex,https://doi.org/10.1007/978-3-032-38410-2_9
+2026-09-17,Query-adaptive graph retrieval-augmented generation for traceable power-quality knowledge reasoning,OpenAlex,https://doi.org/10.1016/j.egyai.2026.100909
+2026-09-17,RAFT: A Stateful Retrieval-Augmented Framework for Troubleshooting Agents,arXiv,https://arxiv.org/abs/2609.20754
+2026-09-17,"Semantic Data Lakehouse — Research Artifact (Ontologies, Intelligent Layer Pipeline, Baseline, and Evaluation Data)",OpenAlex,https://doi.org/10.5281/zenodo.22817886
+2026-09-19,From detection to action: Using LLM agents for Fault-Tolerant Control,OpenAlex,https://doi.org/10.1016/j.jprocont.2026.103855
+2026-09-20,PRISM-RAG: Multimodal Hypergraph Retrieval-Augmented Generation for Tobacco Product and Legislative Policy Reasoning,both,https://arxiv.org/abs/2609.23769
+2026-09-20,TRACE: Deployable Tree-Relational Structure Enhancement for Oncology LLMs,arXiv,https://arxiv.org/abs/2609.35810
+2026-09-21,LADDER: Graph-Guided Diffusion Language Models for Efficient Multi-Hop Reasoning,both,https://arxiv.org/abs/2609.24346
+2026-09-22,AI Engine Optimization (AIEO) Analytics Framework: 16 Vectors of Generative Authority,OpenAlex,https://doi.org/10.5281/zenodo.22898496
+2026-09-22,"DOME: A Knowledge Graph Agents Can Write To, Safely",OpenAlex,https://doi.org/10.5281/zenodo.23001061
+2026-09-22,Dynamic Graphs and Large Language Models: A Survey of Mutual Enhancement,OpenAlex,https://doi.org/10.20944/preprints202609.1895.v1
+2026-09-22,LEGO: Synergizing Expert GraphRAG and Expert Chain-of-Thought for Legal Reasoning,arXiv,https://arxiv.org/abs/2609.27009
+2026-09-22,"QianLieAnHui (probiopsy-rag): a hybrid rule-engine, knowledge-graph, and LLM-arbitration decision-support system for the prostate biopsy pathway, validated against the ProBIOPSY consensus",OpenAlex,https://doi.org/10.5281/zenodo.22898438
+2026-09-23,"Digital and AI-enabled support for HACCP-based dairy food safety management: Functions, evidence, and implementation boundaries",OpenAlex,https://doi.org/10.1016/j.foodcont.2026.112642
+2026-09-23,Dual-Hypergraph Indexing: Bridging Knowledge Islands for Multi-Hop Reasoning in Retrieval-Augmented Generation,both,https://arxiv.org/abs/2609.28108
+2026-09-24,AGRL: An Agentic GraphRAG Framework with Reinforcement Learning for Database Configuration Debugging,OpenAlex,https://doi.org/10.1145/3837092
+2026-09-24,Asymmetric Dynamic Routing: Balancing Reasoning Depth and Computational Efficiency in Hypergraph RAG,both,https://arxiv.org/abs/2609.29282
+2026-09-24,"XChronos OS as a Temporal-Semantic Operating Layer: Architecture, falsifiable hypotheses, and an experimental program for persistent memory and agents",OpenAlex,https://doi.org/10.5281/zenodo.22938863
+2026-09-25,A Hybrid GraphRAG Approach to Generating Explainable Recommendations,OpenAlex,https://doi.org/10.15439/2026f3730
+2026-09-25,Effects of Transcript Compression on LLM-based Medical Misinformation Detection in Japanese YouTube Videos,arXiv,https://arxiv.org/abs/2609.30882
+2026-09-25,KURUMSAL ELEKTRONİK ÜRÜN DOKÜMANTASYONU İÇİN ÇİZGE REHBERLİ GERİ ÇAĞIRMA-ARTIRILMIŞ ÜRETİM,OpenAlex,https://openalex.org/W7214509010
+2026-09-25,MOSAIC: A Multimodal Semantic-Oriented Alignment with Integrated Contrastive Learning for Multimodal Knowledge Graph Construction from Scientific Documents,OpenAlex,https://doi.org/10.3390/bdcc10100324
+2026-09-25,PIA: A Personal Intelligence Agent Turning Health Conversations into Records and Records into Understanding,arXiv,https://arxiv.org/abs/2609.31255
+2026-09-26,"A Multi-Agent Generative AI and Machine Learning Framework for Autonomous Incident Intelligence, Predictive Service Assurance, and Customer Experience Optimization in Cloud-Native Digital Service Platforms",OpenAlex,https://doi.org/10.14445/23488387/ijcse-v13i8p102
+2026-09-26,HyperReCo: Retrieving and Connecting Evidence with Hypergraph Neural Networks for LLM Multi-hop Reasoning,both,https://arxiv.org/abs/2609.32327
+2026-09-28,Data-Centric AI: Intelligent Data Engineering and Machine Learning,OpenAlex,https://doi.org/10.5281/zenodo.23185747
+2026-09-28,STITCH-RAG: Spatio-Temporal Influence Tracing over Topic Hypergraphs for Multi-Hop Retrieval-Augmented Generation,both,https://arxiv.org/abs/2609.34127
+2026-09-28,Signal or Noise? Modality Contribution and Cooperation in Multimodal GraphRAG,both,https://arxiv.org/abs/2609.35304
+2026-09-29,A knowledge graph and dataset of natural cell-penetrating peptides,OpenAlex,https://doi.org/10.1038/s41597-026-08110-5
+2026-09-29,"Agent Memory and Context Engineering: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification",OpenAlex,https://doi.org/10.5281/zenodo.23046701
+2026-09-29,Corpus-Guided Dual-Path Propagation for Graph Retrieval-Augmented Generation,arXiv,https://arxiv.org/abs/2609.37661
+2026-09-29,Designing a Hybrid Knowledge Graph–Large Language Model Framework for Construction Contract Analysis: A Design Science Research Approach,OpenAlex,https://doi.org/10.17762/jidmis.v3.4291
+2026-09-29,"GraphRAG for Global Questions Across Enterprise Knowledge: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification",OpenAlex,https://doi.org/10.5281/zenodo.23046724
+2026-09-29,Lost in Conversation or Lost in Translation? Diagnosing Multi-Turn Degradation in RAG,arXiv,https://arxiv.org/abs/2609.36700
+2026-09-29,Retrieval of Digital Regulations Using Neuro-Symbolic AI with GraphRAG,OpenAlex,https://doi.org/10.1007/978-3-032-18226-5_25
+2026-09-30,A Knowledge Graph-Driven Smart System for Incentive-Based Work Productivity Support,OpenAlex,https://doi.org/10.3390/app16199714
+2026-09-30,An Explainable Rule-Based Framework for Knowledge Extraction and Legal Knowledge Graph Construction from Arabic Higher Education Legislation,OpenAlex,https://doi.org/10.69923/5hdbsy35
+2026-09-30,Tree Navigation Without LLM Summaries: A Matched-Cost Study of Hierarchical Retrieval for Long-Document QA,arXiv,https://arxiv.org/abs/2610.06902
+2026-09-30,Unifying Graph-Based Retrieval: A Higher-Order Topological Framework for RAG,OpenAlex,https://doi.org/10.1007/978-3-032-39882-6_28
+2026-10-01,A Bilingual GraphRAG System for HSE Document Retrieval in the Oil and Gas Industry,OpenAlex,https://doi.org/10.1109/cymaen69506.2026.11798620
+2026-10-01,A GraphRAG Framework for Grounded Reasoning and Safer Mental Health QA,OpenAlex,https://doi.org/10.1109/icmla69890.2026.00210
+2026-10-01,"A Remote Laboratory Learning Management System with Hardware-in-the-Loop Experimentation, AI Tutoring, and Behavioral Proctoring",OpenAlex,https://doi.org/10.1109/niles71013.2026.11817640
+2026-10-01,AGRAG-LLM Framework for Intelligent Scientific Article Analysis and Question Answering,OpenAlex,https://doi.org/10.1109/cicon71191.2026.11822310
+2026-10-01,An Explainable Hybrid GraphRAG Framework for Diabetes Risk Stratification,OpenAlex,https://doi.org/10.1109/wimob70978.2026.11778003
+2026-10-01,Enterprise Knowledge Graph Architecture,OpenAlex,https://doi.org/10.5281/zenodo.23082030
+2026-10-01,"From Commonplace Books to Personal Knowledge Graphs (PKGs): A Structured Review of LLMs, GraphRAG, and Interdisciplinary Learning",OpenAlex,https://doi.org/10.1109/fair71071.2026.11826127
+2026-10-01,GINKA: An Agentic AI Framework for Verifiable Enterprise Analytics Using Hybrid RAG,OpenAlex,https://doi.org/10.1109/icic71916.2026.11798669
+2026-10-01,GPilot: A Full-Stack GraphRAG Chat System for Grounded Question Answering Over Knowledge Graphs,OpenAlex,https://doi.org/10.1109/gaiss66401.2026.11779610
+2026-10-01,GraphRAG for Intellectual Property Analysis: A Hybrid Knowledge Graph and Semantic Vector Retrieval Approach for Patent Intelligence,OpenAlex,https://doi.org/10.1109/iceca70594.2026.11790270
+2026-10-01,Hop-Decayed Influence: New Vulnerabilities of Structural Auxiliary Indexing in GraphRAG Pipelines with LLM,both,https://arxiv.org/abs/2610.02373
+2026-10-01,Improving Administrative Document Understanding with Optimized GraphRAG via Genetic Algorithms,OpenAlex,https://doi.org/10.1109/atc72023.2026.11835171
+2026-10-01,IndiMix-RAG: A Multi-Hop Retrieval and Reasoning Framework for Low-Resource Indian Code-Mixed Question Answering,OpenAlex,https://doi.org/10.1109/icces70397.2026.11762683
+2026-10-01,Interrogating the Urban Plan: An AI Agent Framework for Spatial Policy and Microclimate Trade-Off Analysis in Bengaluru,OpenAlex,https://doi.org/10.1109/ictc71249.2026.11797298
+2026-10-01,Multi-Agent Graph Retrieval-Augmented Generation for Multi-Hop Question Answering,OpenAlex,https://doi.org/10.1109/icecai72248.2026.11808727
+2026-10-01,"PTIT-CourseQA: A Vietnamese University Course-Material QA Benchmark, Annotations and KG-RAG Evaluation Outputs",OpenAlex,https://doi.org/10.5281/zenodo.23086349
+2026-10-01,Rateless Nested Lattice Codes for Secure Cooperative V2X Broadcast over Fading and Erasure Channels,arXiv,https://arxiv.org/abs/2610.02605
+2026-10-02,COPD GraphRag,OpenAlex,https://doi.org/10.57760/sciencedb.014jk
+2026-10-05,ProcessLLM-R1: A hypergraph retrieval-augmented and reinforcement learning-driven assembly process planning for commercial aircraft,OpenAlex,https://doi.org/10.1016/j.jmsy.2026.09.020
+2026-10-06,BEACON-SP: Ontology-Grounded GraphRAG Framework for Clinical Suicide Risk Assessment,both,https://arxiv.org/abs/2610.09026
+2026-10-06,DEEPGRAG: Augmenting LLMs with knowledge graphs via GraphRAG and Chain-of-Thought for domain-specific QA,OpenAlex,https://doi.org/10.1016/j.datak.2026.102656
+2026-10-06,OBAN k-flow: code and results for exact minimum sound and complete evidence certificates in retrieval-augmented generation,OpenAlex,https://doi.org/10.5281/zenodo.23184683
+2026-10-07,An ontology-guided LightRAG framework for knowledge-graph construction and question answering on precarious rock hazards,OpenAlex,https://doi.org/10.1007/s12145-026-02258-9
+2026-10-07,Architecture of Databases and Knowledge Bases for AI Solutions,OpenAlex,https://doi.org/10.64076/iedc261007.19
+2026-10-07,LoRA based instruction fine tuning of large language models for agronomic triple extraction and GraphRAG knowledge retrieval,OpenAlex,https://doi.org/10.1007/s44163-026-02410-w
+2026-10-07,TopoGraphRAG-Bench: Evaluating Multimodal GraphRAG on Layout-Grounded Evidence Reasoning,both,https://arxiv.org/abs/2610.09360
+2026-10-08,LibraAI: a lightweight conversational AI system for book consultation in e-commerce,OpenAlex,https://doi.org/10.1007/s10660-026-10203-7
+2026-10-09,A GraphRAG-Enhanced Multi-Agent Framework for Blast Design in Drill-and-Blast Tunnels,OpenAlex,https://doi.org/10.3390/app162010013
+2026-10-09,An empirical study of knowledge modelling for healthcare chatbots: From RAG to GraphRAG,OpenAlex,https://doi.org/10.1016/j.smhl.2026.100726
+2026-10-09,CliQ-RRG: Clinical-Knowledge Guided Disease-aware Visual-Textual Alignment for QA-Style Radiology Report Generation,arXiv,https://arxiv.org/abs/2610.13059
+2026-10-09,"Data and analysis release for ""A Controlled Comparison of Retrieval-Augmented Generation Systems Under Production Constraints""",OpenAlex,https://doi.org/10.5281/zenodo.23258858
+2026-10-09,GraphRAG for Industrial Technical Documentation: A Controlled Evaluation and Component Ablation on Laser Manufacturing Manuals,OpenAlex,https://doi.org/10.25447/sit.33960454
+2026-10-09,"Locate, Judge, Read: Role-Specialized Tool Agents over a Knowledge-Point Index for Open-Domain Multimodal Document QA",arXiv,https://arxiv.org/abs/2610.13128
+2026-10-09,PRIME: Pre-Retrieval Index Modeling Enhancement for Structured Document Retrieval-Real,arXiv,https://arxiv.org/abs/2610.13296
+2026-10-10,Automated safety interpretation of crack-aperture for concrete dams using mutation-aware visual-sensor fusion and knowledge-augmented reasoning,OpenAlex,https://doi.org/10.1016/j.autcon.2026.107291
+2026-10-10,"Hybrid Vector–Graph Retrieval-Augmented Generation for Enterprise Resource Planning: Contextual Grounding, Referential Integrity, and Hallucination Mitigation",OpenAlex,https://doi.org/10.36948/ijfmr.2026.v08i05.89416
+2026-10-10,Ontology-guided neuro-symbolic GraphRAG for grounded query answering,OpenAlex,https://doi.org/10.1007/s00521-026-12495-0
+2026-10-11,BeamRAG: Query-Guided Heuristic Beam Search with Macro-Gating on Knowledge Graphs,OpenAlex,https://doi.org/10.5281/zenodo.23294592
+2026-10-11,"Typed Evidence Fusion for Cross-Modal Enterprise Question Answering: Preserving Provenance, Currency and Cardinality Across Retrieval Modalities",OpenAlex,https://doi.org/10.36948/ijfmr.2026.v08i05.89475
+2026-10-12,A Hybrid Agentic RAG Architecture with Knowledge Graphs and Text-to-SQL for Automating Citizen Services in a Public Scientific Institution,OpenAlex,https://doi.org/10.20944/preprints202610.1074.v1
+2026-10-12,High-Information-Density Knowledge Graph Retrieval Augmentation for Large Language Models,OpenAlex,https://doi.org/10.3390/electronics15204671
+2026-10-12,Where Structure Helps: RDF vs. Property Graphs for Legal GraphRAG Retrieval,OpenAlex,https://openalex.org/W7239618725
+2026-10-13,"Neural Approaches to Educational Knowledge Graph Construction, Completion, and Reasoning",OpenAlex,https://openalex.org/W7222376170
+2026-10-13,"Retrieval-Augmented Generation (RAG) Architectures: GraphRAG, Hybrid Reranking, and Context Drift Mitigation",OpenAlex,https://doi.org/10.5281/zenodo.23338939
+2026-10-13,Theoretical and Computational Advances in Birkhoff Pseudospectral Transcription for Aerospace Optimal Control,arXiv,https://arxiv.org/abs/2610.17842
+2026-10-14,GraphRAG-LTM: A Layered Threat Modeling Framework for Attacks on Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.48550/arxiv.2610.19549
+2026-10-14,MMKG-R1: Constructing Multimodal Knowledge Graphs via Reinforcement Learning,OpenAlex,https://doi.org/10.48550/arxiv.2610.19341
+2026-10-15,Orb GraphRAG pipeline study: raw results and model-call cache (September-October 2026),OpenAlex,https://doi.org/10.5281/zenodo.23382963
+2026-10-15,SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models,both,https://arxiv.org/abs/2610.22588
+2026-10-16,"An Interactive GraphRAG Workspace for Reifying, Auditing, and Steering Conversational AI Memories",OpenAlex,https://doi.org/10.48550/arxiv.2610.23559
+2026-10-16,Enterprise Agentic AI Reference Architecture,OpenAlex,https://doi.org/10.5281/zenodo.23419931
+2026-10-16,Exploring Romanian Misinformation with GraphRAG: Community-Level Narratives of COVID-19,OpenAlex,https://doi.org/10.3390/ai7100429
+2026-10-16,"Hyper-Synaptic Architecture (HSA v3.0): Dual-Space Embeddings, Tiered Context Resolution, and Truth-Maintenance Propagation over Knowledge Hypergraphs",OpenAlex,https://doi.org/10.5281/zenodo.23406755
+2026-10-19,Beyond Vector Search: Comparing Classical RAG with Hybrid GraphRAG for Climate Science Q&A,OpenAlex,https://doi.org/10.5753/eniac.2026.31520
+2026-10-19,E-Layout: Layout-Stage Logic Restructuring via RL-Optimized Equality-Saturated Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.48550/arxiv.2610.26432
+2026-10-19,Evaluating Spiking MoveNet Deployability for Near-Future Onboard Spiking Satellite Pose Estimation,arXiv,https://arxiv.org/abs/2610.33061
+2026-10-19,Ontology-Enriched GraphRAG: A Case Study in Portuguese Geoscience Question Answering,OpenAlex,https://doi.org/10.5753/kdmile.2026.31150
+2026-10-20,A Multimodal Engineering GraphRAG Framework for Post-Wind-Event Building Assessment and Recovery Inference,OpenAlex,https://doi.org/10.48550/arxiv.2610.28216
+2026-10-20,CarMa-Bot: GraphRAG indexes and evaluation results for the Weber-Gesamtausgabe letters,OpenAlex,https://doi.org/10.5281/zenodo.23355024
+2026-10-20,"The Enterprise RAG Stack: A Survey of Retrieval Infrastructure, GraphRAG, and Production Deployment",OpenAlex,https://doi.org/10.6084/m9.figshare.34716336
+2026-10-21,Where AI Vulnerability Discovery Harnesses Go Quiet: Structural False Negatives and Hidden Vulnerabilities,arXiv,https://arxiv.org/abs/2610.29379
+2026-10-22,Federated Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.48550/arxiv.2610.30728
+2026-10-22,"Graph as Data, Graph as Organizer: An Evidence-Traceable Configuration Framework for GraphRAG — Study Package",OpenAlex,https://doi.org/10.5281/zenodo.23560099
+2026-10-23,GEMS-RAG: Graph-grounded Engineering Multimodal Standards Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.48550/arxiv.2610.33277
+2026-10-23,RALLM-STAR: Spatial–Temporal Aligned Retrieval-Augmented LLM for zero-shot next POI recommendation,OpenAlex,https://doi.org/10.1016/j.knosys.2026.117234
+2026-10-24,Intent-aware causal graph retrieval-augmented generation for knowledge-grounded fault diagnosis: A special-purpose vehicle case study,OpenAlex,https://doi.org/10.1016/j.neucom.2026.135456
+2026-10-24,Multimodal knowledge graph-based retrieval-augmented generation for multimodal sequential recommendation,OpenAlex,https://doi.org/10.1007/s12293-026-00534-1
+2026-10-24,Schema-Free Text-to-SQL: Learning Enterprise Database Structure from Query Logs,arXiv,https://arxiv.org/abs/2610.33946
+2026-10-24,ernestoariasdiaz/phantom-convergence: v1.15.0,OpenAlex,https://doi.org/10.5281/zenodo.23622367
+2026-10-25,GraphRAG Retrieval of Regulatory Knowledge: An Empirical Evaluation for Ecuadorian Tax Legislation Query Answering,OpenAlex,https://doi.org/10.3390/app162110570
+2026-10-25,Towards Ontology-Guided and Traceable GraphRAG for Legal Knowledge in Industrial Maintenance,OpenAlex,https://openalex.org/W7221296560
+2026-10-26,A GraphRAG System for Reliable Question Answering on Forestry-Related Topics,OpenAlex,https://doi.org/10.5281/zenodo.23660313
+2026-10-26,Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents,both,https://arxiv.org/abs/2610.34673
+2026-10-26,Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA,both,https://arxiv.org/abs/2610.35542
+2026-10-26,Read the Route: Attention-Steered Hypergraph Retrieval for Multi-hop RAG,both,https://arxiv.org/abs/2610.35412
+2026-10-26,TenderMatch for Evidence Grounded Tender Recommendation with Fixed and Adaptive GraphRAG,OpenAlex,https://doi.org/10.5281/zenodo.23655743
+2026-10-26,UniGFM-RAG: Unify Graph Foundation Models and Large Language Models for End-to-End Retrieval and Reasoning,arXiv,https://arxiv.org/abs/2610.34866
+2026-10-27,Beyond Similarity Search: Knowledge Graph Metadata Enrichment for Enterprise Retrieval-Augmented Generation,both,https://arxiv.org/abs/2610.37728
+2026-10-27,GraphRAGProv: GraphRAG Meets How-Provenance,both,https://arxiv.org/abs/2610.37237
+2026-10-27,SpectRAG: Weighted Chunk Graphs for Token-Budgeted Context Selection in Multi-Hop Retrieval-Augmented Generation,both,https://arxiv.org/abs/2610.36991
+2026-10-27,TACO-Graph: Automated Construction of Text-Atributed Graphs,arXiv,https://arxiv.org/abs/2610.36650
+2026-10-28,Lightweight Multi-Agent Verification Framework for Trustworthy RAG to Reduce LLM Hallucinations,OpenAlex,https://doi.org/10.5281/zenodo.23735785
+2026-10-28,"Prototype and reproduction package for ""Organizing Contestable Evidence in AI-Mediated Archives: A Provenance-Aware GraphRAG Framework for Knowledge Organization""",OpenAlex,https://doi.org/10.5281/zenodo.23723520
+2026-10-28,TLD-HyperRAG: adaptive retrieval and faithful generation via theme-logic-detail hypergraphs,OpenAlex,https://doi.org/10.1007/s44443-026-01366-2
+2026-10-29,Authority-Aware GraphRAG for Explainable Tax-Risk Evidence Retrieval: A Controlled Evaluation of Typed Legal Graph Expansion,OpenAlex,https://doi.org/10.54097/ex1zaj80
+2026-10-29,BeamRAG v2: Alias-Aware Adaptive Beam Traversal with Thresholded Hub Regularization for Multi-Hop GraphRAG,OpenAlex,https://doi.org/10.5281/zenodo.23563492
+2026-10-29,Beyond LLM Wrappers: Context Engineering and the Three-Engine Architecture for Reliable Financial AI,arXiv,https://arxiv.org/abs/2610.39230
+2026-10-29,FieldGuideRAG: Image-Grounded GraphRAG for Fine-Grained Recognition with Vision-Language Models,OpenAlex,https://doi.org/10.48550/arxiv.2610.40971
+2026-10-30,CoT-GraphPoison: A Novel Poisoning Attack Targeting Chain-of-Reasoning in GraphRAG,OpenAlex,https://doi.org/10.1007/978-3-032-42939-1_5
+2026-10-30,"CobbleAI: course-grounded adaptive learning with local LLM inference, retrieval-augmented generation and automatically constructed knowledge graphs",OpenAlex,https://doi.org/10.20935/acadai8607
+2026-10-30,Large Language Model-Driven Knowledge Graph Construction for Photoresist Materials,OpenAlex,https://doi.org/10.1021/acs.jcim.6c02548
+2026-10-31,A Comprehensive Review on Synapse: A GraphRAG-Based Context-Aware Research Assistant,OpenAlex,https://doi.org/10.22214/ijraset.2026.85389
+2026-10-31,"Agentic AI Systems: A Review of Multi-Agent Reasoning, Trust, Orchestration, and Autonomous Data Science",OpenAlex,https://doi.org/10.22214/ijraset.2026.85029
+2026-11-01,A Survey of Methods for Integrating Large Language Models and Graph Neural Networks,OpenAlex,https://doi.org/10.19678/j.issn.1000-3428.0260985
+2026-11-01,A locally deployable hazard recognition and remediation question-answering system for enterprise safety production,OpenAlex,https://doi.org/10.1088/2631-8695/aeb50d
+2026-11-01,AgenticCivilRAG: LLM with Construction Engineering Prior Knowledge using Agentic GraphRAG,OpenAlex,https://doi.org/10.1109/isai-nlp71652.2026.11833400
+2026-11-01,Automated data science project knowledge graph construction using a document retrieval augmented generation pipeline,OpenAlex,https://doi.org/10.1016/j.datak.2026.102662
+2026-11-01,EvidSAR: Provenance-Aware Graph Evidence Retrieval for Question Answering over Synthetic Aperture Radar Technical Documents,OpenAlex,https://doi.org/10.1109/ciss72966.2026.11838169
+2026-11-01,Intelligent data query system for material supply chain based on large language model and RAG,OpenAlex,https://doi.org/10.1049/icp.2026.4494
+2026-11-01,Knowledge Graph-Augmented RAG for Multi-Hop Question Answering,OpenAlex,https://doi.org/10.55041/ijsrem68952
+2026-11-01,Olist-QA-T: A Benchmark and Toolkit for Time-Aware Graph-RAG over Enterprise Transactions,OpenAlex,https://doi.org/10.5281/zenodo.23858488
+2026-11-01,OntRAG: Domain-Ontology GraphRAG Framework for MLPS Report Quality Auditing,OpenAlex,https://doi.org/10.3778/j.issn.1673-9418.2605068
+2026-11-01,RETRIEVAL-AUGMENTED GENERATION FOR NEXT-GENERATION BIG DATA ANALYTICS: AI INTEGRATION AND REAL-WORLD APPLICATIONS,OpenAlex,https://doi.org/10.58532/nbennurngbs2b4p2c2
+2026-11-02,Development and evaluation of Retrieval-Augmented Generation (RAG) and GraphRAG for guideline-based clinical decision support in chronic kidney disease,OpenAlex,https://doi.org/10.1136/bmjdh-2026-000041
+2026-11-02,From Multi-Agent Models to Enterprise Intelligent Agents: An AI-Powered Knowledge Compilation and Production Optimisation Platform for Oil and Gas Field Development,OpenAlex,https://doi.org/10.2118/235228-ms
+2026-11-02,Intelligent Multi-Agent Research Paper Analysis and Automated Literature Survey Generation Using Large Language Models and Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.56726/irjmets104227
+2026-11-02,"Supplementary Materials for ""When GraphRAG Pays Off: A Systematic Mapping Study of Effectiveness, Costs, and Applicability""",OpenAlex,https://doi.org/10.5281/zenodo.23411348
+2026-11-03,Enabling large language models for automated compliance checking of BIM models in architectural engineering through semantic modelling and linking,OpenAlex,https://doi.org/10.1108/ecam-09-2025-1438
+2026-11-03,Toward a Compositional Knowledge Architecture for a Shared Organizational Cortex,arXiv,https://arxiv.org/abs/2611.05753
+2026-11-04,NED-GraphRAG for Evidence-Constrained Traditional Dress Design: Integrating User Needs with Cultural Knowledge Graphs,OpenAlex,https://doi.org/10.21203/rs.3.rs-11014752/v1
+2026-11-05,Beyond Flat Vector Retrieval: Mitigating the Dual Collapse and In-Context Prompt Poisoning of RAG via Structured Valid-Time Cognitive Architectures,OpenAlex,https://doi.org/10.5281/zenodo.23978208
+2026-11-05,Reliable enterprise LLM systems for high-stakes domains: A supervised deterministic retrieval framework with knowledge graphs,OpenAlex,https://openalex.org/W7239465279
+2026-11-06,Differentially Private GraphRAG: Protecting Relation Connectivity and Semantics,OpenAlex,https://doi.org/10.48550/arxiv.2611.09658
+2026-11-06,GraphCraft: Skill-Centric Curation of Evolving GraphRAG Pipelines,OpenAlex,https://doi.org/10.1145/3799682.3840242
+2026-11-06,GraphMemShield: Auditing Cross-Session Leakage in Graph Memories,OpenAlex,https://doi.org/10.1145/3799682.3840995
+2026-11-06,HierCache-RAG: Fast Retrieval-Level Caching for GraphRAG,OpenAlex,https://doi.org/10.5281/zenodo.21839987
+2026-11-06,Less Is More: Knowledge Graph Construction and Schema-Guided Canonicalization with LLMs,OpenAlex,https://doi.org/10.1145/3799682.3839949
+2026-11-06,TermPivot: A Framework-Adaptable Cross-Lingual Fact-Pairing Method for Domain-Specific Knowledge QA,OpenAlex,https://doi.org/10.1007/978-981-92-7738-4_22
+2026-11-06,The Small-Model Graph-RAG Gap Is a Faithfulness Gap,OpenAlex,https://doi.org/10.1145/3799682.3839910
+2026-11-06,Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic Approach for Agentic Reasoning,arXiv,https://arxiv.org/abs/2611.09414
+2026-11-07,"Lightfoot: Graph Retrieval-Augmented Generation with Exact, Model-Free Document Deletion",both,https://arxiv.org/abs/2611.11010
+2026-11-07,MMGraph-Agent: Agentic Multimodal RAG via Cache-Inspired Multimodal Knowledge HyperGraphs,both,https://arxiv.org/abs/2611.10657
+2026-11-07,Mitigating Hallucinations in Large Language Models Using Retrieval-Augmented Generation and Knowledge Graphs: A Review,OpenAlex,https://doi.org/10.5281/zenodo.24037456
+2026-11-08,The AI Auditability Dilemma: A Comparative Analysis of Retrieval-Augmented Generation and Fine-Tuning Large Language Models in Credit Risk Management,OpenAlex,https://doi.org/10.5281/zenodo.24053429
+2026-11-09,Towards Ontology-Driven Multi-Hop Benchmark for Corporate GraphRAG Systems,OpenAlex,https://doi.org/10.83095/ceurws_04321_003
+2026-11-10,"ICSIMI: A Class of On-Premises Intelligent Corporate Systems for Integration Management of Information — Extensible Architecture, Formal Model, and Validation Program",OpenAlex,https://doi.org/10.5281/zenodo.24297367
+2026-11-11,AutoOntic: Automatic Ontology Induction from Text for Knowledge Graph Construction,both,https://arxiv.org/abs/2611.15467
+2026-11-11,Hybrid Retrieval for Retrieval-Augmented Generation using Vector and Graph Databases,OpenAlex,https://doi.org/10.5281/zenodo.24130055
+2026-11-12,Architecting Advanced Generative AI for Cloud-Native Enterprise In-telligence with Autonomous Workflow Optimization Frameworks,OpenAlex,https://openalex.org/W7225994580
+2026-11-12,"Graph retrieval-augmented generation for legal academic viewpoint question answering: knowledge-graph retrieval, evaluation, and hallucination analysis",OpenAlex,https://doi.org/10.3389/frai.2026.1922684
+2026-11-12,GraphRAG-Based Generation of Mathematics Assessments Using Prerequisite Knowledge Graphs,OpenAlex,https://doi.org/10.3390/app162211202
+2026-11-13,Cell Info Repository: battery-cell specifications as linked data (EMMO / JSON-LD) with a GraphRAG workflow,OpenAlex,https://doi.org/10.5281/zenodo.24199195
+2026-11-13,GraphRAG-SWE: Adaptive Code-Graph Retrieval for Local SWE Agents,OpenAlex,https://doi.org/10.34740/kaggle/w/115487
+2026-11-13,STAR-RAG: Structure-Aware Graph Retrieval for Retrieval-Augmented Generation on Knowledge Graphs,OpenAlex,https://doi.org/10.3390/electronics15225289
+2026-11-14,An explainable GraphRAG framework for hallucination resistant in air quality intelligence and decision support,OpenAlex,https://doi.org/10.1016/j.ins.2026.124430
+2026-11-14,GraphRAG for the Chilean dictatorship: A knowledge graph approach to human rights archives,OpenAlex,https://doi.org/10.1177/20539517261490265
+2026-11-16,"A Conversation-Led, Agent-Orchestrated Architecture with Persistent and Temporal Memory for Mental-Health Assessment Support",OpenAlex,https://doi.org/10.5281/zenodo.24286129
+2026-11-17,A study on a topology-enhanced LightRAG model for intelligent retrieval of blowout risk,OpenAlex,https://doi.org/10.1016/j.ress.2026.113827
+2026-11-17,An explainable and compliance-driven agentic RAG framework for enterprise information classification,OpenAlex,https://doi.org/10.1016/j.jjimei.2026.100459
+2026-11-18,An AI-driven intelligent process planning method for shipbuilding based on hybrid ontology modeling and GraphRAG,OpenAlex,https://doi.org/10.1117/12.3134169
+2026-11-18,Embodied-State-Driven Agentic GraphRAG for Contextual Interpretation of Ancient Chinese Alchemical Heritage,OpenAlex,https://doi.org/10.21203/rs.3.rs-11615622/v1
+2026-11-18,From Leximappe to LightRAG: Configuring a Thick Machine for Actor-Network Theory and Praxiographic Inquiry,OpenAlex,https://openalex.org/W7250804647
+2026-11-18,KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs,both,https://arxiv.org/abs/2611.24294
+2026-11-18,LSP-RAG: Latent Scoring Perspectives for Knowledge Graph Retrieval-Augmented Generation,OpenAlex,https://doi.org/10.48550/arxiv.2611.25229
+2026-11-18,STG-GraphRAG: from Fully Automated Construction of Long-term Flood Spatio-Temporal Knowledge Graphs to Geography’s First and Third Law-Constrained GraphRAG for Closed-loop Decision Support,OpenAlex,https://doi.org/10.21203/rs.3.rs-11547141/v1
+2026-11-18,Semantic Topology Graph-Based Integrity and Maturity Evaluation of Power Engineering Documents with Large Language Models,OpenAlex,https://doi.org/10.3390/pr14223714
+2026-11-19,A data-driven framework for identifying innovation pathways in rice abiotic stress research,OpenAlex,https://doi.org/10.1038/s41598-026-79648-y
+2026-11-19,Query perturbation robustness in GraphRAG: Analysis and mitigation through entity reranking,OpenAlex,https://doi.org/10.1016/j.ipm.2026.105298
+2026-11-19,Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding,arXiv,https://arxiv.org/abs/2611.25436
+2026-11-20,Auditable Financial Knowledge Graphs: Schema-Driven Construction and Intrinsic Quality Evaluation,both,https://arxiv.org/abs/2611.27835
+2026-11-20,GRACE: Controlled Evidence Interventions for Diagnosing and Improving Knowledge Integration in GraphRAG,both,https://arxiv.org/abs/2611.27350
+2026-11-20,Poisoning Attacks and Collaborative Defense Framework for LightRAG-Based Construction Regulation Knowledge,both,https://arxiv.org/abs/2611.27460
+2026-11-21,SupportChain: Trace-Calibrated Aggregation of Quote-Grounded Reasoning Chains for Multi-Hop RAG with Small Readers,both,https://arxiv.org/abs/2611.28519
+2026-11-22,Genesis-v8 Native BICA: A Brain-Isomorphic Ultra-Sparse 1.58-Bit Cognitive Architecture for High-Throughput CPU Inference and TPU/B200 Scaling,OpenAlex,https://doi.org/10.5281/zenodo.24447311
+2026-11-22,"Rateless Lattices: Constructions, Coding Theorems, and Capacity",arXiv,https://arxiv.org/abs/2611.29169
+2026-11-22,"Silent Configuration Drift in GraphRAG: code, logged runs and analysis data",OpenAlex,https://doi.org/10.5281/zenodo.24436066
+2026-11-23,Dual-Channel GraphRAG with Structured Self-evaluated Chain-of-Thought Reasoning,OpenAlex,https://doi.org/10.1007/978-981-92-8230-2_22
+2026-11-23,"Poisoned knowledge pipelines: A structured survey of data poisoning, vector database attacks, and RAG security in generative AI",OpenAlex,https://doi.org/10.1016/j.iswa.2026.200754
+2026-11-23,Structure-Exploiting Hierarchical Retrieval for Long Narrative Documents: A Precision-Oriented Alternative to Learned Abstraction Trees,arXiv,https://arxiv.org/abs/2611.29966
+2026-11-24,Light GNN Subgraph Routing for Multi-Hop GraphRAG : A Pre-Registered Study,OpenAlex,https://doi.org/10.5281/zenodo.24489117
+2026-11-24,LightRAG-Poisoning-Attacks-and-Collaborative-Defense,OpenAlex,https://doi.org/10.13140/rg.2.2.21350.79685
+2026-11-24,SPARQL-Planned Single-Hop Traversal over a Live Knowledge Graph for Multi-Hop Question Answering,arXiv,https://arxiv.org/abs/2611.31771
+2026-11-25,Capturing Design Intent Before The Code,both,https://arxiv.org/abs/2611.35056
+2026-11-25,GraphRAG-CBE: A Knowledge-Graph Framework for Activity Recommendation to At-Risk Students,OpenAlex,https://doi.org/10.5281/zenodo.24504514
+2026-11-25,LLM-Assisted Cyber Threat Detection: Challenges and Practical Approaches,OpenAlex,https://doi.org/10.4018/979-8-2600-3985-4.ch004
+2026-11-26,Dynamic K-Hop Subgraph Retrieval for GraphRAG via Joint Coverage and Confidence Evaluation,OpenAlex,https://doi.org/10.1007/978-981-92-8125-1_31
+2026-11-26,Knowledge compression and knowledge graph-based retrieval-augmented generation for large language models in dairy cow precision feeding,OpenAlex,https://doi.org/10.21203/rs.3.rs-11663290/v1
+2026-11-26,MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports and Its Protocol-Sensitive Evaluation,both,https://arxiv.org/abs/2611.35619
+2026-11-26,"Multimodal GraphRAG for Multi-Hop Educational Question Answering: Methods, Explainability, and Evaluation",OpenAlex,https://doi.org/10.5281/zenodo.24559465
+2026-11-26,SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs,both,https://arxiv.org/abs/2611.35414
+2026-11-27,From triples to treatments: A comprehensive survey and taxonomy of knowledge graph retrieval-augmented generation in medicine,OpenAlex,https://doi.org/10.1016/j.inffus.2026.105017
+2026-11-27,Knowledge graph-guided personalized interaction recommendation in intelligent cockpits based on large language models,OpenAlex,https://doi.org/10.1038/s41598-026-81787-1
+2026-11-27,MULTI-HOP RETRIEVAL WITH CITATION-AWARE GRAPHRAG IN TURKISH LEGISLATION,OpenAlex,https://openalex.org/W7241874877
+2026-11-28,Bloom-Inspired Knowledge Organization and GraphRAG for Roadheader Documentation Retrieval,OpenAlex,https://doi.org/10.5281/zenodo.24614761
+2026-11-28,Optimizing the Coverage Depth in Coding Schemes for DNA Data Storage,arXiv,https://arxiv.org/abs/2611.38816
+2026-11-29,GraphRAG-Based Indian Legal Question Answering System,OpenAlex,https://doi.org/10.5281/zenodo.24652662
+2026-11-30,Conversation-as-Data RAG: Comparing Graph-Based Retrieval Architectures for Cross-Meeting Question Answering,both,https://arxiv.org/abs/2611.41208
+2026-11-30,From Knowledge Graphs to Robot Actions: GraphRAG-Based Task Planning for Robotic Inspection,OpenAlex,https://doi.org/10.52825/ocp.v12i.3697
+2026-11-30,GAMA: A Graph-Augmented Multimodal Agent Architecture for Multi-Hop Reasoning and Contextual Continuity,OpenAlex,https://doi.org/10.3837/tiis.2026.11.006
+2026-11-30,"MOVIQ: recomendación cinematográfica contextual con ontologías, GraphRAG y LLM (código, ontologías y resultados de evaluación)",OpenAlex,https://doi.org/10.5281/zenodo.24688641
+2026-11-30,"Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",arXiv,https://arxiv.org/abs/2611.41223
+2026-12-01,Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining,arXiv,https://arxiv.org/abs/2612.02053
+2026-12-01,COMPARATIVE EVALUATION OF GRAPH RETRIEVAL-AUGMENTED GENERATION (GRAPHRAG) AND CONVENTIONAL RAG FOR EVIDENCE SYNTHESIS,OpenAlex,https://doi.org/10.1016/j.jval.2026.09.2338
+2026-12-01,Fed-MISG: Framework for Federated Multimodal Information Summarization Generation,OpenAlex,https://doi.org/10.3778/j.issn.1673-9418.2605114
+2026-12-01,Graph Retrieval-Augmented Generation in Medicine: A Survey,OpenAlex,https://doi.org/10.1016/j.inffus.2026.105092
+2026-12-01,Knowledge graph-enhanced large language models for the building energy and environment domain,OpenAlex,https://doi.org/10.1016/j.adapen.2026.100328
+2026-12-01,MLGH-RAG: Multimodal Local–Global Hypergraph Retrieval-Augmented Large Language Models for Explainable Recommendation,OpenAlex,https://doi.org/10.1016/j.eswa.2026.135627
+2026-12-01,MicroLens: A hybrid graph retrieval-augmented generation framework for intelligent microbial decision support in environmental biotechnology,OpenAlex,https://doi.org/10.1016/j.ins.2026.124597
+2026-12-01,PGER: Agent-Level Evidence Recall Without the Agent,OpenAlex,https://doi.org/10.5281/zenodo.24738722
+2026-12-01,Retrieval as Evidence-Conditioned Decisions: llavRAG with Cascaded llav Decision Models,OpenAlex,https://doi.org/10.5281/zenodo.24685115
+2026-12-01,TAVMem: Dual-Granularity Temporally-Anchored Version-Chained Memory for Long-Horizon Agents,OpenAlex,https://doi.org/10.5281/zenodo.25314255
+2026-12-01,"When GraphRAG Pays Off: A Systematic Mapping Study of Effectiveness, Costs, and Applicability",OpenAlex,https://doi.org/10.54254/2755-2721/2026.39738
+2026-12-01,fresh-2: question and gold-passage lists and per-question rankings (llavRAG v0.3.1),OpenAlex,https://doi.org/10.5281/zenodo.24687038
+2026-12-02,Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation,both,https://arxiv.org/abs/2612.03416
+2026-12-02,"Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",arXiv,https://arxiv.org/abs/2612.03395
+2026-12-03,An Evidence-Verified Agentic GraphRAG Framework for Multi-Hop Question Answering over Domain Documents,OpenAlex,https://doi.org/10.32628/cseit2612637
+2026-12-03,An autonomous optical design agent via guided experience distillation,OpenAlex,https://doi.org/10.1117/12.3134771
+2026-12-03,"Ontology-RAG Reproducibility Artifact (v1.3.0): Zero-LLM Subject-Document Ontologies, Production VirtualSet Traversal, Causal GCP-for-RAG Ablation, and 100K pgvector Benchmarks",OpenAlex,https://doi.org/10.5281/zenodo.24768576
+2026-12-03,Python NetworkX を用いた数理処理・RAG ソフトウェアにおける サイレント数値バグの発見と POSIX awk・手計算検算による厳密解明 IEEE 754 浮動小数点丸め・ビリアル O(m−1/3) 凝縮・GraphRAG/HippoRAG 少数派消去から Aitchison CLR + 0 次元パーシステントホモロジー(Kruskal 厳密 MST)救出まで,OpenAlex,https://doi.org/10.5281/zenodo.24788827
+2026-12-03,SinoArchRAG: A GraphRAG-Enhanced Question-Answering System for Chinese Ancient Architecture,OpenAlex,https://doi.org/10.1007/978-981-92-8487-0_47
+2026-12-04,Ontology-guided knowledge graph construction and Graph-CoT inference for Earth-Mars analogical research,OpenAlex,https://doi.org/10.1080/20964471.2026.2750007
+2026-12-04,Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails,arXiv,https://arxiv.org/abs/2612.11826
+2026-12-05,"Auditing Silent Numerical Corruption in Network Centrality, PageRank, and Knowledge Graph Retrieval: A Seven-Tier Cross-Benchmark Investigation of IEEE 754 Rounding, ULP Swamping, and Premature Truncation in Python NetworkX 3.7 versus Exact BigInt, Neumaier Compensation, and Aitchison-CLR 0D Persistent Homology (AWK-NetAudit)",OpenAlex,https://doi.org/10.5281/zenodo.24867956
+2026-12-05,LongShot: Query-Aware Embedding Spaces for Long-Tailed Image Search in Multimodal Retrieval-Augmented Generation,both,https://arxiv.org/abs/2612.08469
+2026-12-05,Orchestration Is Still All You Need: Selective Knowledge-Graph Traversal with Decision Models Can Outperform Agentic RAG in Financial QA at a Third of the Tokens,OpenAlex,https://doi.org/10.5281/zenodo.24852704
+2026-12-05,Silent Configuration Drift in GraphRAG: A Fail-Open Prompt Fallback Disables Output-Policy Controls Without Warning,OpenAlex,https://doi.org/10.3390/electronics15235726
+2026-12-05,ネットワーク中心性・PageRank・知識グラフ検索における IEEE 754 浮動小数点丸めと早期切断の無警告数値崩壊監査: 十進厳密 BigInt・Neumaier 補償・Aitchison-CLR 位相的データ解析による Python NetworkX 3.7 と AWK-NetAudit の全7階層横断比較研究,OpenAlex,https://doi.org/10.5281/zenodo.24867718
+2026-12-07,Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support,both,https://arxiv.org/abs/2612.11526
+2026-12-07,MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering,both,https://arxiv.org/abs/2612.10481
+2026-12-08,Explainable GraphRAG-Based Cyber Threat Detection using Knowledge Graph & Large Language Model,OpenAlex,https://doi.org/10.5281/zenodo.24972344
+2026-12-08,"Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",arXiv,https://arxiv.org/abs/2612.13449
+2026-12-09,Agentic Schema Linking with Graph-RAG: A Cost- Efficient Approach to Text-to-SQL,OpenAlex,https://doi.org/10.21203/rs.3.rs-11888405/v1
+2026-12-09,Automatic multi-hop question generation based on GraphRAG,OpenAlex,https://doi.org/10.1007/s00521-026-12736-2
+2026-12-09,BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection,both,https://arxiv.org/abs/2612.14246
+2026-12-09,CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval,both,https://arxiv.org/abs/2612.14996
+2026-12-09,HippoRAG-Edu: dual-timescale multimodal memory graphs for evidence-grounded and calibrated intelligent tutoring,OpenAlex,https://doi.org/10.1007/s44443-026-01576-8
+2026-12-09,Retrieval-Augmented Generation for Indian Employment: A Theoretical Framework,OpenAlex,https://doi.org/10.5281/zenodo.24996666
+2026-12-10,A physics-informed KG-RAG framework for continual chiller fault diagnosis: From zero-shot unseen-fault diagnosis to graph-guided assimilation,OpenAlex,https://doi.org/10.1016/j.enbuild.2026.118675
+2026-12-10,Catching Inconsistencies in Vector Similarity Retrieval,OpenAlex,https://doi.org/10.1145/3856321
+2026-12-10,DynaGraph: Holistic Optimization for Latency-Critical GraphRAG Serving via Bidirectional Feedback,OpenAlex,https://doi.org/10.1145/3856329
+2026-12-10,From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG,arXiv,https://arxiv.org/abs/2612.16401
+2026-12-10,"Risk-Constrained Agentic AI in Security Operations Centers: Synthesis of Grounding, GraphRAG, and Multi-Agent Coordination",OpenAlex,https://doi.org/10.5281/zenodo.25040293
+2026-12-10,Strict scorer patch for the GraphRAG-Bench generation evaluator,OpenAlex,https://doi.org/10.5281/zenodo.25048785
+2026-12-12,TeamMemBench v2: Measuring the Multiplayer Penalty in Real Agent Memory Systems,OpenAlex,https://doi.org/10.5281/zenodo.25118319
+2026-12-13,"From Text-Mediated Retrieval to Geometric Coordinate Indexing: 30-Byte Hippocampal Anchors, Non-Repetitive Learning, and Verifiable Memory Control",OpenAlex,https://doi.org/10.5281/zenodo.25139876
+2026-12-13,GraphRAG-assisted constraint-aware process planning for STEP-NC Auto-CAM cloud service,OpenAlex,https://doi.org/10.1016/j.rcim.2026.103491
+2026-12-13,"Policy-Compiled Hybrid GraphRAG (PCH-GraphRAG): Deterministic Ontology Compilation, Pre-Scoring Row-Level Security, and Governed Multi-Hop Traversal for Multi-Tenant MCP Systems",OpenAlex,https://doi.org/10.5281/zenodo.25164780
+2026-12-13,Policy-Gated Verifiable Inference for GraphRAG,both,https://arxiv.org/abs/2612.20492
+2026-12-14,Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets,both,https://arxiv.org/abs/2612.22023
+2026-12-15,GraphWrite-RL: Writable Graph Control with Source-Admissible Reinforcement Learning,arXiv,https://arxiv.org/abs/2612.23703
+2026-12-15,HYPERION: Confidence-Aware Denoising and Retrieval-Augmented Reasoning over LLM-Generated Biomedical Knowledge Graphs,OpenAlex,https://doi.org/10.5281/zenodo.25238170
+2026-12-16,Agent-Driven Optimization for Semantic Query Plans,arXiv,https://arxiv.org/abs/2612.26961
+2026-12-16,Beyond RAG — The Next Generation of Enterprise AI Retrieval,OpenAlex,https://doi.org/10.5281/zenodo.25274032
+2026-12-17,Accessible knowledge retrieval for quality planning: A comparative evaluation of LLM-based mechanisms over a knowledge graph database,OpenAlex,https://doi.org/10.1016/j.jmsy.2026.12.008
+2026-12-17,KGE-DIAG: A Diagnostic Resource for Node Admission and Identity in LLM-Constructed Knowledge Graphs,OpenAlex,https://doi.org/10.5281/zenodo.25247056
+2026-12-18,IDiOM-QA: A Benchmark for Scope-Sensitive Question Answering over Institutional Web Documents,OpenAlex,https://doi.org/10.5281/zenodo.25377723
+2026-12-18,Trustworthy Environmental Regulatory Intelligence: A Critical Review and Temporal GraphRAG Framework,OpenAlex,https://doi.org/10.34218/ijrcait_09_06_002
+2026-12-18,"Trustworthy Hybrid GraphRAG for Project Governance and Risk Analysis: Code, Benchmark, and Experimental Results",OpenAlex,https://doi.org/10.5281/zenodo.25372248
+2026-12-19,"Do continuous-time quantum walks help multi-hop GraphRAG retrieval? A matched, pre-specified comparison with personalised PageRank on HippoRAG 2",OpenAlex,https://doi.org/10.1016/j.ipm.2026.105411
+2026-12-19,PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG,arXiv,https://arxiv.org/abs/2612.31845
+2026-12-19,Trustworthy Hybrid GraphRAG for Project Governance and Risk Analysis: Reproducibility Package,OpenAlex,https://doi.org/10.5281/zenodo.25422358
+2026-12-20,Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework,both,https://arxiv.org/abs/2612.32962
+2026-12-21,Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks,both,https://arxiv.org/abs/2612.35738
+2026-12-21,Comparison of GraphRAG Subgraph Retrieval Strategies for Educational Knowledge Bases,OpenAlex,https://doi.org/10.54254/2755-2721/2027.melb40478
+2026-12-21,Domain-Adaptive Ontology-Guided GraphRAG for Maritime Safety Document Question Answering: A Confidence-Weighted Retrieval Approach,OpenAlex,https://doi.org/10.3390/s26248077
+2026-12-21,HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing,both,https://arxiv.org/abs/2612.34002
+2026-12-21,TL-GraphRAG: Knowledge Infrastructure for Evidence-Centred Legal Information Retrieval in Civil-Law Systems,OpenAlex,https://doi.org/10.21203/rs.3.rs-11319322/v1
+2026-12-22,"Break the Chain, Gain a Margin: A Theory of Multi-Step Reasoning in LLMs",arXiv,https://arxiv.org/abs/2612.36729
+2026-12-22,Enhancing the reliability of maintenance reasoning in distributed industrial O&M knowledge environments: A progressive hypergraph retrieval framework for evidence completeness,OpenAlex,https://doi.org/10.1016/j.ress.2026.114058
+2026-12-22,HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval,arXiv,https://arxiv.org/abs/2612.36907
+2026-12-22,"Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",arXiv,https://arxiv.org/abs/2612.36815
+2026-12-23,Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG,both,https://arxiv.org/abs/2612.39079
+2026-12-23,"Screening log, dataset list and PRISMA 2020 checklist for ""A Systematic Review of Path-Pruning Techniques in GraphRAG Systems""",OpenAlex,https://doi.org/10.5281/zenodo.25582738
+2026-12-24,GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine,OpenAlex,https://doi.org/10.48550/arxiv.2612.40121
+2026-12-24,Initial Survey of Evaluation Methods for Knowledge Graph RAGs,OpenAlex,https://doi.org/10.1002/pra2.70291
+2026-12-24,PRO-MEDGRAPH: GRAPHRAG FOR TIBBE NABAWI WITH FOOD BASED CHEMICAL MAPPING,OpenAlex,https://doi.org/10.13140/rg.2.2.15568.96006
+2026-12-24,ShipDiag: An offline knowledge-graph-augmented retrieval system for evidence-grounded fault diagnosis of ship electrical equipment,OpenAlex,https://doi.org/10.1016/j.softx.2026.103354
+2026-12-25,A Constraint‐Based Hybrid RAG Framework for Vietnamese Real Estate Advisory,OpenAlex,https://doi.org/10.1111/exsy.70539
+2026-12-25,HRSeek: A RAG Chatbot with Hybrid Search and Grounded Recommendations for Enterprise Talent Discovery,OpenAlex,https://doi.org/10.5281/zenodo.25625301
+2026-12-26,Graph-Constrained Multi-Objective Metaheuristic Optimisation for Requirements Conflict Resolutio,OpenAlex,https://doi.org/10.5281/zenodo.25651183
+2026-12-31,"GraphRAG, LightRAG, and Linear RAG: A Reproducible Benchmark for Multi-Hop Question Answering",OpenAlex,https://doi.org/10.64820/aepjeer.32.7.15.122026
+2027-02-02,"Agentic RAG: Building an Accurate, Trustworthy AI Agent for Technical Support in Industrial Computing and Automation",OpenAlex,https://doi.org/10.1007/978-3-032-42261-3_47

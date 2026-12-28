@@ -1,27 +1,33 @@
-"""Makes checkpoints.html from CHECKPOINTS.md, so that the page and the text cannot differ."""
+"""Makes checkpoints.html from checkpoints/ and AGENTS.md, so that the page and the text cannot differ."""
 import re,html,os
-D=os.path.dirname(os.path.abspath(__file__)); T=open(D+'/CHECKPOINTS.md').read()
+D=os.path.dirname(os.path.abspath(__file__)); C=os.path.join(D,'../../checkpoints/'); T=open(C+'README.md').read()
+GROUPS=[("Before we build any graph","about $6 in all",[1,2,3]),("Before the big spend","about $37",[4,5]),("The answer, and what it is worth","about $150, plus $14 for the approved extra",[6,7,8,9]),("Before anyone reads it","no AI cost",[10])]
+NEEDS={1:"You say start",2:"Your 30 minutes",10:"You say yes"}
+top=['Ten checkpoints, cheapest doubts first','**Proposal, not approved. Nothing has started and nothing has been spent.** Five knowledge graph frameworks race against plain search on real, messy business records. Each checkpoint settles one question and ends in go on, change or stop.','**Three checks for about $6 come before we build any graph.** The bar shows the expected cost. Open a line to see the prediction, the test and the pass rule. The locked goal stays as it is.']
 def inl(s):
     s=html.escape(s,quote=False); s=re.sub(r'\[([^\]]+)\]\((http[^)]+)\)',r'<a href="\2">\1</a>',s); s=re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',s)
-    s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s); return re.sub(r'\*(.+?)\*',r'<i>\1</i>',s)
-rows=re.findall(r'^\| (\d+) \| ([^|]+?) \| ?([^|]*?) ?\| ([^|]+?) \|$',T,re.M); assert len(rows)==10,len(rows)
-money=[max(float(x) for x in re.findall(r'\$([\d.]+)',c)) for _,_,_,c in rows]
-sec={int(n):b for n,b in re.findall(r'^## (\d+)\. .+?\n(.*?)(?=^## |^---)',T,re.M|re.S)}
-GROUPS=eval(re.search(r'<!-- groups: (.+?) -->',T).group(1)); NEEDS=eval(re.search(r'<!-- owner: (.+?) -->',T).group(1))
+    s=re.sub(r'`(.+?)`',r'\1',s); s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s); return re.sub(r'\*(.+?)\*',r'<i>\1</i>',s)
+rows=re.findall(r'^\| (\d+) \| \[(.+?)\]\((.+?)\) \| ?([^|]*?) ?\| ([^|]+?) \|$',T,re.M); assert len(rows)==10,len(rows)
+money=[max(float(x) for x in re.findall(r'\$([\d.]+)',r[4])) for r in rows]
+def page(f):
+    P=open(C+f).read(); S=dict(re.findall(r'^## (.+?)\n(.*?)(?=^## |<!--|\Z)',P,re.M|re.S)); o=[(k,S[k].strip()) for k in ('Prediction','Test')]
+    a,b=S['Pass rule'].split('| Outcome |'); o.append(('Pass rule',a.strip())); o+=[(k,v) for k,v in re.findall(r'^\| (Go on|Change|Stop) \| (.+) \|$',b,re.M)]
+    o+=re.findall(r'^- \*\*(.+?):\*\* (.+)$',S['Why now, and what it exposes'],re.M); assert len(o)==8,(f,len(o)); return o
 out=[]
 for title,note,nums in GROUPS:
     out.append(f'<section><h2>{title}<span>{note}</span></h2>')
     for n in nums:
-        _,q,new,cost=rows[n-1]; body=sec[n]; fields=re.findall(r'^\| \*\*(.+?)\*\*(.*?) \| (.+) \|$',body,re.M); assert len(fields)>=8,(n,len(fields))
-        extra=''.join(f'<p>{inl(p)}</p>' for p in re.sub(r'^\|.*$','',body,flags=re.M).split('\n') if p.strip())
+        _,q,f,new,cost=rows[n-1]; fields=page(f); extra=''
         cls={'Go on':'go','Change':'ch','Stop':'st'}
-        dl=''.join(f'<div class="{cls.get(k,"")}"><dt>{k}</dt><dd>{inl(v)}</dd></div>' for k,_,v in fields)
+        dl=''.join(f'<div class="{cls.get(k,"")}"><dt>{k}</dt><dd>{"<br>".join(inl(x) for x in v.split(chr(10)*2))}</dd></div>' for k,v in fields)
         tag=(f'<em class="pat">{NEEDS[n]}</em>' if n in NEEDS else '')+('<em>new check</em>' if new.startswith('Yes') else '')
         out.append(f'<details id="c{n}"><summary><b class="n">{n}</b><span class="q">{inl(q)}{tag}</span><span class="m"><i style="width:{max(1.2,100*money[n-1]/max(money)) if money[n-1] else 0:.1f}%"></i></span><span class="c">{cost}</span></summary><div class="body">{extra}<dl>{dl}</dl></div></details>')
     out.append('</section>')
-top=re.search(r'<!-- page top -->\n(.*?)<!-- end -->',T,re.S).group(1).strip().split('\n\n')
-part=lambda h: re.search(r'^## '+re.escape(h)+r'\n(.*?)(?=^## |^---|\Z)',T,re.M|re.S).group(1).strip()
-tail='## What we need from you\n\n'+part('What we need from the owner').replace('for the owner to decide','for you to decide')+'\n\n## How a checkpoint stays fixed\n\n'+part('How a checkpoint stays fixed')
+need=re.search(r'^## What we need from the owner\n(.*?)(?=^## )',T,re.M|re.S).group(1).strip()
+A=open(D+'/../../AGENTS.md').read(); drift=re.search(r'^## Rules against drift\n\n(.*?)\n\n',A,re.M|re.S).group(1)
+drift='\n'.join(re.sub(r' \(`.+?`\)','',l) for l in drift.split('\n'))
+you=lambda t: t.replace("the owner's","your").replace('Only the owner changes','Only you change').replace('for the owner to decide','for you to decide').replace('once the owner has approved','once you have approved').replace("Only the owner","Only your").replace("Only your's own words","Only your own words")
+tail=you('## What we need from you\n\n'+need+'\n\n## What keeps the goal from drifting\n\n'+drift)
 def block(t):
     r=[]
     for p in t.split('\n\n'):

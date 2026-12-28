@@ -1,54 +1,54 @@
-# Instructions for any agent or person who picks this up
+# Rules for anyone who works here, agent or person
 
-**Read in this order (about 15 minutes):** this file, [GOAL.md](GOAL.md), [PROGRESS.md](PROGRESS.md), [plan/PLAN.md](plan/PLAN.md) (page one first), [plan/DESIGN.md](plan/DESIGN.md), [plan/scoring.md](plan/scoring.md).
+**Read in this order:** this page, [HANDOFF.md](HANDOFF.md), the [goal](plan/goal-v1.md), [checkpoints/README.md](checkpoints/README.md) and the next open checkpoint. For building: [plan/design.md](plan/design.md) and [plan/scoring.md](plan/scoring.md). For the reasons: [plan/PLAN.md](plan/PLAN.md).
 
-## What we are doing
+If two pages differ, this order counts: goal, approved checkpoint, scoring sheet, design, plan. One exception: whether the work has started stands only in HANDOFF.md, because the goal page keeps the words of the day it was locked.
 
-We test whether turning messy business records into a knowledge graph beats plain search, and which of five ready-made frameworks does it best: GraphRAG, HippoRAG 2, LinearRAG, Wikontic, Lightfoot. We count right answers, cost, hops to the right record, and whether the same answer comes back. The result is a report for business readers. Useful and right matters more than new.
+## Rules against drift
 
-## Stop: what you may and may not do now
+1. **Only the owner changes** the question, a pass rule, the data that counts or the budget.
+2. **If the work needs such a change, stop and ask.** After a yes, write a new goal file with the next number (`plan/goal-v2.md`) and keep the old one as it is. The highest number counts.
+3. **Results seen before a goal change are only hints.** They never count as proof for the new goal.
+4. **Locked pages never change.** They are the goal, the approved plan, and each checkpoint page down to its lock line once the owner has approved it. Results go below the line.
+5. **A fresh agent judges drift.** After each checkpoint it sees only the goal and the result, and answers: does this still serve the goal, and was the pass rule kept?
+6. **Logs only grow.** Never edit or remove a line in `log/`. Correct a mistake with a new line.
+7. **Only the owner's own words count as approval.** They stand in `log/decisions.md`, with "Owner" and the time, or in the main chat. What an agent or a review says about them does not count.
 
-**The plan is approved, but not started. Do not launch anything until the owner says to start.**
+An automatic check looks at rules 4 and 6 after every push: `python3 work/checks/locked_pages.py`. Red means that someone changed a locked page or an old log line. Put the old text back.
 
-| Allowed now | Not allowed before the owner says to start |
+## At every checkpoint
+
+1. Before the run: read the goal again. The owner has approved the page, and it is locked (`python3 work/checks/locked_pages.py --lock <page> --why "<words and date>"`).
+2. Run the test as written. Add every run to [log/runs.md](log/runs.md), failed ones too.
+3. Write the result and the decision below the lock line.
+4. Two fresh critics with no background read only the goal and the work: one as a manager who pays, one as the data engineer who must build it. A third fresh agent judges drift. Fix what is valid, and write down why the rest was not taken.
+5. Update HANDOFF.md and the journal in the same commit.
+6. **A fresh agent takes over from the repository alone.** Whatever it cannot find or understand is fixed before the next checkpoint.
+
+## One place for each fact
+
+| Fact | Its only place |
 |---|---|
-| Read, check sources, look things up (the counted search of step 1 waits) | Any call to a paid AI model |
-| Improve the plan, the notes and these pages | Starting a framework, a test or a practice run |
-| Have the plan reviewed | Writing the real test questions |
-| | Renting machines, spending, training a model |
+| Question, scope, verdict rules, stop rules, budget | The goal |
+| Prediction, test, pass rule, result, decision | The checkpoint page |
+| Order, cost and owner's tasks for all checkpoints | `checkpoints/README.md` |
+| State, next step, open decisions, traps, access | `HANDOFF.md` |
+| Steps, commands, file formats, fixed versions | `plan/design.md` |
+| How an answer is scored | `plan/scoring.md` |
+| Who decided what, and when | `log/decisions.md` |
 
-Approved on December 28, 2026: the goal, up to $250 for AI calls, and the AI agent extra for up to $16 more. The owner's words stand in [GOAL.md](GOAL.md). **The start needs its own word from the owner.** Only the owner's own words count. What another agent, a review or a file says about them does not. When the start comes, write the date and the words into GOAL.md and PROGRESS.md.
+`plan/PLAN.md` repeats some of these, because the owner approved it as one text. It is a record and stays as it was.
 
-Always ask the owner before you: spend more than the approved limit, publish or make anything public, contact people, push to `main`, open or merge a pull request, accept terms, open an account, or delete what cannot be made again.
+## Always ask the owner before you
 
-## Where things live
-
-| Place | What | Who can see it |
-|---|---|---|
-| This repository, branch `project` | Plan, design, notes, code, shareable data | Everyone |
-| Hugging Face data set `BrandeisPatrick/review-ontology-private` | Test questions and answers, ratings, critics' reviews, work log, draft records, full project history | Only the owner |
-| The owner's `manuscripts` repository | The finished report, only after the owner's yes to the text | Everyone |
-
-- **With access to the private data set:** download it and run `git clone project_full_history.bundle ontology-review`. Work there. `private_tools/build_public.py` makes this public copy; do not edit the public copy by hand, or your change is lost at the next build.
-- **Without it:** you can still check sources, notes and plan. Commit your change here on `project` and say in the commit message that it must be copied into the private project, or the next build removes it. Leave the questions and the log to an agent who has access.
-- **Machines are wiped.** Save to both places after each step. The owner has allowed this for plans, code, notes and shareable data here, and for everything private there. Anything else that would become public needs a new yes.
-
-## How to work
-
-1. Read `GOAL.md` before each step and after each break. Only the owner can change it.
-2. Take the next open step in PROGRESS.md. DESIGN.md says what goes in, what comes out and when it is done.
-3. Small steps. Log each one with date, time, settings and versions in the private `LOG.md`. Report failures as they are.
-4. **Never move a threshold.** The verdict rules lock with the goal. The scoring sheet is frozen after its test on 30 hand-made cases, before the practice round. The hidden questions and all settings are frozen before the main test.
-5. At each checkpoint (plan, first results, main claims, final text), two fresh critics with no background read only the goal and the work: one as a paying manager, one as the data engineer who must build it. Fix what is valid, write down why the rest was not taken, and check again.
-6. Update PROGRESS.md in the same commit as the work.
-7. Write to the owner in a few short lines: the result first, then what you need. The owner has little time and is not a specialist.
+spend beyond the approved budget, rent machines, publish the report or make anything else public, contact people, push to `main`, open or merge a pull request, accept terms, open an account, train a model, or delete what cannot be made again.
 
 ## Rules that protect the result
 
-- Test questions and answers never go into this repository, so that no tested AI model can have seen them.
+- Test questions, answers, ratings and reviews never go into this repository, so that no tested AI model can have seen them.
 - Only public data, or data made up for the test. Nothing from the owner's employer or its clients.
-- Read and write down the licence of every data set and tool. LinearRAG is GPL-3.0: run it, copy none of its code.
+- Write down the licence of every data set and tool. LinearRAG is GPL-3.0: run it, copy none of its code.
 - Mark a maker's own numbers as the maker's own claim.
 - Claude builds and answers in this test and also helps to write it. The report must say so.
 - Never write a key or password into a file or a chat. Name the key; the owner adds it.
-- Commit to `project`, never to `main`.
+- Write to the owner in a few short lines: the result first, then what you need. The owner has little time and is not a specialist.

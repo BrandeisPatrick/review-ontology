@@ -1,5 +1,5 @@
-"""Cost of the framework study. No model is called. Prices: notes/09 (Dec 27, 2026), US$ per million tokens (word pieces).
-Thousand tokens per text (building) and per question (asking), as (in, out), for a low, middle and high case. Sources: notes/v2/12 and 14.
+"""Cost of the framework study. No model is called. Prices are list prices of Dec 27, 2026, US$ per million tokens (word pieces), from https://platform.claude.com/docs/en/about-claude/pricing and https://api-docs.deepseek.com/quick_start/pricing (off-peak).
+Thousand tokens per text (building) and per question (asking), as (in, out), for a low, middle and high case. Sources: paper/notes/v2/12 and 14.
 Building: GraphRAG 115.5M in + 36.1M out, HippoRAG 2 9.2M + 3.0M, Lightfoot $1.64, all for 11,656 MuSiQue passages (our texts are about twice as long, so all three are doubled in the middle case);
 Wikontic: the makers claim about 1,000 tokens out per text (low case), Samsung measured 2.3 times GraphRAG's total (420M against 181M; high case); the middle case lies between. Asking: Samsung paper 2605.27164, table 2: GraphRAG 11.1k, HippoRAG 2 22.2k, LinearRAG 7.5k, Wikontic 138.6k.
 Wikontic's questions are capped at 90k Claude word pieces (69k of ours), because Haiku costs five times more above 100k. Lightfoot and our own framework are our guess. Tuning touches the search side only, so no extra builds. CLAUDE_TOK: Claude's newer tokenizer makes about 30% more tokens than the one we counted with."""

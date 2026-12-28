@@ -1,0 +1,13 @@
+# Decisions
+
+Who decided what, newest at the end. New York time. Only add, never edit. "Owner" means the owner's own words.
+
+| Date | Who | Decision |
+|---|---|---|
+| 2026-12-27 19:27 | Owner | Plans, code, notes and shareable data are public here. Test questions, ratings, reviews and detailed work logs stay private |
+| 2026-12-27 23:42 to 23:47 | Owner | The question turns from ready-made ontologies to knowledge graph frameworks: five of them, on real data, judged by right answers, cost, hops and consistency. AI agents on graphs may come as an extra. It stays in this project |
+| 2026-12-28 00:40 | Owner | The repository must let any agent take over. Nothing is launched |
+| 2026-12-28 00:51 | Owner | Plan approved, up to $250 for AI calls, plus the AI agent extra for up to $16. "Approve with the extra". Recorded, not started. This is goal version 1 |
+| 2026-12-28 01:00 | Owner | Checkpoints must be real research checkpoints, defined case by case for each paper |
+| 2026-12-28 01:11 | Owner | One shared layout and the drift rules hold for all research repositories |
+| 2026-12-28 01:17 | Agent | Ten checkpoints proposed for this paper. They wait for the owner |

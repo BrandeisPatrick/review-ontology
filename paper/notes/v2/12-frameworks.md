@@ -202,6 +202,8 @@ Where a cell gives makers without a mark, it comes from the paper or the reposit
 
 ## 4. Proposed rules for picking five
 
+*Added December 28: this was a first proposal. The five that count stand in the goal (`plan/goal-v1.md`), with the reasons in section 2 of the plan.*
+
 1. **Builds and answers.** It makes a graph from documents or records and answers from it.
 2. **New or widely used.** First paper on or after June 27, 2025, **or** named in at least 10 of the 584 abstracts from June to December 2026.
 3. **Free to use in business.** Open code with a licence file that allows it, and no required part under a closed licence.

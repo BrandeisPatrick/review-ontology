@@ -1,0 +1,14 @@
+[
+ {
+  "page": "plan/goal-v1.md",
+  "sha256": "eed18b118b5a1170ceafc6e06de8d3002cbefc67cf9147bac04f15380da018ba",
+  "locked_on": "2026-12-28",
+  "why": "Goal approved by the owner, 2026-12-28 00:51: 'Approve with the extra'"
+ },
+ {
+  "page": "plan/PLAN.md",
+  "sha256": "c4453a84f439fd8ce25da9de2429111fb7f0644f2194966151b2c02bf883b3a2",
+  "locked_on": "2026-12-28",
+  "why": "Plan as approved with the goal, 2026-12-28 00:51"
+ }
+]
