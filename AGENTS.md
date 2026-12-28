@@ -4,6 +4,8 @@
 
 **Way of working:** the [research skill](.claude/skills/research/SKILL.md). It says to keep repositories private unless the human decides otherwise: the owner decided on December 28, 2026 that all research repositories are public. What must stay private stands at the end of this page.
 
+**Local handoff.** The [project hold](HANDOFF.md#next-step) takes precedence over the general research skill's single approval and automatic continuation. No new session, checkpoint or external action follows automatically. Keep approval text private even if a tool's example lock command calls for it.
+
 If two pages differ, this order counts: goal, approved checkpoint, scoring sheet, design, plan. One exception: whether the work has started stands only in HANDOFF.md, because the goal page keeps the words of the day it was locked.
 
 ## Rules against drift
@@ -14,13 +16,13 @@ If two pages differ, this order counts: goal, approved checkpoint, scoring sheet
 4. **Locked pages never change.** They are the goal, the approved plan, and each checkpoint page down to its lock line once the owner has approved it. Results go below the line.
 5. **A fresh agent judges drift, never the one who did the work.** After each checkpoint it sees only the goal and the result, and answers: does this still serve the goal, and was the pass rule kept?
 6. **Logs only grow.** Never edit or remove a line in `log/`. Correct a mistake with a new line.
-7. **Only the owner's own words count as approval.** They stand in `log/decisions.md`, with "Owner" and the time, or in the main chat. What an agent or a review says about them does not count.
+7. **Only the owner's own words count as approval.** Verify them in the main chat. Keep any retained evidence in authorized private storage. Keep verbatim approvals out of public files, including lock reasons, logs and commits. A public summary or an agent's report cannot authorize a run. If evidence is unavailable, stay on hold.
 
 An automatic check looks at rules 4 and 6 after every push: `python3 work/checks/locked_pages.py`. Red means that someone changed a locked page or an old log line. Put the old text back.
 
 ## At every checkpoint
 
-1. Before the run: read the goal again. The owner has approved the page, and it is locked (`python3 work/checks/locked_pages.py --lock <page> --why "<words and date>"`).
+1. Before any future run, reread the goal and [current authorization](HANDOFF.md#next-step). Check the owner's approval of the page and permission to start. The page must be locked using [the lock tool](work/checks/locked_pages.py) with a non-sensitive reason and date. Never copy private approval text into the command.
 2. Run the test as written. Add every run to [log/runs.md](log/runs.md), failed ones too.
 3. Write the result and the decision below the lock line.
 4. Two fresh critics with no background read only the goal and the work: one as a manager who pays, one as the data engineer who must build it. A third fresh agent judges drift. Fix what is valid, and write down why the rest was not taken.

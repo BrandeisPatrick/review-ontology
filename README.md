@@ -1,43 +1,20 @@
-# Which knowledge graph framework is worth it for messy business data?
+# Are knowledge graphs worth the cost for business records?
 
-## Question
+**Researcher handoff · On hold · $0 spent.** No experiment or checkpoint has started. This is a local documentation draft. Existing locks preserve the original design. They give no permission to run it.
 
-A knowledge graph stores facts as linked things, such as contract, supplier and payment. Of five ready-made ways to build one from messy business records, which gives the most right answers for the money, in the fewest steps, and the same answer every time? And is any of them worth it over plain search or a normal database? The exact question is locked in [plan/GOAL.md](plan/GOAL.md).
+## Start here
 
-## Status
+1. Read [AGENTS.md](AGENTS.md) for authority and privacy, then [HANDOFF.md](HANDOFF.md) for current status, missing access and the next decision.
+2. Read the [locked goal](plan/GOAL.md), the [checkpoint index](checkpoints/README.md) and [checkpoint 1](checkpoints/01-question-open.md). Each row links the proposed test and its exact pass and stop rules to the required inputs and outputs.
+3. Check [unresolved decisions and missing specifications](plan/PENDING.md). The next step is a review of the goal and first page by the owner. Wait for separate start authorization before any search, question writing, model call or spending.
 
-**Goal approved and locked, on hold.** The owner is reviewing the decisions again. No test has started and $0 has been spent. The newest state always stands in [HANDOFF.md](HANDOFF.md).
+## What the study would tell a buyer
 
-## Plan in short
+A knowledge graph links facts about suppliers, contracts and payments. Would any of five ready-made frameworks earn back its extra cost against a good search system or a database? The comparison covers accuracy, the steps needed to reach evidence, repeatability and first-year cost. The audience is the manager paying and the engineer building.
 
-- **Systems:** GraphRAG, HippoRAG 2, LinearRAG, Wikontic and Lightfoot, plus a design of our own.
-- **Opponents:** plain search, a normal database, no records at all, and, as the upper limit, an AI that is simply given the right records.
-- **Data:** 2,717 public supplier records of Trafford Council in England, with 60 practice questions and 200 hidden ones that no system sees before the test.
-- **Measures:** right answers, cost, steps to the right record, same answer each time.
-- **Reader:** a manager who decides whether to pay, and the engineer who must build it.
+- **Systems.** GraphRAG, HippoRAG 2, LinearRAG, Wikontic and Lightfoot. A separate in-house design would be frozen before the main test.
+- **Controls.** Keyword search, combined keyword and meaning search, SQL, no records and the correct records supplied directly.
+- **Scope.** One council's 2,717 mostly tabular records. The 60 practice questions and 200 hidden questions have yet to be written. A separate email check uses synthetic data. See the [data inventory](work/DATA.md) for limitations.
+- **Methods.** [Design and versions](plan/DESIGN.md), [scoring](plan/scoring.md), [original plan](plan/PLAN.md) and [research skill](.claude/skills/research/SKILL.md).
 
-How it is built: [plan/DESIGN.md](plan/DESIGN.md). How answers are scored: [plan/scoring.md](plan/scoring.md). The full plan as approved: [plan/PLAN.md](plan/PLAN.md).
-
-## Checkpoints
-
-Ten, all proposed, none started. Each settles one question with a prediction, a test and a pass rule written before the run. Order and cost: [checkpoints/README.md](checkpoints/README.md).
-
-## How to continue
-
-Read [AGENTS.md](AGENTS.md) for the rules, then [HANDOFF.md](HANDOFF.md) for the next step and what not to do. The way of working is the [research skill](.claude/skills/research/SKILL.md).
-
-## Layout
-
-| Place | What it holds |
-|---|---|
-| `AGENTS.md` | Rules for anyone who works here, and against drift, the slow slide away from the goal |
-| `HANDOFF.md` | Where we are, the next step, traps, what still runs, access |
-| `plan/` | `GOAL.md` (locked), `DESIGN.md`, `scoring.md`, and `PLAN.md` (the approved full plan, locked) |
-| `checkpoints/` | One page for each checkpoint |
-| `log/` | `journal.md`, `runs.md`, `decisions.md`. We only add to them |
-| `work/` | Code and data: record scripts, search scripts, cost and odds, the check on locked pages. `DATA.md` lists every data file and where it lives |
-| `paper/` | Reading notes and data licences now, the report later |
-| `.claude/skills/research/` | The research skill |
-| `CLAUDE.md`, `.github/` | Pointer to the rules for Claude; the automatic check |
-
-Claude, an AI model made by Anthropic, does the searching, reading, coding and drafting. A person approves the goal and the final text. This repository contains public sector information licensed under the Open Government Licence v3.0; other sources stand in [paper/licences-data.md](paper/licences-data.md). No licence for reusing this repository has been chosen yet.
+[Research notes](paper/README.md) cover the evidence so far. Planned Claude involvement in building, answering and writing must be disclosed. Public sector material is covered by the Open Government Licence v3.0 where applicable. Check [other licences](paper/licences-data.md) before reuse. This repository has no overall reuse licence yet.

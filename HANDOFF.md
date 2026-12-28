@@ -1,41 +1,31 @@
 # Handoff
 
-**Last change:** December 28, 2026, 17:06 New York time. Update this page in the same commit as the work.
+**Local documentation draft · December 28, 2026.** Update this page with the work. The public base is `main` at `693c7c558c033b1352fe7d20324b63d73bcc7d4b`. Keep this draft on a separate local branch. Leave `main` and the older `project` branch alone. No push, pull request or publication is authorized.
 
 ## Where we are
 
-**On hold, being handed over.** The owner is reviewing the research decisions again and hands this project to another agent. Treat every decision as open to change, and start nothing. The words stand in [log/decisions.md](log/decisions.md).
+**On hold. No experiment or checkpoint has begun.** No test model calls or framework runs. Spending so far is $0. All ten checkpoint pages are proposals. The [goal](plan/GOAL.md) and [plan](plan/PLAN.md) retain their historical locks. The owner is reconsidering the project one decision at a time. Prior approvals and the agent extra in the plan do not authorize any work on the study.
 
-The goal and the plan are approved, **not started**. All ten checkpoints are written and proposed; none is approved or started. No AI model has been called by the test, no framework has been started, and $0 has been spent. The budget is at most $250, plus at most $16 for the AI agent extra.
-
-**Ready:** first search and the choice of five frameworks, the curated data set, scoring sheet, costs and odds. **Start from the data set:** folder `dataset/` in the private storage. Its `README.md` says what each file holds, the licences, the weak spots and what is missing. Every data file, its place and its checksum stand in [work/DATA.md](work/DATA.md). All five frameworks were installed once, most of them without the large AI libraries they also need; none was started.
+An initial literature search, framework shortlist, curated data v1, scoring design and cost calculations exist. The search is incomplete. The records are unfrozen. Earlier installations lacked some required libraries and did not establish that any system runs. See [what exists](work/DATA.md#results), [the experiment index](checkpoints/README.md) and [open issues](plan/PENDING.md).
 
 ## Next step
 
-1. Read the pages named in [AGENTS.md](AGENTS.md). Tell the owner in a few lines the goal, the status, the next step and the limits.
-2. Go through the open decisions below with the owner.
-3. Wait for the word to start. When it comes, write it into [log/decisions.md](log/decisions.md), lock the approved checkpoint pages, and open [checkpoint 1](checkpoints/01-question-open.md).
+1. Follow [AGENTS.md](AGENTS.md). Read the goal, [index](checkpoints/README.md), [first proposal](checkpoints/01-question-open.md) and [unresolved coverage issue](plan/PENDING.md#p1-search-coverage). During this hold, only documentation and review may continue.
+2. Wait for the owner to review the goal and checkpoint 1 in their own words. Verify approval privately. Each checkpoint also needs its own approval and lock before it runs. The owner's explicit authorization to start is a separate gate. A summary, a past lock or silence cannot satisfy it.
+3. Only after authorization and the [access checks](#access-and-data) for that stage could checkpoint 1 begin. If any stop or goal change arises, stop for the owner's decision. Technical preparation is never a new scientific checkpoint.
 
-## What not to do now
+Do not run the checkpoint 1 search, write test questions, start a framework, make inference calls, train, spend, rent, accept terms, create accounts, contact people, delete or release material. Keep credentials and verbatim owner decisions out of repository files, command arguments and logs.
 
-| Allowed | Not before the owner says to start |
-|---|---|
-| Read and check sources | Any call to a paid AI model |
-| Improve notes, the design and unapproved checkpoint pages | Starting a framework, a test, a practice run or the search of checkpoint 1 |
-| Have pages reviewed | Writing the real test questions |
-| | Renting, spending, training a model |
+## Access and data
 
-## Open decisions, only for the owner
+- **Private storage.** [Inventory](work/DATA.md) identifies the private Hugging Face dataset. This handoff lacked authorized access to `dataset/README.md`. The card, full checksums in `MANIFEST.csv` and private masking inputs are unverified. Do not infer verification from the public inventory. With authorized access, compare these privately before relying on the data. Keep all private material outside this checkout.
+- **Data checks for 2.** Human name review and the checksum freeze are pending. Resolve the UK company-record licence version before sharing any records. Keep systems blind to supplier links and keys. [Data preparation](plan/DESIGN.md#steps) and [licences](paper/licences-data.md) describe the checks.
+- **Model access.** Prior handoff reported Claude access untested and DeepSeek access missing. No credentials were checked. Before 1, the owner would need to confirm both account limits and DeepSeek access with roughly $20 credit inside the budget. The shared call counter is unbuilt. [S4](plan/DESIGN.md#steps) schedules it after the two-model search in 1, yet [scoring](plan/scoring.md#settings-the-same-for-all) covers every call. Resolve the order and ensure spending controls cover the first call before any paid screening.
+- **Storage and release.** Keep hidden materials, raw results, reviewers' notes and owner evidence private even after testing. Before any separately authorized push, the private `tools/privacy_check.py` must pass on the repository. It is unavailable here. Until then, inspect documentation changes manually and record that limitation in the commit message. The manuscripts repository is a later destination only with separate permission.
 
-A yes to the checkpoints and the stop rule was reported from another chat, but the question it answered did not come with it. It does not count until the owner confirms it.
+## Owner decisions
 
-| Decision | Our advice |
-|---|---|
-| Approve the ten checkpoints | Yes. They stay inside the approved budget. A page must be approved before its run |
-| The word to start | Checkpoints 1 to 3 first. They cost about $6. "Start" alone does not approve the pages, so ask for both in one sentence |
-| One more stop rule in the goal: stop and ask before the $125 main test if the smallest gap we can prove on all 200 questions is above 13 points. Reasons in [checkpoints/README.md](checkpoints/README.md) | Yes. It costs nothing |
-| Side test on ontologies, about $47 | Decide after checkpoint 5 |
-| Strike sample questions that no business would ask. They lie in the private storage; its README shows where | Before the real questions are written |
+[Timing, cost and owner checks](checkpoints/README.md#what-we-need-from-the-owner) apply to every page. The six [pending proposals](plan/PENDING.md) are separate from the rules. In particular, the extra stop rule needs a decision before page 5 can be locked. The optional ontology comparison is outside the ten checkpoints and remains undecided until after 5.
 
 ## Traps
 
@@ -60,22 +50,3 @@ A yes to the checkpoints and the stop rule was reported from another chat, but t
 ## What still runs
 
 Nothing. The hourly check ended on December 28, 2026, at 10 AM New York time and was removed. No machine is rented and no job is running.
-
-## Access, by name only
-
-| Name | For | State |
-|---|---|---|
-| GitHub `BrandeisPatrick/review-ontology`, branch `main` | This repository, public | Works |
-| Hugging Face data set `BrandeisPatrick/review-ontology-private` | The private storage: everything that must not be public | Works, only the owner can open it. The new agent needs an environment in which the owner has connected Hugging Face |
-| GitHub `BrandeisPatrick/manuscripts` | The finished report, after the owner's yes to the text | Not used yet |
-| Claude API key for this project. Its name stands in `LOG.md` in the private storage | Building and answering | Seems to be set, not tested |
-| `DEEPSEEK_API_KEY`, with about $20 of credit | A few cents in checkpoint 1, the rest in 8 | Missing, the owner adds it. Checkpoint 1 cannot finish without it |
-| Spending limits in both AI accounts | Second lock on the budget | The owner sets them |
-
-**Keep it clean.** Drafts, duplicates and notes that no page needs leave the repository. Logs and old goals stay.
-
-**Branch.** Work on `main`, the default branch since December 28, 2026. The branch `project` is an older copy: leave it alone.
-
-**One repository.** This repository is the only source since December 28, 2026. Private files go to the private storage, never here. Before every push, run the privacy check that lies there, with this folder as its argument: `python3 tools/privacy_check.py <folder of this repository>`. It must say "clean". Without access to the private storage you can still improve pages here; read each change for private content and say so in the commit message.
-
-To get the private files into a folder **outside** this repository: `hf download BrandeisPatrick/review-ontology-private --repo-type dataset --local-dir <folder>`. The data set must stay private.
