@@ -1,8 +1,10 @@
 # Handoff
 
-**Last change:** December 28, 2026, 01:25 New York time. Update this page in the same commit as the work.
+**Last change:** December 28, 2026, 01:28 New York time. Update this page in the same commit as the work.
 
 ## Where we are
+
+**On hold.** On December 28 at 01:24 the owner wrote that the research decisions remain questionable and will be reviewed again the next day. Until that review, treat every decision as open to change, and start nothing.
 
 The goal and the plan are approved, **not started**. All ten checkpoints are written and proposed; none is approved or started. No AI model has been called by the test, no framework has been started, and $0 has been spent.
 
@@ -10,7 +12,7 @@ The goal and the plan are approved, **not started**. All ten checkpoints are wri
 
 ## Next step
 
-Wait for the owner's word to start. When it comes, write it into [log/decisions.md](log/decisions.md), lock the approved checkpoint pages, and open [checkpoint 1](checkpoints/01-question-open.md).
+Wait for the owner's review of the decisions, then for the word to start. When it comes, write it into [log/decisions.md](log/decisions.md), lock the approved checkpoint pages, and open [checkpoint 1](checkpoints/01-question-open.md).
 
 ## What not to do now
 
@@ -22,6 +24,8 @@ Wait for the owner's word to start. When it comes, write it into [log/decisions.
 | | Renting, spending, training a model |
 
 ## Open decisions, only for the owner
+
+A yes to the checkpoints and the stop rule was reported from another chat, but the question it answered did not come with it. It does not count until the owner confirms it.
 
 | Decision | Our advice |
 |---|---|

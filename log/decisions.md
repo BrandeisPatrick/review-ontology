@@ -11,3 +11,5 @@ Who decided what, newest at the end. New York time. Only add, never edit. "Owner
 | 2026-12-28 01:00 | Owner | Checkpoints must be real research checkpoints, defined case by case for each paper |
 | 2026-12-28 01:11 | Owner | One shared layout and the drift rules hold for all research repositories |
 | 2026-12-28 01:17 | Agent | Ten checkpoints proposed for this paper. They wait for the owner |
+| 2026-12-28 01:24 | Owner | "My decisions abt research remain questionable let's review again tmr". Everything is on hold until that review |
+| 2026-12-28 01:28 | Agent | The ten checkpoints and the suggested stop rule stay proposed. A yes was reported from another chat without the question it answered, so it is not counted. Goal version 1 stays locked and unchanged |
