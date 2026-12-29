@@ -55,6 +55,7 @@ CP1A uses private local storage outside the versioned tree, in the project Git d
 | What | Where |
 |---|---|
 | CP1A frozen scope | `freeze/scope.json` in private storage, 20,348 bytes, SHA-256 `bdfae3790a9bbd1315c6c645bb52c553da63d0b4ed797d12c4da0e0d201de975` |
+| CP1A first estimate, incomplete | Private `reports/initial/manifest.json`, 2,612 bytes, SHA-256 `06554cd2a6bd5ec7d914c74367b23c33d3a38d6507e3a9bb7cc4e04c573d34d4`. Use for recovery only |
 | Costs, odds and the smallest gap we can prove | `work/numbers/*.txt`, made by the scripts next to them |
 | Counts of the draft records | `build.out` and `measure.out` in `work/scripts/v2_data/` |
 
