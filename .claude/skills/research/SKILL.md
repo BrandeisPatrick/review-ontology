@@ -1,15 +1,30 @@
 ---
 name: "research"
-description: "Use for any research project or research idea: check the latest work, propose an idea, get one human approval, lock the goal, then run with independent zero-context reviews at every checkpoint."
+description: "Use for research planning, checkpoint review and long-running autonomous research. Start with low-cost evidence, work through authorized steps, save progress and obtain independent reviews."
 ---
 
 # Research
 
-Run every research idea through these stages, in order. The human approves the goal once. After that, work on your own and bring back only what is critical.
+Follow the stages below. Work autonomously for as long as useful work remains within the owner's authorization. The project rules and current hold in [AGENTS.md](../../../AGENTS.md) and [HANDOFF.md](../../../HANDOFF.md#next-step) take precedence. Planning, review and a checkpoint pass never grant permission to run or spend.
+
+## Run a long research session
+
+1. **Recover the state.** At startup, after interruption or when context is shortened, reread the goal, current checkpoint, handoff and latest log entries. Verify permissions, remaining time, attempts and money. Check saved outputs and active jobs before restarting anything. Resolve any uncertain job or charge before retrying it.
+2. **Work in verifiable steps.** Choose the next step that reduces uncertainty. Do it, check the output against the fixed rules and record what changed. Continue without waiting for routine approval. While an authorized job runs, check its progress and cost at reasonable intervals and do independent work already in scope.
+3. **Recover from failures.** Diagnose each failed attempt. Try a permitted alternative if it could resolve the problem within the remaining limits. Record why it changed. Keep the required method, data and evaluation fixed. Never repeat a failed approach indefinitely or treat an interrupted attempt as a verdict.
+4. **Save progress.** After each meaningful result or failure and before a long wait or handoff, update the journal and handoff together. Record what is verified, where the evidence is, what is pending or running, costs and limits remaining, and the next safe action. Keep sensitive evidence and review notes private.
+5. **Finish or pause deliberately.** Complete required independent reviews and report the result. Continue only where permission already covers the next step. Stop affected work at a hold, a stop rule, a safety or privacy issue, an exhausted limit or a decision reserved for the owner. Flag urgent risks immediately. If blocked, give the owner the evidence, one recommendation and the decision needed. Finish any other permitted work.
+
+## Start with the lowest-cost valid method
+
+- Always begin with the least expensive method that can answer the immediate question. Use existing evidence and $0 checks first, then an inexpensive baseline or pilot on permitted development data.
+- Reserve costly models, larger runs, training and rentals for later checkpoints. Define in advance what evidence will show the framework and evaluation are ready, what question remains and how the more expensive method could change the decision.
+- Before moving up in cost, verify that evidence, estimate the additional cost including retries, confirm the remaining budget and obtain required approvals. Skip optional upgrades if the cheaper evidence already settles the question under the approved rules.
+- Preserve the approved question, controls, sample, scoring, stop rules and sealed test. If the claim requires an expensive method, use cheaper checks only to establish feasibility. Report the claim as untested until the required method runs under authorization. Follow stricter project holds and review requirements.
 
 ## One topic, one main session at a time
 
-- Each research topic has one main coding session at a time. After every checkpoint a fresh session takes over from the repository alone, as section 6 says.
+- Keep one main session per topic through the authorized work. Prepare a reproducible handoff after every checkpoint as section 6 describes. Launch no successor without permission.
 - The main session may launch sub-sessions or subagents for parts of the work. They report back to it, and it keeps `GOAL.md`, the log and all results together.
 - Never let two main sessions work on the same topic at once, and don't mix two topics in one. If a new topic comes up, note it and tell the human that it needs a session of its own.
 - Only the main session talks to the human.
@@ -91,10 +106,12 @@ First have two independent critics check the plan as section 7 says, and fix wha
 
 ### Hand off after every checkpoint
 
+Always prepare the record. Where the project requires a fresh session, wait for permission to transfer control and start the next checkpoint. During a hold, only the documentation step applies.
+
 1. The session that closes a checkpoint rewrites `HANDOFF.md`: where we are with a link to the proof, the first next step, what not to do and what waits for the human, traps that cost time, what is still running and what it costs, and which access is needed, by name only and never with a key.
 2. A fresh session reads only the repository, not the chat, and says back the goal, the status, the next step and the limits.
-3. If it is right, it runs the next checkpoint and the old session stops. If it is wrong, the old session fixes the files and another fresh session reads them.
-4. If the next checkpoint needs the human, the handoff waits for the human's yes. If you can't start a session yourself, give the human one line to start it with.
+3. If the new session understands the handoff, transfer control once and retire the old session. Start the next checkpoint only after verifying its approvals and lock. Otherwise fix the files before trying the handoff again.
+4. If permission is missing, remain on hold. If an authorized transfer needs the human's help, give them one line to start it with.
 
 ## 7. Independent review at every critical checkpoint
 
@@ -112,11 +129,11 @@ At each one:
 3. Have each reviewer mark every finding as critical or not, and say whether it needs human attention.
 4. Fix what is valid, and write down why you rejected the rest. Review again after a major fix.
 
-If you can't launch subagents, say so. Do a separate review pass yourself and label it as not independent.
+If independent critics are unavailable, disclose the gap and pause the required review. A self-check cannot clear it.
 
 ## 8. When to bring in the human
 
-Bring in the human only for something critical that involves goal drift:
+Honor every project approval and stop rule. Also bring in the human for critical issues such as these.
 
 - The work has moved away from `GOAL.md`, or can only go on by changing the question, scope or success criteria.
 - A result or a new paper makes the goal pointless or already answered.

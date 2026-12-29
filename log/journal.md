@@ -23,3 +23,8 @@ One line for each piece of work, newest at the end. New York time. Only add, nev
 - 2026-12-28 18:06. Local documentation draft for successor review. Linked all ten checkpoint proposals to their inputs, controls, outputs and decision rules. Kept pending changes separate. No checkpoint, lock, experiment, private data access or spending. The private data card and checksums remain unverified.
 
 - 2026-12-29 UTC · Revised the documentation for checkpoint 1 and its supporting links. CP1A counts the papers and estimates the cost. CP1B needs a separate decision. No search, experiment or model call began. Spending remains $0.
+
+- 2026-12-29 UTC · Updated the local handoff with the research priorities and a later model comparison request. All checkpoints remain on hold. No experiment, model call or spending. Cost remains $0.
+
+- 2026-12-29 13:19 EST · Added [cost guidance](../.claude/skills/research/SKILL.md#start-with-the-lowest-cost-valid-method) to the project Research skill. The current hold, locked pages and financial limits remain unchanged.
+- 2026-12-29 13:21 EST · Documented how to [continue and resume long research sessions](../.claude/skills/research/SKILL.md#run-a-long-research-session) without duplicating work or bypassing approvals. Documentation only.

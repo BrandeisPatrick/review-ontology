@@ -23,3 +23,9 @@ Who decided what, newest at the end. New York time. Only add, never edit. "Owner
 | 2026-12-28 17:05 | Owner | "Yes, all my research projects may update their main or default branch on GitHub with the data card, handoff notes and logs once their datasets are ready. Nothing private, nothing deleted, no runs, no spending." |
 
 - 2026-12-29 06:16 UTC · Owner requested a two-part checkpoint 1 draft because the earlier screening price assumed a fixed paper count. Separate the $0 inventory from screening priced after that inventory. The four-part match rule and budget limits remain unchanged. This entry records a documentation revision only. Neither part is authorized to start.
+
+- 2026-12-29 18:15 UTC · The owner prioritized comparing the five frameworks and testing a proposed alternative. Search and SQL provide the business comparison. The effect of an ontology is a supporting question. The separate ontology experiment remains unfunded.
+- 2026-12-29 18:16 UTC · The owner requested a later comparison across Claude Haiku, Sonnet and Opus once the framework is established. Keep the independent DeepSeek check. Scope, readiness, price and start permission for the additional comparison remain open.
+
+- 2026-12-29 13:17 EST · The owner chose a low-cost start for research. Reserve expensive methods for later checkpoints once the framework and evaluation are established. Existing approvals and spending limits still apply.
+- 2026-12-29 13:21 EST · The owner wants long autonomous research sessions. Continue routine work within authorization, save progress for recovery and pause at required decisions.
