@@ -4,7 +4,7 @@
 
 ## Where we are
 
-**Checkpoint 1 approved and locked. Execution pending.** The owner reconfirmed the [goal](plan/GOAL.md) on December 29, 2026. The [plan](plan/PLAN.md) is unchanged. The owner deferred the second provider and asked to resolve account limits now. No checkpoint, inference or framework run has begun. Spending is $0. Checkpoints 2–10 remain proposals.
+**Checkpoint 1 locked. CP1A in progress.** The owner reconfirmed the [goal](plan/GOAL.md) on December 29, 2026. The [plan](plan/PLAN.md) is unchanged. The owner confirmed a $50 Anthropic workspace limit and authorized only the free inventory. CP1B, inference and all framework tests remain on hold. Spending is $0. Checkpoints 2–10 remain proposals.
 
 An initial literature search, framework shortlist, curated data v1, scoring design and cost calculations exist. The search is incomplete. The records are unfrozen. Earlier installations lacked some required libraries and did not establish that any system runs. See [what exists](work/DATA.md#results), [the experiment index](checkpoints/README.md) and [open issues](plan/PENDING.md).
 
@@ -27,18 +27,18 @@ Use the [Research skill](.claude/skills/research/SKILL.md#run-a-long-research-se
 
 ## Next step
 
-1. Follow [AGENTS.md](AGENTS.md). Read the [goal](plan/GOAL.md), [index](checkpoints/README.md) and [approved page](checkpoints/01-question-open.md). The [search rules](checkpoints/01-question-open.md#search-details-for-both-parts) are fixed. The inventory is on hold while the owner addresses the remaining Anthropic limit check. Documentation and review may continue.
-2. **CP1A.** Verify the lock and the [access check](#access-and-data), then confirm explicit permission for the $0 inventory. No model calls or purchases. A page approval is distinct from a run decision.
+1. Follow [AGENTS.md](AGENTS.md). Read the [goal](plan/GOAL.md), [index](checkpoints/README.md) and [approved page](checkpoints/01-question-open.md). The [search rules](checkpoints/01-question-open.md#search-details-for-both-parts) are fixed. Continue only the authorized metadata and cost work. Keep the cutoff at December 28, 2026 UTC.
+2. **CP1A.** The [entry checks](#access-and-data) for the $0 inventory are complete. Resume from the [inventory](work/DATA.md#results) and private request log, including failed requests. No model calls or purchases. A page approval is distinct from a run decision.
 3. **CP1B.** After CP1A passes, return the coverage report and forecast to the owner. Verify separate cost approval, start authorization and working spending controls before screening. Pause if material gaps or cost issues remain.
 4. Only after CP1B passes may checkpoint 2 be considered. Every subsequent checkpoint requires its own approval, lock and start permission. Refer any stop or proposed change of goal to the owner.
 
-Do not run the checkpoint 1 search, write test questions, start a framework, make inference calls, train, spend, rent, accept terms, create accounts, contact people, delete or release material. Keep credentials and verbatim owner decisions out of repository files, command arguments and logs.
+Do not screen papers, write test questions, start a framework, make inference calls, train, spend, rent, accept terms, create accounts, contact people, delete or release material. Keep credentials and verbatim owner decisions out of repository files, command arguments and logs.
 
 ## Access and data
 
-- **Private storage.** [Inventory](work/DATA.md) identifies the private Hugging Face dataset. This handoff lacked authorized access to `dataset/README.md`. The card, full checksums in `MANIFEST.csv` and private masking inputs are unverified. Do not infer verification from the public inventory. With authorized access, compare these privately before relying on the data. Keep all private material outside this checkout.
+- **Private storage.** [Inventory](work/DATA.md) identifies the private Hugging Face dataset. The migration verified authenticated dataset metadata. Only the previous bibliographic files are used in CP1A. The curated records, checksums in `MANIFEST.csv` and private masking inputs still need separate verification. Do not infer verification from the public inventory. With authorized access, compare these privately before relying on the data. Keep all private material outside this checkout.
 - **Data checks for 2.** Human name review and the checksum freeze are pending. Resolve the UK company-record licence version before sharing any records. Keep systems blind to supplier links and keys. [Data preparation](plan/DESIGN.md#steps) and [licences](paper/licences-data.md) describe the checks.
-- **Model access.** The December 29 read-only check authenticated to Anthropic and listed the planned Haiku model. The model catalog does not establish spending limits. The organization rate-limit lookup could not authenticate. Check the applicable workspace spending limit with the owner. Keep DeepSeek access and credit checks deferred until the separate CP1B decision. No credit purchase is authorized. Before screening, verify both providers, funding, account limits and the [shared counter](plan/scoring.md#settings-the-same-for-all). The counter is unbuilt and must cover the first call, including retries.
+- **Model access.** The December 29 read-only check authenticated to Anthropic and listed the planned Haiku model. The model catalog does not establish spending limits. The organization rate-limit lookup could not authenticate. The owner confirmed a $50 workspace limit. Check remaining credit and usage again before any separate CP1B decision. Keep DeepSeek access and credit checks deferred until the separate CP1B decision. No credit purchase is authorized. Before screening, verify both providers, funding, account limits and the [shared counter](plan/scoring.md#settings-the-same-for-all). The counter is unbuilt and must cover the first call, including retries.
 - **Storage and release.** Keep hidden materials, raw results, reviewers' notes and owner evidence private even after testing. Before any separately authorized push, the private `tools/privacy_check.py` must pass on the repository. It is unavailable here. Until then, inspect documentation changes manually and record that limitation in the commit message. The manuscripts repository is a later destination only with separate permission.
 
 ## Owner decisions
@@ -67,4 +67,4 @@ Do not run the checkpoint 1 search, write test questions, start a framework, mak
 
 ## What still runs
 
-Nothing. The hourly check ended on December 28, 2026, at 10 AM New York time and was removed. No machine is rented and no job is running.
+Only the in-session CP1A inventory. The hourly check ended on December 28, 2026, at 10 AM New York time and was removed. No machine is rented and no scheduled job is running.

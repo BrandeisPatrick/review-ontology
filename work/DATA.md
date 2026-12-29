@@ -50,10 +50,11 @@ The sources and licences behind our own records stand in [paper/16-data.md](../p
 
 ## Results
 
-No test has run, so there are no results. These files hold calculations and counts, no measurements of a framework.
+CP1A uses private local storage outside the versioned tree, in the project Git directory under `cp1a.CArVKB5z/private/`. This is temporary storage in the working environment. No private results have been uploaded. Only the literature inventory and cost forecast are in progress. No framework has been measured.
 
 | What | Where |
 |---|---|
+| CP1A frozen scope | `freeze/scope.json` in private storage, 20,348 bytes, SHA-256 `bdfae3790a9bbd1315c6c645bb52c553da63d0b4ed797d12c4da0e0d201de975` |
 | Costs, odds and the smallest gap we can prove | `work/numbers/*.txt`, made by the scripts next to them |
 | Counts of the draft records | `build.out` and `measure.out` in `work/scripts/v2_data/` |
 

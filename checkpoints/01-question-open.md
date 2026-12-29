@@ -1,6 +1,6 @@
 # 1. Is our question still open?
 
-**Rules approved and locked · December 29, 2026.** CP1A and CP1B are parts of one checkpoint. Neither has started. Rule approval alone grants no permission to run or spend. See [owner decisions and limits](README.md#what-we-need-from-the-owner) and the [handoff](../HANDOFF.md#next-step).
+**Rules approved and locked · December 29, 2026.** CP1A and CP1B are parts of one checkpoint. Only CP1A has started. Rule approval alone grants no permission to run or spend. See [owner decisions and limits](README.md#what-we-need-from-the-owner) and the [handoff](../HANDOFF.md#next-step).
 
 ## Question
 
@@ -72,7 +72,7 @@ Keep the dated inventory, cost calculation, individual screening decisions, full
 
 ## Result
 
-- **CP1A** — Pending. No inventory or revised cost yet.
+- **CP1A** — In progress. Search instructions frozen before retrieval.
 - **CP1B** — Pending. No screening verdict yet.
 
 ## Decision
@@ -81,4 +81,4 @@ Pending for both parts. After review, record the date, decision, reason and deci
 
 ## Next
 
-Remain on hold. Follow the [authorization sequence](../HANDOFF.md#next-step). A CP1A pass cannot start CP1B. A CP1B pass cannot start checkpoint 2.
+Complete only the free inventory. Follow the [authorization sequence](../HANDOFF.md#next-step). A CP1A pass cannot start CP1B. A CP1B pass cannot start checkpoint 2.
