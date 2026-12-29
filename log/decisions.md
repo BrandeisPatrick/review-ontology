@@ -30,3 +30,4 @@ Who decided what, newest at the end. New York time. Only add, never edit. "Owner
 - 2026-12-29 13:17 EST · The owner chose a low-cost start for research. Reserve expensive methods for later checkpoints once the framework and evaluation are established. Existing approvals and spending limits still apply.
 - 2026-12-29 13:21 EST · The owner wants long autonomous research sessions. Continue routine work within authorization, save progress for recovery and pause at required decisions.
 - 2026-12-29 13:33 EST · The owner requested a start, retained standard RAG as a control and kept provider checks before the free inventory. Page approval is outstanding. No new funds or changes to the locked rules.
+- 2026-12-29 14:04 EST · The owner deferred the second provider, reconfirmed the goal and approved the checkpoint 1 rules. The owner wants to resolve Anthropic limits before starting. No spending or screening approval.

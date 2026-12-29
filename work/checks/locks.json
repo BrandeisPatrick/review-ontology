@@ -10,5 +10,11 @@
   "sha256": "c4453a84f439fd8ce25da9de2429111fb7f0644f2194966151b2c02bf883b3a2",
   "locked_on": "2026-12-28",
   "why": "Plan as approved with the goal, 2026-12-28 00:51"
+ },
+ {
+  "page": "checkpoints/01-question-open.md",
+  "sha256": "d42c976f4fa13f27e92ac855619588a5f1aa16c939d2a4cc8827283a9911c86f",
+  "locked_on": "2026-12-29",
+  "why": "Owner approved checkpoint 1 rules on 2026-12-29. Execution and spending require separate authorization."
  }
 ]

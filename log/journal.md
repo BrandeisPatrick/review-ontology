@@ -29,3 +29,4 @@ One line for each piece of work, newest at the end. New York time. Only add, nev
 - 2026-12-29 13:19 EST · Added [cost guidance](../.claude/skills/research/SKILL.md#start-with-the-lowest-cost-valid-method) to the project Research skill. The current hold, locked pages and financial limits remain unchanged.
 - 2026-12-29 13:21 EST · Documented how to [continue and resume long research sessions](../.claude/skills/research/SKILL.md#run-a-long-research-session) without duplicating work or bypassing approvals. Documentation only.
 - 2026-12-29 13:34 EST · Verified the public base and existing locks. Prepared and reviewed search clarifications for an owner decision. Began provider setup checks. No inventory, screening, inference or spending.
+- 2026-12-29 14:07 EST · Locked the approved first page and verified all three locks. Read-only Anthropic catalog access worked. Account limits remain unverified. No inventory, screening or inference. Spending remains $0.

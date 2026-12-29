@@ -1,12 +1,10 @@
 # Decisions still open
 
-**Planning only.** The first proposal is reflected in the [revised checkpoint 1 draft](../checkpoints/01-question-open.md). P2–P6 remain pending. The [goal](GOAL.md), [original plan](PLAN.md), [scoring rules](scoring.md) and [remaining checkpoint pages](../checkpoints/README.md) are unchanged. The owner alone can change the question, data, thresholds or budget. See [the hold and approval sequence](../HANDOFF.md#next-step). A decision about one item grants no other permission.
+**P1 resolved for design. P2–P6 remain pending.** The [goal](GOAL.md), [original plan](PLAN.md) and [scoring rules](scoring.md) are unchanged. The owner alone can change the question, data, thresholds or budget. See [the hold and approval sequence](../HANDOFF.md#next-step). A decision about one item grants no other permission.
 
 ## P1 Search coverage
 
-**Revision incorporated, execution on hold.** [CP1A](../checkpoints/01-question-open.md#cp1a) now requires reconciling the A9 shortfall (172 found, 150 collected) and producing a new forecast. Neither has been completed. [CP1B](../checkpoints/01-question-open.md#cp1b) needs separate approval after the inventory. No change to the four-part match rule.
-
-Before locking, record the cutoff, eligible venue tracks, how to adjudicate missing abstracts and different versions, and how to interpret cost and consistency in borderline papers. In particular, decide whether token counts alone qualify. Keep material ambiguities open for review. Do not treat missing evidence as a negative finding.
+**Approved and locked December 29, 2026.** The [search details](../checkpoints/01-question-open.md#search-details-for-both-parts) settle the cutoff, tracks, versions, missing evidence and comparable token use. The four criteria still apply together. [CP1A](../checkpoints/01-question-open.md#cp1a) must reconcile the A9 shortfall (172 found, 150 collected) and produce a new forecast. Neither has been completed. [CP1B](../checkpoints/01-question-open.md#cp1b) needs separate approval after the inventory.
 
 For context, the [published Samsung comparison](https://aclanthology.org/2026.findings-emnlp.1319.pdf) reports token use and score variation but lacks the standalone keyword opponent. Those measures differ from dollar cost and same-answer consistency. A formal search remains due.
 

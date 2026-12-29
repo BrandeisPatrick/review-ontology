@@ -1,6 +1,6 @@
 # Checkpoints and experiments
 
-**All ten checkpoints remain on hold.** The revised first page has two parts. No checkpoint has started. This is a reading guide. [Current status and access](../HANDOFF.md) control whether anything may start. The [goal](../plan/GOAL.md) controls any conflict with a proposal.
+**Checkpoint 1 rules are approved and locked.** Execution is on hold. Checkpoints 2–10 remain proposals. No checkpoint has started. This is a reading guide. [Current status and access](../HANDOFF.md) control whether anything may start. The [goal](../plan/GOAL.md) controls any conflict with a proposal.
 
 ## The order in one look
 
