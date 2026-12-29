@@ -14,15 +14,16 @@
 
 **1 · S1 · [Test](01-question-open.md#test) · [Decision rules](01-question-open.md#pass-rule) · [Output](01-question-open.md#result)**
 
-Is a comparison still needed? After the initial owner and [access and spending gates](../HANDOFF.md#access-and-data), two different model providers would independently screen each title and abstract. Revisit all [977 titles](../work/search/frameworks/all_titles.csv) because prior screening was not logged. Cover [A1, A2, A5 and the 401 outstanding B1 hits](../paper/12-frameworks.md#1-search-record) and the six named venues for 2025–26. Resolve disagreements by reading the papers. Read every near match in full. There is no train/test split.
+- **CP1A — Inventory.** Follow the [entry checks](../HANDOFF.md#next-step). Use the [original titles](../work/search/frameworks/all_titles.csv), [search record](../paper/12-frameworks.md#1-search-record) and proceedings specified on [page 1](01-question-open.md#test). Prior private files are `raw_search/seen.json` and `raw_search/oa.json`. Reconcile all pages, duplicates, versions and missing abstracts. Deliver dated source counts, a unique inventory, gaps and a [revised cost forecast](README.md#money-and-time). No model calls or train/test split.
+- **CP1B — Screening.** After a 1A pass and separate cost and start approval, use two independent model providers for every eligible title and abstract. Read disagreements and potential matches in full. Keep the per-paper evidence and costs private. Record the safe summary, framework counts and [four-part decision](01-question-open.md#pass-rule). Return incomplete evidence or a stronger candidate to the owner. Only a completed pass brings checkpoint 2 up for review.
 
-A match must combine real business records, at least three of the five frameworks, keyword search as an opponent, and accuracy together with cost or consistency. No match allows continuation. A match stops the study. A stronger candidate goes to the owner. Update framework counts and the search record. The prior private files are `raw_search/seen.json` and `raw_search/oa.json`. Refresh before 6 and 10. [Search gaps](../plan/PENDING.md#p1-search-coverage) remain.
+Check [remaining specifications](../plan/PENDING.md#p1-search-coverage) before locking. Refresh the search before 6 and 10.
 
 ## Questions and scoring
 
 **2 · S2–S4 · [Test](02-questions-and-scoring.md#test) · [Decision rules](02-questions-and-scoring.md#pass-rule) · [Output](02-questions-and-scoring.md#result)**
 
-Can the questions and scoring be trusted after 1? Check access, masking and licences, review names by hand and freeze the records with checksums. After the owner removes unrealistic examples, a separate writer prepares all 60 practice and 200 hidden questions with proofs before any answers. They include 24 and 95 linked questions respectively. Prepare two alternative wordings for 60 hidden questions and a separate 100-question email sample.
+Can the questions and scoring be trusted after 1B passes? Check access, masking and licences, review names by hand and freeze the records with checksums. After the owner removes unrealistic examples, a separate writer prepares all 60 practice and 200 hidden questions with proofs before any answers. They include 24 and 95 linked questions respectively. Prepare two alternative wordings for 60 hidden questions and a separate 100-question email sample.
 
 Check that no single record suffices. Remove each required record in turn for three tries per linked question. Test answerable questions without records too. Replace items still answered correctly in two of three tries. The [no-record count needs resolution](../plan/PENDING.md#p2-no-record-trials). Rewrite the recipe if more than a quarter fail the linked omission check.
 

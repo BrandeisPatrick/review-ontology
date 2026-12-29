@@ -1,10 +1,12 @@
 # Decisions still open
 
-**Planning only.** None of the six proposals below has been adopted. They do not amend the [goal](GOAL.md), the [original plan](PLAN.md), the [scoring rules](scoring.md) or the ten [checkpoint pages](../checkpoints/README.md). The owner alone can change the question, data, thresholds or budget. See [the hold and approval sequence](../HANDOFF.md#next-step). A decision about one item grants no other permission.
+**Planning only.** The first proposal is reflected in the [revised checkpoint 1 draft](../checkpoints/01-question-open.md). P2–P6 remain pending. The [goal](GOAL.md), [original plan](PLAN.md), [scoring rules](scoring.md) and [remaining checkpoint pages](../checkpoints/README.md) are unchanged. The owner alone can change the question, data, thresholds or budget. See [the hold and approval sequence](../HANDOFF.md#next-step). A decision about one item grants no other permission.
 
 ## P1 Search coverage
 
-**Before approving [1](../checkpoints/01-question-open.md).** Account for all 172 A9 hits, of which 150 were collected in the [search record](../paper/12-frameworks.md#1-search-record). Deduplicate the remaining 22 against other searches before counting any as new. The existing page explicitly names other gaps. Missing A9 items could conceal a qualifying comparison. The impact is extra screening of uncertain size and cost without changing the match rule.
+**Revision incorporated, execution on hold.** [CP1A](../checkpoints/01-question-open.md#cp1a) now requires reconciling the A9 shortfall (172 found, 150 collected) and producing a new forecast. Neither has been completed. [CP1B](../checkpoints/01-question-open.md#cp1b) needs separate approval after the inventory. No change to the four-part match rule.
+
+Before locking, record the cutoff, eligible venue tracks, how to adjudicate missing abstracts and different versions, and how to interpret cost and consistency in borderline papers. In particular, decide whether token counts alone qualify. Keep material ambiguities open for review. Do not treat missing evidence as a negative finding.
 
 For context, the [published Samsung comparison](https://aclanthology.org/2026.findings-emnlp.1319.pdf) reports token use and score variation but lacks the standalone keyword opponent. Those measures differ from dollar cost and same-answer consistency. A formal search remains due.
 
@@ -44,8 +46,8 @@ These are gaps for a future researcher to resolve before the affected work. The 
 
 | Where | Still missing or unverified |
 |---|---|
-| 1 | [S1](DESIGN.md#steps) needs two screening models, but the shared call counter is scheduled in S4. No earlier mechanism is specified. Resolve that sequencing gap so the [call and spending controls](scoring.md#settings-the-same-for-all) apply from the first call. |
-| 1 | Screening history for earlier titles, final deduplication procedure, screening log path and exact provider versions. [arXiv](../work/search/frameworks/arxiv.py) runs every listed query. [OpenAlex](../work/search/frameworks/openalex.py) currently reads just two pages per query. Neither script alone closes the gaps. |
+| 1B | The [counter](scoring.md#settings-the-same-for-all) must cover every screening call. Its implementation, tested limits and the exact provider versions are outstanding. |
+| 1A | Earlier screening history is missing. Record the inventory location and version rules. The [arXiv script](../work/search/frameworks/arxiv.py) caps each query and [OpenAlex](../work/search/frameworks/openalex.py) reads two pages. Reconcile all pages against dated totals before relying on either. |
 | 2 | Authorized private card and full manifest check, human name review, UK company-record licence version and frozen checksums. The [curation script](../work/scripts/v2_data/curate_dataset.py) requires private `draft_records/masks.json`, absent from the [public input list](../work/DATA.md#behind-it-drafts-and-input-files). Verify its presence privately. |
 | 2–3 | Questions, proofs, split IDs, alternate wordings, simulation seeds, scoring code and call counter. The 1% false-win check concerns one equal pair. The [plan's estimate across 20 comparisons](PLAN.md#3-the-test) is different. The 150-question stop floor leaves no permission to shrink the required 200. |
 | 3 | The [forecast](../work/numbers/checkpoint_odds.py) treats each of the 60 questions as one trial. The [cost model](../work/numbers/cost.py) prices three answers per question before cuts. Reconcile the assumptions with [averaging over tries](scoring.md#right-answer) before interpreting the odds. |

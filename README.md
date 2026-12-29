@@ -5,8 +5,8 @@
 ## Start here
 
 1. Read [AGENTS.md](AGENTS.md) for authority and privacy, then [HANDOFF.md](HANDOFF.md) for current status, missing access and the next decision.
-2. Read the [locked goal](plan/GOAL.md), the [checkpoint index](checkpoints/README.md) and [checkpoint 1](checkpoints/01-question-open.md). Each row links the proposed test and its exact pass and stop rules to the required inputs and outputs.
-3. Check [unresolved decisions and missing specifications](plan/PENDING.md). The next step is a review of the goal and first page by the owner. Wait for separate start authorization before any search, question writing, model call or spending.
+2. Read the [locked goal](plan/GOAL.md), the [checkpoint index](checkpoints/README.md) and [checkpoint 1](checkpoints/01-question-open.md). Begin with [CP1A, a $0 inventory](checkpoints/01-question-open.md#cp1a). Its forecast informs a separate decision about [CP1B, the screening](checkpoints/01-question-open.md#cp1b).
+3. Check [unresolved decisions and missing specifications](plan/PENDING.md). The next step is a review of the goal and first page by the owner. Each part needs separate permission to start. Approving a revision or completing CP1A does not release funds for CP1B.
 
 ## What the study would tell a buyer
 

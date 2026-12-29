@@ -21,3 +21,5 @@ Who decided what, newest at the end. New York time. Only add, never edit. "Owner
 | 2026-12-28 16:14 | Owner | `main` becomes the branch with the current version, and the default: "Yes, all four", then "For review-ontology, you'd then make main the default in GitHub's settings. Can u do this" |
 | 2026-12-28 16:50 | Owner | A better data set for the handoff: "curate data set, put it on Hugging Face, so the takeover session agents can just take over that with well-curated data set" |
 | 2026-12-28 17:05 | Owner | "Yes, all my research projects may update their main or default branch on GitHub with the data card, handoff notes and logs once their datasets are ready. Nothing private, nothing deleted, no runs, no spending." |
+
+- 2026-12-29 06:16 UTC · Owner requested a two-part checkpoint 1 draft because the earlier screening price assumed a fixed paper count. Separate the $0 inventory from screening priced after that inventory. The four-part match rule and budget limits remain unchanged. This entry records a documentation revision only. Neither part is authorized to start.
