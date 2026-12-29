@@ -72,7 +72,7 @@ Keep the dated inventory, cost calculation, individual screening decisions, full
 
 ## Result
 
-- **CP1A** — In progress. Search instructions frozen before retrieval.
+- **CP1A** — In progress. Search instructions frozen before retrieval. All 977 prior title rows are mapped to the earlier metadata. Source, version and budget checks are incomplete.
 - **CP1B** — Pending. No screening verdict yet.
 
 ## Decision
