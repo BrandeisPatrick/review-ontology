@@ -4,7 +4,7 @@
 
 ## Where we are
 
-**On hold. No experiment or checkpoint has begun.** No test model calls or framework runs. Spending so far is $0. All ten checkpoint pages remain proposals. The owner requested a revision to checkpoint 1. Its two parts are documented and await authorization. The [goal](plan/GOAL.md) and [plan](plan/PLAN.md) retain their historical locks. The owner is reconsidering the project one decision at a time. Prior approvals and the agent extra in the plan do not authorize any work on the study.
+**Start requested. Provider checks first.** The owner asked to begin and then explicitly kept both provider checks before the inventory. Checkpoint 1 is awaiting page approval and a lock. No checkpoint, model inference or framework run has begun. Spending is $0. All ten checkpoint pages remain proposals. The [goal](plan/GOAL.md) and [plan](plan/PLAN.md) retain their historical locks. The request to start does not approve a proposed rule or release funds.
 
 An initial literature search, framework shortlist, curated data v1, scoring design and cost calculations exist. The search is incomplete. The records are unfrozen. Earlier installations lacked some required libraries and did not establish that any system runs. See [what exists](work/DATA.md#results), [the experiment index](checkpoints/README.md) and [open issues](plan/PENDING.md).
 
@@ -17,6 +17,8 @@ The owner confirmed this order for the benchmark and proposed method on December
 3. **Supporting.** Measure when a graph earns its cost against search and SQL. Both controls remain in the comparison.
 4. **Supporting.** Check whether an ontology improves performance. The [separate ontology study](plan/PENDING.md#separate-ontology-study) still needs a design and a funding decision after checkpoint 5.
 
+**Standard RAG stays as a control.** The existing graph-free setup retrieves passages, then answers once. Keep both keyword retrieval and the combined keyword and semantic search with reranking, as specified in the [scoring sheet](plan/scoring.md#settings-the-same-for-all). Keep SQL as a separate control. A separate vector-only test would need a design decision.
+
 **Model preference.** Keep Haiku 5.5 as the planned starting model and DeepSeek as the independent provider check. Once the framework is well established, the owner wants a comparison across Claude Haiku, Sonnet and Opus through the Anthropic API. Before adding those runs, clarify the readiness criterion, which frameworks and tasks to include, model versions, cost and how the comparison fits the locked evaluation. Preserve the hidden test and the current limits. No additional calls or spending are authorized.
 
 The priority order and model preference guide planning. They do not change the locked texts, checkpoint tests, verdict rules or budget. Review any necessary amendments with the owner before changing the design.
@@ -25,7 +27,7 @@ Use the [Research skill](.claude/skills/research/SKILL.md#run-a-long-research-se
 
 ## Next step
 
-1. Follow [AGENTS.md](AGENTS.md). Read the [goal](plan/GOAL.md), [index](checkpoints/README.md), [revised first page](checkpoints/01-question-open.md) and [remaining details](plan/PENDING.md#p1-search-coverage). Only documentation and review may continue during the hold.
+1. Follow [AGENTS.md](AGENTS.md). Read the [goal](plan/GOAL.md), [index](checkpoints/README.md), [revised first page](checkpoints/01-question-open.md) and [remaining details](plan/PENDING.md#p1-search-coverage). Resolve provider access first with read-only checks. Documentation and review may continue while the inventory is on hold.
 2. **CP1A.** Confirm the owner's goal and page approval privately, lock the approved page, check [access](#access-and-data) and obtain separate permission to begin the $0 inventory. No model calls. Documenting the split does not start the search.
 3. **CP1B.** After CP1A passes, return the coverage report and forecast to the owner. Verify separate cost approval, start authorization and working spending controls before screening. Pause if material gaps or cost issues remain.
 4. Only after CP1B passes may checkpoint 2 be considered. Every subsequent checkpoint requires its own approval, lock and start permission. Refer any stop or proposed change of goal to the owner.
