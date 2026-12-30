@@ -1,6 +1,6 @@
 # Design: how the test is built
 
-For the agent who builds it. **Nothing on this page has been built, except the scripts that make the records.** Why we do it this way stands in [PLAN.md](PLAN.md). How answers are scored stands in [scoring.md](scoring.md).
+Read the [amended goal](GOAL.md), [original plan](PLAN.md), [scoring](scoring.md) and [current state](../HANDOFF.md). This page describes implementation steps. Only the checkpoint results establish what has run.
 
 ## The whole test in one picture
 
@@ -26,8 +26,8 @@ These are the chores behind the [checkpoints](../checkpoints/README.md). "For" n
 
 | Step | What | For | Goes in | Comes out | Done when |
 |---|---|---|---|---|---|
-| S1 (CP1A) | [Inventory and cost](../checkpoints/01-question-open.md#cp1a) | 1 | Existing titles, search record and proceedings | Dated source counts, duplicate and version links, gaps, unique count and revised forecast | CP1A coverage and cost requirements are met with $0 spent and no model calls |
-| S1 (CP1B) | [Screen the literature](../checkpoints/01-question-open.md#cp1b) | 1 | Frozen CP1A inventory, approved price, two providers and call counter | Private decisions, full-text evidence, call log and safe summary | Apply the [decision rules](../checkpoints/01-question-open.md#pass-rule) after separate authorization. Only a pass allows checkpoint 2 to be considered |
+| S1 (CP1A) | [Targeted inventory](../checkpoints/01-targeted-review.md#cp1a) | 1 | Five framework papers, five repositories and two comparisons | Source manifest and forecast | All seven papers and five code versions identified and priced |
+| S1 (CP1B) | [Claude review](../checkpoints/01-targeted-review.md#cp1b) | 1 | Only seven public abstracts, $0.05 maximum | Private receipt ledger, primary-source checks and safe report | Apply the [v2 pass criteria](../checkpoints/01-targeted-review.md#pass-rule) |
 | S2 | Check and freeze the records. The cleaning is done (curated version 1) | 2 | Curated records | `records.jsonl`, frozen, with a checksum | Leftover e-mail addresses and phone numbers gone; about 160 names checked for private persons, and a name that is one replaced by a neutral label, so that the number of records stays the same; sister firms (other companies of the same group, which no question uses) left out; about 190 extra records set aside for the update in S8, taken from suppliers outside the main set |
 | S3 | Questions and key, written by a separate agent who neither tunes a system nor designs our own framework | 2 | Records, official company numbers; the made-up e-mails | 60 practice and 200 hidden questions with proofs; 60 of the hidden ones in two other wordings; 100 questions on the e-mails (all private) | A helper who has not seen the key answers all 200; at most 2% wrong; the owner checks 20, after checkpoint 3 has passed |
 | S4 | Complete the scoring program and gateway checks. Metering must work before the first CP1B call | 2, 3 | `scoring.md` | Code and 30 hand-made cases | All 30 cases score as expected |

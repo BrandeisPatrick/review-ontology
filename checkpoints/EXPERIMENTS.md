@@ -1,10 +1,10 @@
 # Planned experiments
 
-**Reading only.** All ten pages are on hold. [Order, estimated cost, caps, time and owner actions](README.md) apply to each entry. Read the linked **test** and **decision rules** together with the [locked goal](../plan/GOAL.md), especially its seven stop rules. These summaries carry no independent authority. [Open decisions](../plan/PENDING.md) have no effect until approved.
+**Index only.** Follow [current approvals](../HANDOFF.md#next-step), the [goal](../plan/GOAL.md) and the individual checkpoint rules. [Unresolved decisions](../plan/PENDING.md) are proposals.
 
 ## Shared design
 
-- **Before any work.** Follow [the handoff](../HANDOFF.md#next-step) and [rules](../AGENTS.md#at-every-checkpoint). Once authorized, use the [design steps](../plan/DESIGN.md#steps), [fixed versions](../plan/DESIGN.md#fixed-versions) and [scoring sheet](../plan/scoring.md). A stop returns the decision to the owner. A new study answering the question or a necessary change to the goal also stops the work.
+- **Before any work.** Apply [the handoff](../HANDOFF.md#next-step), [rules](../AGENTS.md#at-every-checkpoint), [fixed versions](../plan/DESIGN.md#fixed-versions) and [scoring sheet](../plan/scoring.md). Overlap alone no longer stops the test.
 - **Records.** The [private inventory](../work/DATA.md#start-here-the-curated-data-set) lists `dataset/records.jsonl` with 2,717 short Trafford Council records. The 1,242 practice records are a subset. Keep the 190 records in `dataset/update_records.jsonl` from other suppliers for the update only. Systems receive only `id` and `text`. SQL uses the same fields as tables. Never pass the private company links or answers to a tested system.
 - **Questions.** Follow the [fixed mix and proofs](../plan/PLAN.md#3-the-test). Separate practice and hidden questions by supplier. A supplier can appear in at most two hidden questions. Exclude untrusted company matches from linked questions and disclose this selection. The practice set must work on both record sizes. The hidden questions stay inaccessible to tuners and the in-house designer. The separate writer and independent validators handle the protected material. The owner privately checks 20 risky answers after 3. Tuners receive only counts from the hidden validation.
 - **Comparisons.** Use equal tuning allowances, the same ordered inputs and the [one-pass modes](../plan/scoring.md#settings-the-same-for-all) until the agent test. Route calls through the counter, including retries. Turn off saved replies. The [practice cut](../plan/PLAN.md#6-stages-cost-and-time) reduces tuning from ten to five tries and asks each practice question once. The [cost worksheet](../work/numbers/cost.txt) prices 30 questions per tuning setting. This is an estimate, distinct from scoring all 60.
@@ -12,12 +12,9 @@
 
 ## Search coverage
 
-**1 · S1 · [Test](01-question-open.md#test) · [Decision rules](01-question-open.md#pass-rule) · [Output](01-question-open.md#result)**
+**1 · S1** · [Targeted review](01-targeted-review.md#test) · [Decision rules](01-targeted-review.md#pass-rule) · [Result](01-targeted-review.md#result)
 
-- **CP1A — Inventory.** Follow the [entry checks](../HANDOFF.md#next-step). Use the [original titles](../work/search/frameworks/all_titles.csv), [search record](../paper/12-frameworks.md#1-search-record) and proceedings specified on [page 1](01-question-open.md#test). Prior private files are `raw_search/seen.json` and `raw_search/oa.json`. Reconcile all pages, duplicates, versions and missing abstracts. Deliver dated source counts, a unique inventory, gaps and a [revised cost forecast](README.md#money-and-time). No model calls or train/test split.
-- **CP1B — Screening.** After a 1A pass and separate cost and start approval, use two independent model providers for every eligible title and abstract. Read disagreements and potential matches in full. Keep the per-paper evidence and costs private. Record the safe summary, framework counts and [four-part decision](01-question-open.md#pass-rule). Return incomplete evidence or a stronger candidate to the owner. Only a completed pass brings checkpoint 2 up for review.
-
-Check [remaining specifications](../plan/PENDING.md#p1-search-coverage) before locking. Refresh the search before 6 and 10.
+1A fixes the seven papers, implementation versions, licences and budget. 1B asks Haiku about those abstracts and verifies the evidence using primary sources. The [older inventory](01-question-open.md#result) remains separate. Refresh related work before 6 and 10.
 
 ## Questions and scoring
 

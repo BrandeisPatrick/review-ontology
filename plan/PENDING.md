@@ -1,12 +1,10 @@
 # Decisions still open
 
-**P1 resolved for design. P2–P6 remain pending.** The [goal](GOAL.md), [original plan](PLAN.md) and [scoring rules](scoring.md) are unchanged. The owner alone can change the question, data, thresholds or budget. See [the hold and approval sequence](../HANDOFF.md#next-step). A decision about one item grants no other permission.
+**P1 revised. P2–P6 remain pending.** The [v2 goal](GOAL.md) and [handoff](../HANDOFF.md#next-step) govern the approved phases. Only the owner changes scope, controls, cutoffs or budget.
 
 ## P1 Search coverage
 
-**Approved and locked December 29, 2026.** The [search details](../checkpoints/01-question-open.md#search-details-for-both-parts) settle the cutoff, tracks, versions, missing evidence and comparable token use. The four criteria still apply together. [CP1A](../checkpoints/01-question-open.md#result) accounted for positions 151–172 of the current A9 results and produced a [revised forecast](../work/search/cp1a/README.md). Missing evidence and a forecast over the cap prevent a pass. [CP1B](../checkpoints/01-question-open.md#cp1b) needs a pass and separate approval.
-
-For context, the [published Samsung comparison](https://aclanthology.org/2026.findings-emnlp.1319.pdf) reports token use and score variation but lacks the standalone keyword opponent. Those measures differ from dollar cost and same-answer consistency. Formal screening remains due.
+The owner replaced the exhaustive two-provider screen with the [targeted seven-paper rule](../checkpoints/01-targeted-review.md). Overlap is welcome and the review cannot establish novelty. The [original inventory](../work/search/cp1a/README.md) remains paused, with gaps. Its screening cost is no longer in the active forecast.
 
 ## P2 No-record trials
 
@@ -44,8 +42,8 @@ These are gaps for a future researcher to resolve before the affected work. The 
 
 | Where | Still missing or unverified |
 |---|---|
-| 1B | The [counter](scoring.md#settings-the-same-for-all) must cover every screening call. Its implementation, tested limits and the exact provider versions are outstanding. |
-| 1A | The [inventory](../work/DATA.md#results) reconciles the current pages. The older rankings and screening history cannot be recovered from those pages. Resolve the remaining [source, text and date gaps](../work/search/cp1a/README.md#the-twelve-editions) before another decision. |
+| 1B | Check the [meter and actual run status](../HANDOFF.md#next-step) before each authorized request. No blind retry or eighth input. |
+| 1A | Keep the original unresolved list archived. The replacement scope is limited to the seven named papers and five implementations. |
 | 2 | Authorized private card and full manifest check, human name review, UK company-record licence version and frozen checksums. The [curation script](../work/scripts/v2_data/curate_dataset.py) requires private `draft_records/masks.json`, absent from the [public input list](../work/DATA.md#behind-it-drafts-and-input-files). Verify its presence privately. |
 | 2–3 | Questions, proofs, split IDs, alternate wordings, simulation seeds, scoring code and call counter. The 1% false-win check concerns one equal pair. The [plan's estimate across 20 comparisons](PLAN.md#3-the-test) is different. The 150-question stop floor leaves no permission to shrink the required 200. |
 | 3 | The [forecast](../work/numbers/checkpoint_odds.py) treats each of the 60 questions as one trial. The [cost model](../work/numbers/cost.py) prices three answers per question before cuts. Reconcile the assumptions with [averaging over tries](scoring.md#right-answer) before interpreting the odds. |

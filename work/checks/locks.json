@@ -16,5 +16,17 @@
   "sha256": "d42c976f4fa13f27e92ac855619588a5f1aa16c939d2a4cc8827283a9911c86f",
   "locked_on": "2026-12-29",
   "why": "Owner approved checkpoint 1 rules on 2026-12-29. Execution and spending require separate authorization."
+ },
+ {
+  "page": "plan/GOAL.md",
+  "sha256": "bb479bcbcff930401d74581d268f04809c5740055a5e475164ba75fe5a70ab25",
+  "locked_on": "2026-12-30",
+  "why": "Owner authorized business replication and a targeted review instead of exhaustive screening, 2026-12-30."
+ },
+ {
+  "page": "checkpoints/01-targeted-review.md",
+  "sha256": "28962942c03a423b3d5a672151605638271e716d6c67c7bc48d6428b6457c288",
+  "locked_on": "2026-12-30",
+  "why": "Owner authorized seven public abstracts on Haiku 5.5 with a five-cent ceiling and primary-source checks, 2026-12-30."
  }
 ]

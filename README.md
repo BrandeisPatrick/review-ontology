@@ -1,12 +1,12 @@
 # Are knowledge graphs worth the cost for business records?
 
-**Business benchmark · Phases 1 and 2 approved · $0 spent.** The [handoff](HANDOFF.md#next-step) records the active checkpoint 1 pause and the decision still needed. No benchmark results yet.
+**Business benchmark · Phases 1 and 2 approved.** The [current handoff](HANDOFF.md#next-step) tracks the targeted Claude review, costs and recovery checks. No benchmark results yet.
 
 ## Start here
 
 1. Read [AGENTS.md](AGENTS.md) for authority and privacy, then [HANDOFF.md](HANDOFF.md) for current status, missing access and the next decision.
-2. Read the [locked goal](plan/GOAL.md), the [checkpoint index](checkpoints/README.md) and [checkpoint 1](checkpoints/01-question-open.md). The [free inventory](checkpoints/01-question-open.md#cp1a) and the [literature screening](checkpoints/01-question-open.md#cp1b) have separate decisions.
-3. Check [unresolved decisions and missing specifications](plan/PENDING.md). Screening requires a coverage pass, an approved price and separate permission to start.
+2. Read the [locked goal](plan/GOAL.md), [checkpoint index](checkpoints/README.md) and [targeted review](checkpoints/01-targeted-review.md). The [original search](checkpoints/01-question-open.md#result) ended in a pause.
+3. Check [unresolved decisions](plan/PENDING.md). Preserve every lock and private evidence boundary before continuing.
 
 ## What the study would tell a buyer
 
