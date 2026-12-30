@@ -88,6 +88,8 @@ The initial private dispatch ledger was 5,524 bytes with 19 events, SHA-256 `21f
 
 The closed 1B ledger has 31 events and 9,298 bytes, SHA-256 `c1a94783b92a5568c8b96f0886fda4ad740fc85e20c6807c1fa1069b2444b1cd`. Its initial 19 events are unchanged. [Final totals](search/targeted/continuation.json) and [receipt accounting](search/targeted/README.md#closed-receipts) omit provider identifiers and private content. Use the [continuation verifier](scripts/targeted/continue_screen.py) offline. Do not rerun.
 
+The final [seven-paper reconciliation](search/targeted/evidence.md) is 15,942 bytes, SHA-256 `57a1d6c3069b1b192b0a796a98491724f228834f3dba0c92871bb8aa454e407a` at the #1B pass. The [closed audit](scripts/targeted/verify_closed.py) verifies both the private ledger and the public totals offline.
+
 ## Does not exist yet
 
 The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The records are not frozen yet.

@@ -60,7 +60,7 @@ Only the lead with verified original authorization and an armed record may selec
 
 ### Closed receipts
 
-December 30, 2026 UTC. All seven completed. Eight unique message receipts including one paid cutoff. No unknown charge or delivery. No further sends. Check offline with `python3 -I -B work/scripts/targeted/continue_screen.py` in the original environment. The old dispatch record and the first price estimate are historical.
+December 30, 2026 UTC. All seven completed. Eight unique message receipts including one paid cutoff. No unknown charge or delivery. No further sends. Check the [final ledger, elapsed time and all eight prices](../../scripts/targeted/verify_closed.py) in the original environment with `python3 -I -B work/scripts/targeted/verify_closed.py`. The old dispatch record and the first price estimate are historical.
 
 | Paper | Attempt | Status | Input | Output | Seconds | USD at list price |
 |---|---:|---|---:|---:|---:|---:|

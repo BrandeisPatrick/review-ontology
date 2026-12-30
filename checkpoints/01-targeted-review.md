@@ -72,3 +72,15 @@ December 30 UTC. The owner authorized [one retry per confirmed cutoff](01-trunca
 ### Screening complete
 
 Seven complete candidate screens, one paid cutoff and zero unresolved deliveries. All eight [receipts](../work/search/targeted/README.md#closed-receipts) verified individually against the same ledger. The six additional responses cost $0.0014722, bringing the total to $0.0020239. Screening is closed. Final evidence review and the 1B decision follow separately.
+
+### Evidence for the 1B decision
+
+Seven usable screens matched to seven full papers, with qualifications [by source](../work/search/targeted/evidence.md#abstract-check). Five pinned static audits cover code, examples, dependencies, tests and licences. No supplier question or framework ran. The seven comparisons justify testing both search controls and an ordinary database. They give no supplier ranking or break-even estimate. The tender-specific lead remains abstract-only. The scope is a focused replication review and makes no claim of complete procurement coverage.
+
+Settings differed for the six later calls. Five screens went over the suggested length. All addressed the required content. No call was replaced for style. The only replacement was for the verified incomplete output, and its cost is included. No model scores are used as evidence. Availability of CPU implementations, usage rights for downstream components, actual supplier record quality and measured local costs remain to be checked at their own gates. No paid request remains in progress.
+
+### Final 1B decision
+
+**Pass · December 30 UTC.** Seven complete screens, seven independently checked full papers and five pinned implementation audits satisfy the targeted scope. The lead verified the private receipts against the public totals. Both fresh independent checks covered the public results. A separate goal check found no drift. The remaining risks concern implementation and local measurements. No material evidence gap prevents moving to the design and data checks of #2.
+
+Keep standalone keyword retrieval, combined retrieval with reranking and ordinary SQL. Study agent effects separately. Published results can inform the design but cannot rank the five on suppliers, validate the proposed method or establish a local return. Preserve the historic inventory pause and the earlier paid cutoff. No repeat screening.

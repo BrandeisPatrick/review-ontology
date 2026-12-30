@@ -1,6 +1,6 @@
 # Checkpoints and experiments
 
-**Roadmap approved for phases 1 and 2.** [Targeted 1A and 1B](01-targeted-review.md) approved, locked and authorized to start within five cents. The [original pause](01-question-open.md#result) remains historical. No later checkpoint has run. [Handoff](../HANDOFF.md#next-step) controls authorization.
+**Roadmap approved for phases 1 and 2.** [Targeted 1A and 1B](01-targeted-review.md#final-1b-decision) passed at $0.0020239 total including the cutoff. The [original pause](01-question-open.md#result) remains historical. No later checkpoint has run. [Handoff](../HANDOFF.md#next-step) controls authorization.
 
 Phase 1 groups design (#1A and #1B), implementation (#2), evaluation (#3–4) and a practice measurement (#5). Phase 2 covers the hidden comparison (#6), diagnosis (#7), transfer (#8) and agent test (#9). The phase numbers leave the original study IDs unchanged. A pilot cannot establish a winner. Additional model comparisons and the ontology study need a separate decision.
 
@@ -28,7 +28,7 @@ Read in order. A dependency in this table never substitutes for the owner gate. 
 
 The estimates above are rounded model-call costs. [The goal](../plan/GOAL.md) limits 1–5 together to **$50**, 6–8 together to **$200**, and the total to **$250**. The agent in 9 has a separate **$16** ceiling. The report in 10 budgets **$0** in calls. No rental or training. See the [current authorization](../HANDOFF.md#where-we-are) for the approved limits and active hold.
 
-**Current forecast.** The [historical worksheet](../work/numbers/cp1a.py) gives $41.766213 for #2–5 in the middle case. Adding the full $0.05 for the seven abstracts gives $41.82, or $48.09 after a 15% reserve. The $18.22 estimate for broad screening and $59.99 practice forecast in the [old run](../work/search/cp1a/README.md#cost-and-time) were never charges. Include failed attempts, rechecks, rebuilds and any refresh costs in future forecasts. Keep the conditional #7 calculation separate and the #9 ceiling outside the $250 total.
+**Current forecast.** The [historical worksheet](../work/numbers/cp1a.py) gives $41.766213 for #2–5 in the middle case. Adding the [actual $0.0020239](../work/search/targeted/README.md#closed-receipts) for screening gives $41.77, or $48.03 after a 15% reserve. The $18.22 estimate for broad screening and $59.99 practice forecast in the [old run](../work/search/cp1a/README.md#cost-and-time) were never charges. Include failed attempts, rechecks, rebuilds and any refresh costs in future forecasts. Keep the conditional #7 calculation separate and the #9 ceiling outside the $250 total.
 
 No checkpoint has a wall-clock deadline. The [eight-hour build limit and fallback](../plan/PLAN.md#2-the-five-frameworks-and-how-we-picked-them) apply to builds. Checkpoint 4 would measure speed before any completion estimate. The times below estimate owner effort.
 
