@@ -84,6 +84,8 @@ Use the [seven-source manifest](search/targeted/sources.json), [price and contro
 
 The [public comparison](search/targeted/evidence.md) at the first 1B pause is 13,667 bytes, SHA-256 `0b39b6768b148fe98617301843fc493d2afe9479803ab8329c77b1e223444c73`. The [31-path audit record](search/targeted/code.json) is 4,713 bytes, SHA-256 `5fd2bf791a2beeab5bd3a0fee9c1d98f0d0467fb5d75d6d732454bb2a55e895f`. Resolve against the same commit as this entry.
 
+The initial private dispatch ledger was 5,524 bytes with 19 events, SHA-256 `21fa53b26a806f9c916caf6c48c017bbc4f32afd97f1a4d01d8f1f60062eb1e7`. Each of the nine private receipts is registered by checksum in that ledger. The [read-only receipt check](scripts/targeted/audit_first.py) verifies the paused state. Neither the digest nor a successful offline check authorizes a repeat.
+
 ## Does not exist yet
 
 The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The records are not frozen yet.
