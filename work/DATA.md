@@ -50,10 +50,27 @@ The sources and licences behind our own records stand in [paper/16-data.md](../p
 
 ## Results
 
-CP1A uses private local storage outside the versioned tree, in the project Git directory under `cp1a.CArVKB5z/private/`. This is temporary storage in the working environment. No private results have been uploaded. Only the literature inventory and cost forecast are in progress. No framework has been measured.
+The CP1A run directory is inside this project's Git directory at `cp1a.CArVKB5z/`. All private CP1A paths here are relative to its `private/` directory, outside the versioned tree. Storage is local and temporary. No private results were uploaded. Preserve this directory. A clone alone cannot reproduce the receipts. No framework has been measured.
+
+The December 30 snapshot is closed for audit. CP1A paused. The [report](search/cp1a/README.md) and [cost worksheet](numbers/cp1a.py) use aggregate counts only. The private file ledger lists every stored path, size and SHA-256, including the source evidence, request log, exclusion reasons, input manifests, programs, version links and run scripts. Hashes cover stored bytes including compression. Decoded responses were separately verified against `logs/http.jsonl`. Use `python3 -B private/code/seal.py verify` from the run directory. Rebuild only on a separate copy with the same evidence, using `bash private/code/compile.sh NEW_LABEL final` with a fresh label and the matching draft export in `source/`.
+
+**Rights and tools.** Public bibliographic sources and the owner's earlier search metadata were used only for this inventory. OpenAlex, DBLP and DataCite provide open metadata under CC0. Crossref bibliographic facts are open. Abstracts, workshop programs, author manuscripts, conference materials and publisher content have separate rights. Access through arXiv or a catalog grants no general right to redistribute full text. Keep the receipts private and check item permissions before any further use. Local tools included CPython 3.12.14 under the PSF licence, lxml 6.1.1 under BSD-3-Clause, Poppler pdftotext 25.03.0 under GPL-2.0-or-later and Git 2.56.1 under GPL-2.0.
 
 | What | Where |
 |---|---|
+| CP1A sealed file ledger, 11,107 files | Private `reports/final/ledger.jsonl.gz`, 532,834 bytes, SHA-256 `2e287f62754d7997b8bf7c60f5a1648f51847b93b0aaf14dfbcefc4f61cbc812` |
+| CP1A receipt audit | Private `reports/final/summary.json`, 1,229 bytes, SHA-256 `a8b923c55525c371c2f5a1a7c9ce5beb1765e0ddf6c6b430f476af2ab68547f9` |
+| CP1A inventory counts | Private `analysis/inventory-counts.json`, 10,517 bytes, SHA-256 `5403fa6b5b5c3351517b0aeb60052f1018ed43a6a3b7a8fb07420fe97a314f24` |
+| CP1A edition and workshop coverage | Private `analysis/edition-coverage.json`, 14,842 bytes, SHA-256 `776ea1b824537ad5ed710a0105c1e8a13792f34cf5da9998eb5708cdcc69a393` |
+| CP1A source mapping | Private `analysis/source-map.jsonl.gz`, 848,066 bytes, SHA-256 `d4b2274b0590510a72152574b9a9013e1c02f8c839394b1625bea027679d92c0` |
+| CP1A screening units awaiting review | Private `analysis/screening-units.jsonl.gz`, 28,328,430 bytes, SHA-256 `c53e4cda45007493ee36173bcae5362824095a813b7c847e2fd005be14aa08e3` |
+| CP1A duplicate groups | Private `analysis/exact-duplicates.jsonl.gz`, 36,600 bytes, SHA-256 `8a74802bffe5fff3b0b8163a06f4db25486d155d3d596465ed57878cb4b5088a` |
+| CP1A exclusions | Private `analysis/exclusions.jsonl.gz`, 154,879 bytes, SHA-256 `f11b1205c7c6e50f76d17ec0fe6c42fc34d3b1180f9e67eb0f759387da189df7` |
+| CP1A outstanding checks | Private `analysis/unresolved.jsonl.gz`, 587,451 bytes, SHA-256 `508ee2fd23a50145888e8f5e7d1fcfd283adfd674cd4cc04f736a334da2bac1d` |
+| CP1A independent count and cost audit | Private `analysis/accounting-checks.json`, 1,379 bytes, SHA-256 `b6291d28fe6b42ddf9e3e220d3292488b7e4001f446580f3539041ff89e45e0a` |
+| CP1A unrounded projections | Private `analysis/price.json`, 28,933 bytes, SHA-256 `51665ae1616d6c50e0f491893a2ca07be78d7defb2f39375c8e69d61b0b248af` |
+| CP1A aggregate report | Draft `work/search/cp1a/README.md`, 15,379 bytes, SHA-256 `5d77b93272d634ef84e9230381dea9e9edde83d95f0b6063ebaf66ac82515c92` |
+| CP1A offline worksheet | Draft `work/numbers/cp1a.py`, 5,488 bytes, SHA-256 `e9d4caf02c14b5ecf2a1e7bd72c77a35873fc41a5f451ee2e9110b3fa4c4402b` |
 | CP1A frozen scope | `freeze/scope.json` in private storage, 20,348 bytes, SHA-256 `bdfae3790a9bbd1315c6c645bb52c553da63d0b4ed797d12c4da0e0d201de975` |
 | CP1A first estimate, incomplete | Private `reports/initial/manifest.json`, 2,612 bytes, SHA-256 `06554cd2a6bd5ec7d914c74367b23c33d3a38d6507e3a9bb7cc4e04c573d34d4`. Use for recovery only |
 | CP1A second estimate, incomplete | Private `reports/reconciled/manifest.json`, 1,150 bytes, SHA-256 `fb536ec3a1ccc374ef165f379d463e6f93551e9652c1f2b33c992911f70ae9cd`. Use for recovery only |

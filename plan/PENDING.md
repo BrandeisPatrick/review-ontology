@@ -4,9 +4,9 @@
 
 ## P1 Search coverage
 
-**Approved and locked December 29, 2026.** The [search details](../checkpoints/01-question-open.md#search-details-for-both-parts) settle the cutoff, tracks, versions, missing evidence and comparable token use. The four criteria still apply together. [CP1A](../checkpoints/01-question-open.md#cp1a) must reconcile the A9 shortfall (172 found, 150 collected) and produce a new forecast. Neither has been completed. [CP1B](../checkpoints/01-question-open.md#cp1b) needs separate approval after the inventory.
+**Approved and locked December 29, 2026.** The [search details](../checkpoints/01-question-open.md#search-details-for-both-parts) settle the cutoff, tracks, versions, missing evidence and comparable token use. The four criteria still apply together. [CP1A](../checkpoints/01-question-open.md#result) accounted for positions 151–172 of the current A9 results and produced a [revised forecast](../work/search/cp1a/README.md). Missing evidence and a forecast over the cap prevent a pass. [CP1B](../checkpoints/01-question-open.md#cp1b) needs a pass and separate approval.
 
-For context, the [published Samsung comparison](https://aclanthology.org/2026.findings-emnlp.1319.pdf) reports token use and score variation but lacks the standalone keyword opponent. Those measures differ from dollar cost and same-answer consistency. A formal search remains due.
+For context, the [published Samsung comparison](https://aclanthology.org/2026.findings-emnlp.1319.pdf) reports token use and score variation but lacks the standalone keyword opponent. Those measures differ from dollar cost and same-answer consistency. Formal screening remains due.
 
 ## P2 No-record trials
 
@@ -45,7 +45,7 @@ These are gaps for a future researcher to resolve before the affected work. The 
 | Where | Still missing or unverified |
 |---|---|
 | 1B | The [counter](scoring.md#settings-the-same-for-all) must cover every screening call. Its implementation, tested limits and the exact provider versions are outstanding. |
-| 1A | Earlier screening history is missing. Record the inventory location and version rules. The [arXiv script](../work/search/frameworks/arxiv.py) caps each query and [OpenAlex](../work/search/frameworks/openalex.py) reads two pages. Reconcile all pages against dated totals before relying on either. |
+| 1A | The [inventory](../work/DATA.md#results) reconciles the current pages. The older rankings and screening history cannot be recovered from those pages. Resolve the remaining [source, text and date gaps](../work/search/cp1a/README.md#the-twelve-editions) before another decision. |
 | 2 | Authorized private card and full manifest check, human name review, UK company-record licence version and frozen checksums. The [curation script](../work/scripts/v2_data/curate_dataset.py) requires private `draft_records/masks.json`, absent from the [public input list](../work/DATA.md#behind-it-drafts-and-input-files). Verify its presence privately. |
 | 2–3 | Questions, proofs, split IDs, alternate wordings, simulation seeds, scoring code and call counter. The 1% false-win check concerns one equal pair. The [plan's estimate across 20 comparisons](PLAN.md#3-the-test) is different. The 150-question stop floor leaves no permission to shrink the required 200. |
 | 3 | The [forecast](../work/numbers/checkpoint_odds.py) treats each of the 60 questions as one trial. The [cost model](../work/numbers/cost.py) prices three answers per question before cuts. Reconcile the assumptions with [averaging over tries](scoring.md#right-answer) before interpreting the odds. |

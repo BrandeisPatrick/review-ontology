@@ -1,12 +1,12 @@
 # Handoff
 
-**Local documentation draft · December 29, 2026.** Update this page with the work. The public base is `main` at `693c7c558c033b1352fe7d20324b63d73bcc7d4b`. Keep this draft on a separate local branch. Leave `main` and the older `project` branch alone. No push, pull request or publication is authorized.
+**Local research draft · December 30, 2026.** Update this page with the work. The public base is `main` at `693c7c558c033b1352fe7d20324b63d73bcc7d4b`. Keep this draft on a separate local branch. Leave `main` and the older `project` branch alone. No push, pull request or publication is authorized.
 
 ## Where we are
 
-**Checkpoint 1 locked. CP1A in progress.** The owner reconfirmed the [goal](plan/GOAL.md) on December 29, 2026. The [plan](plan/PLAN.md) is unchanged. The owner confirmed a $50 Anthropic workspace limit and authorized only the free inventory. CP1B, inference and all framework tests remain on hold. Spending is $0. Checkpoints 2–10 remain proposals.
+**Checkpoint 1 locked. [CP1A paused](checkpoints/01-question-open.md#result).** The owner reconfirmed the [goal](plan/GOAL.md) on December 29, 2026. The [plan](plan/PLAN.md) is unchanged. The owner confirmed a $50 Anthropic workspace limit and authorized only the free inventory. CP1B, inference and all framework tests remain on hold. Spending is $0. Checkpoints 2–10 remain proposals.
 
-An initial literature search, framework shortlist, curated data v1, scoring design and cost calculations exist. The search is incomplete. The records are unfrozen. Earlier installations lacked some required libraries and did not establish that any system runs. See [what exists](work/DATA.md#results), [the experiment index](checkpoints/README.md) and [open issues](plan/PENDING.md).
+An initial literature search, framework shortlist, curated data v1, scoring design and cost calculations exist. The [December 30 inventory](work/search/cp1a/README.md) is frozen for audit. Coverage remains incomplete. The business records are unfrozen. Earlier installations lacked some required libraries and did not establish that any system runs. See [what exists](work/DATA.md#results), [the experiment index](checkpoints/README.md) and [open issues](plan/PENDING.md).
 
 ## Research priorities
 
@@ -27,9 +27,9 @@ Use the [Research skill](.claude/skills/research/SKILL.md#run-a-long-research-se
 
 ## Next step
 
-1. Follow [AGENTS.md](AGENTS.md). Read the [goal](plan/GOAL.md), [index](checkpoints/README.md) and [approved page](checkpoints/01-question-open.md). The [search rules](checkpoints/01-question-open.md#search-details-for-both-parts) are fixed. Continue only the authorized metadata and cost work. Keep the cutoff at December 28, 2026 UTC.
-2. **CP1A.** The [entry checks](#access-and-data) for the $0 inventory are complete. Resume from the [inventory](work/DATA.md#results) and private request log. All 12 editions have initial records. All current arXiv and OpenAlex query pages are accounted for. The original OpenAlex rankings cannot be reconstructed from the archive. The interim forecast exceeds the practice cap. The catalog reconciliation, public release checks and KDD follow-up are recorded. The only collection still running is the rate-limited ICLR and NeurIPS program check. Avoid duplicate requests. Resume at the private continuity note beside the run logs. Recalculate using the finished pages, freeze the receipts and independently review the result. Earlier estimates are superseded as collection advances. No pass has been recorded. No model calls or purchases. A page approval is distinct from a run decision.
-3. **CP1B.** After CP1A passes, return the coverage report and forecast to the owner. Verify separate cost approval, start authorization and working spending controls before screening. Pause if material gaps or cost issues remain.
+1. **Wait for the owner.** Follow [AGENTS.md](AGENTS.md). Read the [goal](plan/GOAL.md), [index](checkpoints/README.md), [approved page](checkpoints/01-question-open.md) and [inventory report](work/search/cp1a/README.md). Nothing is authorized to resume. Hold the December 28, 2026 UTC cutoff, scope and spending limits fixed.
+2. **CP1A paused.** The middle forecast for 1–5 is $59.99 before reserve and $68.99 with reserve. The 2026 NeurIPS proceedings, archival workshop coverage, historical query ranks, texts and first release dates remain incomplete. Recommend resolving the evidence before reconsidering funding. Any further work needs owner direction. Preserve the private [sealed inventory](work/DATA.md#results) unchanged. Verify it with `python3 -B private/code/seal.py verify` from its run directory. Use a separate dated inventory for any authorized repair. A change to scope, a rule or a limit needs explicit owner approval.
+3. **CP1B on hold.** After a CP1A pass, return coverage and price to the owner. Verify separate cost approval, start authorization, provider readiness and working spending controls before screening. A workspace limit does not release funds.
 4. Only after CP1B passes may checkpoint 2 be considered. Every subsequent checkpoint requires its own approval, lock and start permission. Refer any stop or proposed change of goal to the owner.
 
 Do not screen papers, write test questions, start a framework, make inference calls, train, spend, rent, accept terms, create accounts, contact people, delete or release material. Keep credentials and verbatim owner decisions out of repository files, command arguments and logs.
@@ -67,4 +67,4 @@ Do not screen papers, write test questions, start a framework, make inference ca
 
 ## What still runs
 
-Only the in-session CP1A inventory. The hourly check ended on December 28, 2026, at 10 AM New York time and was removed. No machine is rented and no scheduled job is running.
+Nothing. All CP1A collection and verification commands ended. The hourly check ended on December 28, 2026, at 10 AM New York time and was removed. No machine is rented and no scheduled job is running.

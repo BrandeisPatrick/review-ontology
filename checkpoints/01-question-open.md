@@ -1,6 +1,6 @@
 # 1. Is our question still open?
 
-**Rules approved and locked · December 29, 2026.** CP1A and CP1B are parts of one checkpoint. Only CP1A has started. Rule approval alone grants no permission to run or spend. See [owner decisions and limits](README.md#what-we-need-from-the-owner) and the [handoff](../HANDOFF.md#next-step).
+**Rules approved and locked · December 29, 2026.** CP1A and CP1B are parts of one checkpoint. CP1A paused. CP1B has not started. Rule approval alone grants no permission to run or spend. See [owner decisions and limits](README.md#what-we-need-from-the-owner) and the [handoff](../HANDOFF.md#next-step).
 
 ## Question
 
@@ -72,13 +72,14 @@ Keep the dated inventory, cost calculation, individual screening decisions, full
 
 ## Result
 
-- **CP1A** — In progress. Search instructions frozen before retrieval. All 977 prior title rows are mapped to the earlier metadata. The initial middle forecast exceeds the $50 cap even before reserve. Source and version checks are incomplete. No pass.
-- **CP1B** — Pending. No screening verdict yet.
+- **CP1A · December 30, 2026 UTC.** The [inventory and cost report](../work/search/cp1a/README.md) covers all 977 earlier rows and checks both years for all six venues. It retains 53,436 candidate versions and unresolved entries. 1,507 lack usable text. The 2026 NeurIPS proceedings, workshop coverage, earlier OpenAlex ranks and many first public dates remain unverified. No novelty finding.
+- **Cost.** The inventory cost $0. Screening alone is estimated at $18.22. The middle forecast for 1–5 is $59.99 before reserve and $68.99 with 15% reserve. No cost reductions were applied. Paid full-text access needs are unknown.
+- **CP1B** remains unstarted. No eligibility decisions or research model calls.
 
 ## Decision
 
-Pending for both parts. After review, record the date, decision, reason and decision maker for each part without private approval text.
+**Pause · December 30, 2026 UTC.** The researcher applied the approved CP1A rule. Passing requires an accounted-for search with no material gap and a priced screening plan within the practice budget for 1–5. A qualifying paper could be missing. The base estimate also exceeds the $50 limit for 1–5. Either issue prevents a pass. The duplication test remains open.
 
 ## Next
 
-Complete only the free inventory. Follow the [authorization sequence](../HANDOFF.md#next-step). A CP1A pass cannot start CP1B. A CP1B pass cannot start checkpoint 2.
+Return the gaps and options to the owner. Keep scope and limits fixed. [Further work](../HANDOFF.md#next-step) requires a separate decision. Screening requires a 1A pass, price approval, explicit start permission and verified provider and cost controls. No later checkpoint starts automatically.
