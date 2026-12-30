@@ -28,5 +28,11 @@
   "sha256": "28962942c03a423b3d5a672151605638271e716d6c67c7bc48d6428b6457c288",
   "locked_on": "2026-12-30",
   "why": "Owner authorized seven public abstracts on Haiku 5.5 with a five-cent ceiling and primary-source checks, 2026-12-30."
+ },
+ {
+  "page": "checkpoints/01-truncation.md",
+  "sha256": "17c150128210e96f586184c3799f3fcbc23b36cf606a4d1d89b205267be62bee",
+  "locked_on": "2026-12-30",
+  "why": "Owner authorized a single retry of a confirmed cutoff per public abstract, December 30 2026 UTC. Preserve original receipts and price limits."
  }
 ]

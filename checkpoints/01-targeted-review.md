@@ -64,3 +64,7 @@ Keep only public references, hashes, a safe comparison, the reproduction procedu
 Seven full papers checked, five official implementations inspected without execution. The [evidence table](../work/search/targeted/evidence.md) records comparable figures within each paper, contrary evidence, costs, update and identity risks and missing supplier measures. The procurement lead remains abstract-only. Existing results support keeping keyword, combined retrieval and ordinary SQL. They cannot rank these systems on council suppliers. The proposed method remains untested.
 
 **1B stays paused.** Two independent checks and a separate goal check support this interim status. Only one of seven complete screens. No exception to the dispatch rule has been applied. The two accepted requests used 5.258 seconds of call time. No further spending, no framework run and no advance to #2.
+
+### Continuation decision
+
+December 30 UTC. The owner authorized [one retry per confirmed cutoff](01-truncation.md), including the documented HippoRAG 2 cutoff. Preserve earlier receipts, pause and limits. The completed GraphRAG screen stands. The original locked text above remains intact.
