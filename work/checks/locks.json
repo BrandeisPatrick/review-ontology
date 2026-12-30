@@ -34,5 +34,11 @@
   "sha256": "17c150128210e96f586184c3799f3fcbc23b36cf606a4d1d89b205267be62bee",
   "locked_on": "2026-12-30",
   "why": "Owner authorized a single retry of a confirmed cutoff per public abstract, December 30 2026 UTC. Preserve original receipts and price limits."
+ },
+ {
+  "page": "checkpoints/02-record-inspection.md",
+  "sha256": "38b8458cf519310dfe7dda1ac2e037f0b21457d6fa6d7c56fde1425531261667",
+  "locked_on": "2026-12-30",
+  "why": "Approved Phase 1 routine work, 2026-12-30 UTC. Existing S2 read-only inspection only. No change to criteria, use or cost."
  }
 ]

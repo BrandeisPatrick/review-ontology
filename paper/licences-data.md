@@ -58,3 +58,9 @@ Text: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 | Enron | No licence; private mail of real people |
 | KramaBench, CleanML, WDC Products, DeepMatcher data | No licence found for the data |
 | SEC EDGAR, SAM.gov, TED notice, NHTSA, NC voter, JRC, 311 | Terms NOT CHECKED |
+
+## Companies House follow-up on December 30, 2026
+
+The [Basic Company Data catalogue](https://www.data.gov.uk/dataset/4462e41a-7413-4359-97f5-420b6ca5f9c0/basic-company-data) identifies Creative Commons Attribution. Its [generic licence link](https://opendefinition.org/licenses/cc-by/) points to an overview of 4.0 and full texts for several versions. The catalogue itself does not state a version. The footer licence for the web page cannot resolve this.
+
+[Companies House guidance for data products](https://www.gov.uk/guidance/companies-house-data-products) and [the copyright statement, sections 2.2 and 3](https://www.gov.uk/government/publications/companies-house-accreditation-to-information-fair-traders-scheme/public-task-copyright-and-crown-copyright) distinguish public register information from guidance. The provider does not impose additional use restrictions on the register information. Users remain responsible for privacy and third-party rights. Attribute Companies House, avoid Crown insignia, and keep the version and applicable rights open for review before sharing or provider transmission. This records published guidance. No redistribution permission has been inferred.

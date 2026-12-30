@@ -1,6 +1,6 @@
 # 2. Do our questions need linked records, and is our scoring right?
 
-**Status: proposed on December 28, 2026.** Not approved by the owner, not started. Order, cost and what the owner must do: [README.md](README.md).
+**Design review · December 30, 2026.** Phase 1 is approved. Only the read-only [S2 record inspection](02-record-inspection.md) is scheduled. The trial count below is proposed. No freeze, question writing, simulation or model check has run. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
 
 ## Question
 
@@ -12,29 +12,33 @@ At least 9 in 10 linked questions cannot be answered once a needed record is mis
 
 ## Test
 
-All practice and hidden questions are written, with their mix of kinds fixed, **before any AI answers one.** So no score can shape them.
+**Readiness first.** Verify the [curated sources](../work/DATA.md#start-here-the-curated-data-set) and masking inputs against the full private manifest. Compare counts, record IDs and key links, the 1,242 practice rows inside 2,717 main records, 190 update rows and separation of their suppliers. Exclude sister-firm data. Check contact details, flag doubtful identities and near copies and finish the required human name review and masking before freezing by checksum. No raw record or key in Git. Any unresolved issue affecting privacy, eligibility, permissions or integrity blocks use of affected data. A correct digest alone cannot clear privacy.
+
+**Question writing.** The owner must first review 20 private business examples. The independent writer needs the frozen records and the owner's exclusions. Use the [approved question mix and proofs](../plan/PLAN.md#3-the-test). Fix all 60 practice and 200 hidden questions, answers and proofs before any AI answers one. Verify practice answers against both record sizes. Keep question supplier sets disjoint and cap each supplier at two hidden questions. Before allocating the set, verify that the distinct firms can support all question categories and both constraints. Maintain proofs and a replacement history privately. Each replacement must match its original category, pass the same checks and preserve the fixed sample. Never replace based on later benchmark scores.
 
 A separate agent runs this check. Whoever tunes the systems or designs our own framework sees only the counts, never the hidden questions.
 
-**(a) Really linked?** A program checks that no single record holds both the thing asked about and the answer. Then an AI gets each linked question with one needed record missing, each in turn, 3 tries.
+**(a) Really linked?** A program checks that no single record holds both the thing asked about and the answer. Then an AI gets each of the 119 linked questions (24 practice and 95 hidden) with one needed record missing, each in turn, three fresh tries per omission. Check for duplicate records giving away the same fact. Count a failed question only once even when more than one omission fails.
 
-**(b) Known by heart?** It gets every question that has an answer once more, with no record at all.
+**(b) Known by heart?** The [proposed clarification](../plan/PENDING.md#p2-no-record-trials) is to run one additional condition with no records. For each of the 220 answerable questions (50 practice and 170 hidden), use three fresh tries. The 40 deliberately unanswerable items are excluded from this check. Three trials implement the existing two-of-three rule and match the [cost worksheet](../work/numbers/checkpoint_odds.py).
 
-**(c) Right key?** A helper who has not seen the key answers all 200 from the sources. The owner checks 20, picked from the riskiest name matches; this part closes after 3.
+**(c) Right key?** A helper without access to the key answers all 200 hidden questions from the sources. Resolve discrepancies at the source. Record original errors before correcting them. The owner checks 20 of the riskiest name matches after #3 passes. This second audit is separate from reviewing the 20 examples. It remains open until complete.
 
-**(d) Right scoring?** The program scores 30 hand-made cases, then made-up answers for all 200 questions, with our middle guess of noise.
+**(d) Right scoring?** Test the [scorer](../plan/scoring.md) on 30 independently specified hand-made cases. Use synthetic paired results on 200 questions per draw at the [middle noise assumptions](../work/numbers/power.py), one pair at a time. Keep the original decision rule. Before simulation record the generator, seeds, grouping, three-build variation and uncertainty calculation. Run the actual grouped resampling and build-variance calculation from the scorer. A normal approximation is insufficient for this check. Do not choose a seed or change a threshold in response to a result.
+
+**Timing and money.** Checks of files and local code cost $0 in model use. Before paid checks verify the gateway, budget and permissions. Use Claude Haiku 5.5, low effort, no saved answers for repeats, separate calls and metering of every attempt. With 3.5 records per longer question the initial omissions and no-record checks total (16 × 2 + 8 × 3.5 + 65 × 2 + 30 × 3.5 + 220) × 3 = 1,545 calls. The middle estimate is $0.88374, including the worksheet retry allowance. Price replacements, separate helpers and any repairs before use. No deadline. The owner estimates are 10 minutes for sample review and 20 for the later answers. No measured runtime yet.
 
 ## Pass rule
 
-**(a) and (b)** A question that is still answered right in 2 of 3 tries is replaced.
+**(a) and (b)** Replace a question if any omission or the no-record condition yields at least two correct answers in three tries. A single-record shortcut also invalidates a linked question. Report first-round failures before replacement. More than a quarter of 119 means at least 30 distinct failed linked questions on (a). The nine-in-ten prediction is separate from this rule. Incomplete checks are unresolved, never evidence of a valid question.
 
-**(c)** At most 2% of the key is wrong.
+**(c)** At most 2% of the key is wrong (four of 200). Resolve all known errors even when within tolerance. Apply the [single whole-key repair and minimum coverage rules](../plan/GOAL.md).
 
-**(d)** All 30 cases are right. In 1,000 draws, two equal systems are called "better" at most 1% of the time, and one that is 20 points better at least 95%.
+**(d)** All 30 cases are right. In 1,000 draws per scenario, at most 10 false better verdicts for a prespecified equal pair, and at least 950 correct better verdicts for a 20-point lead. These are per-pair checks. No family-wide rate is inferred.
 
 | Outcome | What it means |
 |---|---|
-| Go on | All pass |
+| Go on | All pre-practice checks pass. The 20-answer audit remains pending until after #3. Do not close #2 without it |
 | Change | More than a quarter of the linked questions fail (a): rewrite the recipe, not only the question. One wrong answer among the owner's 20: recheck the whole key |
 | Stop | Key over 2% wrong after one repair (stop rule 3), or fewer than 150 provable questions or 50 suppliers (stop rule 4) |
 
@@ -55,4 +59,4 @@ Empty. Later: go on, change or stop, with the date, the reason and who decided.
 
 ## Next
 
-First step, after the owner's word to start: check and freeze the curated records (S2 in `plan/DESIGN.md`), then write the questions with their proofs before any AI answers one. On "go on": checkpoint 3.
+First verify the [record inventory and privacy](../plan/DESIGN.md#steps) under S2. Keep question writing on hold until the owner review and data freeze. Checkpoint 3 depends on the pre-practice checks. No hidden run follows directly from this page.
