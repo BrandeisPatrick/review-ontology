@@ -1,0 +1,10 @@
+{
+  "study": "1B v2, 2026-12-30",
+  "manifest": "1b7fd45c429d7d0ce18a8247ddbf83dd65cb2bc2d08cb4292ffeaae54efc94be",
+  "packets": "1e038b672a4f1d249fdbe1539ccccb08c481bc34576f7bcfaf821f932d808be8",
+  "ledger_identity": "57866957dedf3bc80c32029fb0c702b063bd09a34699d249c7dfed824afc7267",
+  "runner_sha256": "fd64a5b50eec37db09b974892af12c8d6f8c0d7044e6e97f56d4354607e2694a",
+  "model": "claude-haiku-5-5",
+  "nano_usd_cap": 50000000,
+  "status": "armed"
+}

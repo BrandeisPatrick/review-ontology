@@ -1,0 +1,152 @@
+[
+  {
+    "id": "graphrag",
+    "url": "https://arxiv.org/abs/2404.16130v2",
+    "pdf": "https://arxiv.org/pdf/2404.16130v2",
+    "paper_rights": "CC BY 4.0",
+    "code": {
+      "repository": "https://github.com/microsoft/graphrag",
+      "ref": "v3.3.0",
+      "revision": "5faaaf4f5685fa2056fa8c3bf9342cb089f2942f",
+      "date": "2026-10-08T18:24:13Z",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "files": {
+        "README.md": "eb7d564ece1b898600feec8261a96e7d9e1d1d88",
+        "LICENSE": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+        "packages/graphrag/graphrag/query/structured_search/local_search/mixed_context.py": "ad5d2888b9687b754d78f4e3559c01d912231467",
+        "packages/graphrag/pyproject.toml": "6c2ec4efd729245fb917f7a206f9f160805fdad6",
+        "tests/unit/query/input/retrieval/test_entities.py": "4f2675ce46fbe1cb98c779d8b0d3f42267ee87a0"
+      }
+    },
+    "title": "[2404.16130v2] From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "abstract_sha256": "0e4006c4d18b0a0cd58e34aaf9163268c810bdad5215d56060bf5f705e479b29",
+    "abstract_bytes": 1425,
+    "pdf_sha256": "730f1a9f38d16689900969a3eeeb1b31e45eda1dcc1f37a043afa90aff76c867"
+  },
+  {
+    "id": "hipporag2",
+    "url": "https://arxiv.org/abs/2502.14802v2",
+    "pdf": "https://arxiv.org/pdf/2502.14802v2",
+    "paper_rights": "arXiv non-exclusive distribution",
+    "code": {
+      "repository": "https://github.com/OSU-NLP-Group/HippoRAG",
+      "ref": "d5c8329",
+      "revision": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+      "date": "2026-10-06T21:03:48Z",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "files": {
+        "README.md": "8e59f8bdb22d150834a20464c8a02da9b91e2e40",
+        "LICENSE": "281b68077e52aa0edc708b0daeeab60d4601c1d1",
+        "src/hipporag/HippoRAG.py": "c836d03332af9b3303a62add859b247005847dc6",
+        "pyproject.toml": "014180f9471d1e1d119b06e035023b89b2339659",
+        "tests/test_gateway_llm.py": "44b75679860facce70ba61257e89f9533fcf1cdd",
+        "tests/test_openai_sdk_compat.py": "3d9db59ea7ac650ab792c49148bb221de3e9791a"
+      }
+    },
+    "title": "[2502.14802v2] From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+    "abstract_sha256": "1a6176d56286af1c652a45b381ff2e4501be9b53c2da12debc1f81ee5e2f1fd6",
+    "abstract_bytes": 1489,
+    "pdf_sha256": "c99d6031e876278444e3d11eaadac166571b62da071fe8d7a4e9ddb6f290342f"
+  },
+  {
+    "id": "linearrag",
+    "url": "https://arxiv.org/abs/2510.10114v4",
+    "pdf": "https://arxiv.org/pdf/2510.10114v4",
+    "paper_rights": "arXiv non-exclusive distribution",
+    "code": {
+      "repository": "https://github.com/DEEP-PolyU/LinearRAG",
+      "ref": "bcc94e6",
+      "revision": "bcc94e66c221f798801255efba09311d6fbcd8d6",
+      "date": "2026-07-05T00:55:44Z",
+      "license": "GPL-3.0",
+      "license_file": "LICENSE.txt",
+      "files": {
+        "readme.md": "a5f8ca63bf0e51d537b736deaf20d3629184c40d",
+        "LICENSE.txt": "a2f52856327fe95e21f820c8a663db9e2d63d772",
+        "src/LinearRAG.py": "53aca014c86174e3011271f26e5e6264046b17ab",
+        "run.py": "4ea5b3b8f8855604ecb5e7dcbdab26c521595b2f",
+        "requirements.txt": "0c4f40c21fcbb80e39bff66200f49b39e0794d60"
+      }
+    },
+    "title": "[2510.10114v4] LinearRAG: Linear Graph Retrieval Augmented Generation on Large-scale Corpora",
+    "abstract_sha256": "db94375b64bfab68eaa7289ff7cce687ce358a0c7f84ee6086dd7c098027928f",
+    "abstract_bytes": 1632,
+    "pdf_sha256": "1df0bd67b590f331d7928c65bbdc0a086ce6c41195428a8f3670683dcd3de533"
+  },
+  {
+    "id": "wikontic",
+    "url": "https://aclanthology.org/2026.eacl-long.388/",
+    "pdf": "https://aclanthology.org/2026.eacl-long.388.pdf",
+    "paper_rights": "ACL article CC BY 4.0",
+    "code": {
+      "repository": "https://github.com/screemix/Wikontic",
+      "ref": "6c72b69",
+      "revision": "6c72b6908f4dc02ae3ee689d7465d6eab7d12915",
+      "date": "2026-12-08T10:45:33Z",
+      "license": "MIT text",
+      "license_file": "LICENSE",
+      "files": {
+        "README.md": "d63bb62fe5bf72c4274cbfcb7e5e2014670b4081",
+        "LICENSE": "335ea9d070ad1c319906aeff798584ded23c7387",
+        "src/wikontic/utils/base_inference_with_db.py": "36f25b65a8d2de78a2d508e6edc3124c74594529",
+        "pyproject.toml": "92c42d007b2558a875ef1dfbd4fa032f040da56f",
+        "tests/test_05_inference_pipeline.py": "f6d032f2cd51fcec26a74a287fa076e940a3087e",
+        "tests/test_02_backend.py": "1f815f9e2fbe933003449ece414143f646508cd4"
+      }
+    },
+    "title": "Wikontic: Constructing Wikidata-Aligned, Ontology-Aware Knowledge Graphs with Large Language Models - ACL Anthology",
+    "abstract_sha256": "2d7a5a8b4d768cdf6eb75536e9672d58fd1e2c4eb457c191e2655a41454fa56a",
+    "abstract_bytes": 1326,
+    "pdf_sha256": "28a65d116c8e427cd05677f6480e273160e57a6c138858b80b9e50dbd44eac2a"
+  },
+  {
+    "id": "lightfoot",
+    "url": "https://arxiv.org/abs/2611.11010v4",
+    "pdf": "https://arxiv.org/pdf/2611.11010v4",
+    "paper_rights": "CC BY 4.0",
+    "code": {
+      "repository": "https://github.com/udayallu-ml/Lightfoot-GraphRAG",
+      "ref": "fbba969",
+      "revision": "fbba969e73eaeaf45e1e8a8ad33a96cfeadbb66d",
+      "date": "2026-11-07T22:43:12Z",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "files": {
+        "README.md": "97690daf8243586b46257fd8953d291a7f0710fb",
+        "LICENSE": "99a75e7b7f8130e8e67053a3e1ce83248e0a0603",
+        "lightfoot/api.py": "6868cecd51badfa2c8a1693dbb9bcb7547d77361",
+        "lightfoot/config.py": "e582aba80020fbdd4c39dfa10b941582c099be35",
+        "lightfoot/resolve.py": "3216e0fdec6e9012296f9d2c9fb8c2fad53f5759",
+        "requirements.txt": "3d63def313dd64752e2352af45f341e0424c254b",
+        "tests/test_lightfoot_hybrid.py": "ba2d4d697161b48a6ceb5219b42667dc3d28a661",
+        "tests/test_cost_and_run.py": "f2b515123174047e9a795d3833996752eb78e924"
+      }
+    },
+    "title": "[2611.11010v4] Lightfoot: Graph Retrieval-Augmented Generation with Exact, Model-Free Document Deletion",
+    "abstract_sha256": "156538a459ef3b2e4076d902f700a1d50df0990e17504fa8f2b88384f6bb5784",
+    "abstract_bytes": 1871,
+    "pdf_sha256": "f0cd982f07b44729946e5ab56ef721817bc4f03a53fbbec9c1c183502113522e"
+  },
+  {
+    "id": "specsqa",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1319/",
+    "pdf": "https://aclanthology.org/2026.findings-emnlp.1319.pdf",
+    "paper_rights": "ACL article CC BY 4.0",
+    "title": "Query Symbolically or Retrieve Semantically? A Dataset and Method for Semi-Structured Question Answering - ACL Anthology",
+    "abstract_sha256": "977ada93fd6ceb7ff6df4a80309b1984169f991f7cfac44336aa7f085ef2d249",
+    "abstract_bytes": 1329,
+    "pdf_sha256": "185cd0dbe34a865903e304ffaf4883ad52637a043723395a250149c1e10ed6ad"
+  },
+  {
+    "id": "bm25",
+    "url": "https://arxiv.org/abs/2607.26497v3",
+    "pdf": "https://arxiv.org/pdf/2607.26497v3",
+    "paper_rights": "arXiv non-exclusive distribution",
+    "title": "[2607.26497v3] BM25 Wins at Scale: A Scaling Study of Retrieval-Augmented Generation Paradigms",
+    "abstract_sha256": "3de4a1bea7247eb00f165a487ae23e32768af438f104b048c10124438430cd0d",
+    "abstract_bytes": 1494,
+    "pdf_sha256": "e54b208d6459b50ce848c3b7a11ec61eda11ba94a20c768288647dcfb3638079"
+  }
+]

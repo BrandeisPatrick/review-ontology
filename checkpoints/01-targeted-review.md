@@ -49,8 +49,8 @@ Keep only public references, hashes, a safe comparison, the reproduction procedu
 
 ## Result
 
-Pending. No benchmark verdict.
+**1A v2 · December 30 UTC · $0.** The [manifest and pricing](../work/search/targeted/README.md#inventory-and-forecast) establish all seven distinct public abstracts and readable PDFs, the five repository revisions and licences, and the bounded price. Middle estimate with reserve $48.09 against $50. No coverage or completeness claim beyond this selection.
 
 ## Decision
 
-Continue from the active state in [HANDOFF.md](../HANDOFF.md#next-step).
+**1A v2 passed.** Two independent reviews found the scope and forecast sufficient. The separate goal check found no drift. The historical first inventory remains paused. Proceed only under the approved 1B price and dispatch controls. The seven-paper review is unscored until checked against primary evidence.

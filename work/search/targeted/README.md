@@ -1,0 +1,29 @@
+# Targeted review of five frameworks and two comparisons
+
+December 30, 2026 · [Approved rules](../../../checkpoints/01-targeted-review.md) · [Current authorization](../../../HANDOFF.md#next-step)
+
+## Inventory and forecast
+
+The [manifest](sources.json) fixes the seven publications, normalized abstract hashes, PDF hashes, paper rights and five implementation commits, with licence paths and source blob IDs. Manifest SHA-256 is `1b7fd45c429d7d0ce18a8247ddbf83dd65cb2bc2d08cb4292ffeaae54efc94be`. The seven source pages and seven PDFs were read from arXiv or the ACL Anthology. PDF text extraction succeeded on all seven. The selected versions and all five revisions predate the December 28, 2026 UTC cutoff. The seven normalized abstracts total 10,566 bytes with distinct fingerprints.
+
+- The five framework papers identify the methods under test. The two comparisons provide a real product catalogue and a synthetic firm respectively. Selection is purposive. This review cannot establish completeness or procurement effects.
+- The repository and licence files were inspected at each named commit. GraphRAG, HippoRAG 2 and Lightfoot use MIT. Wikontic has MIT licence text. LinearRAG uses GPL version 3. Do not copy LinearRAG source. No implementation, data, weight or library was installed or run for this check. Later setup and data permissions need their own checks.
+- [TenderGraphRAG](https://doi.org/10.1109/ICCIA67866.2025.00035) is a contextual lead. Its public abstract indicates overlap in tender search. The full comparison has not been verified. This limits procurement claims and is outside the seven Claude inputs.
+
+**Model and price.** The authenticated Anthropic catalog returned `claude-haiku-5-5` and supports low effort. [Standard rates](https://platform.claude.com/docs/en/about-claude/pricing) checked December 30 were $0.10 per million input tokens through 100,000 and $0.50 per million output tokens. Limit each request to one normalized abstract with a short fixed instruction, no attachments, tools, caching or paid search. Budget for up to 16,000 input and 512 output tokens per request, well above the text length. A reservation of $0.001856 per attempt is $0.012992 for seven, or $0.025984 for fourteen if every request were explicitly rejected before inference and corrected once. Fail closed on uncertain delivery, tariff or spend. The hard aggregate ceiling remains $0.05. [Counting tokens](https://platform.claude.com/docs/en/build-with-claude/token-counting) is free.
+
+**No double counting.** The [existing worksheet](../../numbers/cp1a.py) gives $41.76621321052632 for #2–5 in the middle case. Replace the old $18.22 assumption with at most $0.05. The estimate for #1–5 becomes $41.82 before reserve and $48.09 with 15%, leaving $1.91. These are forecasts. #6–8 retain their own $200 cap, #9 a separate $16. No charges from the old inventory. Reprice rebuilds, failed attempts, additional control runs and any changes before committing later funds.
+
+## Verification
+
+Use [the extraction script](../../scripts/targeted/sources.py) with original HTML and PDF sources in private storage. It collapses whitespace in visible abstract text, excludes the heading and uses the link text as displayed. It checks title, bytes and both content hashes. No protected paper text or model completions are distributed here. Respect source rights. In particular, arXiv's nonexclusive distribution licence is not a blanket grant to republish a paper. Do not repeat paid calls to verify a result.
+
+The arXiv versions used were GraphRAG v2 (2025-02-19), HippoRAG 2 v2 (2025-06-19), LinearRAG v4 (2025-11-09), Lightfoot v4 (2026-12-14) and BM25 Wins at Scale v3 (2026-07-31). Wikontic uses the EACL 2026 proceedings and SpecsQA the EMNLP 2026 Findings version. The number for remaining practice is `scenarios.standard.projections.middle.cp2_to_5_without_screen[0]` from the original CP1A calculator.
+
+## Launch controls
+
+[Source verification](../../scripts/targeted/sources.py), [meter](../../scripts/targeted/screen.py), [offline tests](../../scripts/targeted/test_screen.py) and [dispatch record](dispatch.json) define one run. Execute `python3 -I -B work/scripts/targeted/test_screen.py` for offline tests. The default screen command only verifies source fingerprints. No API call is needed to audit pricing or read results.
+
+Only the lead with the intact private run directory may dispatch. A repository clone has no receipt ledger and cannot establish that a request never happened. Never reconstruct the run identity from this history or start a second ledger. Require the exact manifest, local identity, open marker, script hash, empty or reconciled append-only ledger, aggregate cap and seven bounded token counts. Use only the current authenticated standard endpoint. A count is free. Record and flush an integer cost reservation before each actual request. On timeout, refusal, truncation, billing ambiguity or account rejection, halt. Preserve all unresolved reservations. Resolve their status before another attempt. An explicit pre-inference rejection is the only retry case, and only once after correction.
+
+The organization spending dashboard is separate from the model catalog. The owner confirmed a $50 workspace cap and specifically authorized this step up to $0.05. A regular project key cannot establish the remaining account balance. Provider limits apply independently and a credit rejection stops the run, without a purchase. One request at a time. Treat charges as list-price use from returned tokens and reconcile separately with billing.

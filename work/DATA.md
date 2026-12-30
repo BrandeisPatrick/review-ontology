@@ -78,6 +78,10 @@ The December 30 snapshot is closed for audit. CP1A paused. The [report](search/c
 | Costs, odds and the smallest gap we can prove | `work/numbers/*.txt`, made by the scripts next to them |
 | Counts of the draft records | `build.out` and `measure.out` in `work/scripts/v2_data/` |
 
+### Targeted checkpoint 1, version 2
+
+Use the [seven-source manifest](search/targeted/sources.json), [price and control record](search/targeted/README.md) and [run identity reference](search/targeted/dispatch.json). Official URLs, fingerprints, licences and commit IDs identify public evidence. Public web pages, PDF snapshots, private receipts, launch identity and the append-only usage log stay outside the versioned tree in the project Git directory under `targeted-20261230/`. No private receipts were uploaded. This local location is temporary and absent from a fresh clone. A missing ledger is a reason to halt, never a reason to send a duplicate.
+
 ## Does not exist yet
 
 The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The records are not frozen yet.
