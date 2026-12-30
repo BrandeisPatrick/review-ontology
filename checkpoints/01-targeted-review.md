@@ -54,3 +54,7 @@ Keep only public references, hashes, a safe comparison, the reproduction procedu
 ## Decision
 
 **1A v2 passed.** Two independent reviews found the scope and forecast sufficient. The separate goal check found no drift. The historical first inventory remains paused. Proceed only under the approved 1B price and dispatch controls. The seven-paper review is unscored until checked against primary evidence.
+
+### First dispatch
+
+**1B · December 30 UTC · paused.** The seven free counts sum to 4,539 input tokens. One reply completed. A second reply ended at the 512-token limit mid-sentence. Two accepted calls total 1,167 input and 870 output tokens, or $0.0005517 at the standard tariff. Both costs are known. No automatic retry. This is an interrupted review and carries no claim about framework performance.

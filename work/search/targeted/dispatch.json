@@ -6,5 +6,10 @@
   "runner_sha256": "fd64a5b50eec37db09b974892af12c8d6f8c0d7044e6e97f56d4354607e2694a",
   "model": "claude-haiku-5-5",
   "nano_usd_cap": 50000000,
-  "status": "armed"
+  "status": "paused",
+  "accepted_requests": 2,
+  "complete": 1,
+  "truncated": 1,
+  "settled_nano_usd": 551700,
+  "unresolved_delivery": 0
 }
