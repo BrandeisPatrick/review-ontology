@@ -1,0 +1,20 @@
+{
+  "status": "armed",
+  "scope": "Targeted 1B supplementary dispatch only, 2026-12-30 UTC",
+  "model": "claude-haiku-5-5",
+  "nano_usd_cap": 50000000,
+  "first_ledger": "21fa53b26a806f9c916caf6c48c017bbc4f32afd97f1a4d01d8f1f60062eb1e7",
+  "amendment": "900f2e373755b27308c0cda97e7a459ff5772f8ba5e2b754c5bbbbb355a41819",
+  "scripts": {
+    "audit_first.py": "801e326f11cbe1e35e983e50945fd80972bce76b69046bb76fab3cadd52ec1f9",
+    "sources.py": "3e9cd54023e6a1d326b642fb44f11b14c11aedf8a4d18cd6ff1b7297f905427c",
+    "screen.py": "fd64a5b50eec37db09b974892af12c8d6f8c0d7044e6e97f56d4354607e2694a",
+    "continue_screen.py": "8d7460ef582c63a6be163a2b39a2df353345168b60d4d110fe868cf3b9e3f7f4"
+  },
+  "at_authorization": {
+    "accepted": 2,
+    "complete": 1,
+    "cutoff": 1,
+    "settled_nano_usd": 551700
+  }
+}
