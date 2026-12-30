@@ -1,6 +1,6 @@
 # Are knowledge graphs worth the cost for business records?
 
-**Researcher handoff · $0 spent.** This local draft preserves the locked goal, plan and checkpoint 1 rules. See [current status and permissions](HANDOFF.md#next-step) before doing any work.
+**Business benchmark · Phases 1 and 2 approved · $0 spent.** The [handoff](HANDOFF.md#next-step) records the active checkpoint 1 pause and the decision still needed. No benchmark results yet.
 
 ## Start here
 

@@ -1,6 +1,8 @@
 # Checkpoints and experiments
 
-**Checkpoint 1 rules are approved and locked.** [CP1A paused](01-question-open.md#result) on coverage and price. CP1B is on hold. Checkpoints 2–10 remain proposals. This is a reading guide. [Current status and access](../HANDOFF.md) control whether anything may start. The [goal](../plan/GOAL.md) controls any conflict with a proposal.
+**Roadmap approved for phases 1 and 2.** Original checkpoint 1 rules locked. [CP1A paused](01-question-open.md#result) on coverage and price. CP1B held. Pages 2–9 remain unrun and subject to their checks, locks and unresolved decisions. Phase 3 (#10) remains proposed. [Handoff](../HANDOFF.md#next-step) controls present authorization.
+
+Phase 1 groups design (#1A and #1B), implementation (#2), evaluation (#3–4) and a practice measurement (#5). Phase 2 covers the hidden comparison (#6), diagnosis (#7), transfer (#8) and agent test (#9). The phase numbers leave the original study IDs unchanged. A pilot cannot establish a winner. Additional model comparisons and the ontology study need a separate decision.
 
 ## The order in one look
 
@@ -24,7 +26,7 @@ Read in order. A dependency in this table never substitutes for the owner gate. 
 
 ## Money and time
 
-The estimates above are rounded model-call costs. [The goal](../plan/GOAL.md) limits 1–5 together to **$50**, 6–8 together to **$200**, and the total to **$250**. The agent in 9 has a separate **$16** ceiling. The report in 10 budgets **$0** in calls. No rental or training. No funds are released.
+The estimates above are rounded model-call costs. [The goal](../plan/GOAL.md) limits 1–5 together to **$50**, 6–8 together to **$200**, and the total to **$250**. The agent in 9 has a separate **$16** ceiling. The report in 10 budgets **$0** in calls. No rental or training. See the [current authorization](../HANDOFF.md#where-we-are) for the approved limits and active hold.
 
 **CP1A cost $0. CP1B has no approved price.** The [December 30 forecast](../work/search/cp1a/README.md#cost-and-time) gives a middle estimate of $18.22 for screening alone and $59.99 for 1–5, or $68.99 including the 15% reserve. It supersedes the earlier estimates for this inventory. Coverage and price both prevent a pass.
 
