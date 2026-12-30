@@ -24,3 +24,5 @@ The original [pass rule](01-targeted-review.md#pass-rule) stands. Require exactl
 ## Result
 
 The first two receipts were verified before the exception. Further dispatch requires the verified continuation meter.
+
+**Dispatch closed.** The single HippoRAG 2 retry completed and the five unseen abstracts each completed on the first attempt. No further retry. See the [reconciliation](../work/search/targeted/README.md#closed-receipts) and the [checkpoint decision](01-targeted-review.md#decision). The ticket fingerprint identifies the supplement as it stood before these results.

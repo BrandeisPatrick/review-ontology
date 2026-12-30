@@ -1,5 +1,5 @@
 {
-  "status": "armed",
+  "status": "closed",
   "scope": "Targeted 1B supplementary dispatch only, 2026-12-30 UTC",
   "model": "claude-haiku-5-5",
   "nano_usd_cap": 50000000,
@@ -16,5 +16,17 @@
     "complete": 1,
     "cutoff": 1,
     "settled_nano_usd": 551700
+  },
+  "result": {
+    "accepted": 8,
+    "complete": 7,
+    "cutoff": 1,
+    "unresolved_delivery": 0,
+    "input_tokens": 5139,
+    "output_tokens": 3020,
+    "settled_nano_usd": 2023900,
+    "call_seconds": 17.248,
+    "ledger_bytes": 9298,
+    "ledger_sha256": "c1a94783b92a5568c8b96f0886fda4ad740fc85e20c6807c1fa1069b2444b1cd"
   }
 }

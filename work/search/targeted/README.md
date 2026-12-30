@@ -57,3 +57,21 @@ Rechecked Haiku 5.5 availability and the standard global rates of $0.10/M input 
 Run `python3 -I -B work/scripts/targeted/test_continue.py` for offline controls, and `python3 -I -B work/scripts/targeted/continue_screen.py` for offline receipt verification. The original 19 events and every subsequent attempt are checked before each send. Exact requests and receipts must be present and match their recorded checksums. Require a unique provider message identifier on every paid response. Preserve unresolved reservations without retry.
 
 Only the lead with verified original authorization and an armed record may select `send-one` with the explicit expected paper and attempt. It sends one request at most. The text check only shows a candidate completion. Inspect private text separately before selecting another attempt. Stop on a refusal or unusable text even after an ordinary end-of-turn signal. The only automatic action is verification. There is no unattended send loop.
+
+### Closed receipts
+
+December 30, 2026 UTC. All seven completed. Eight unique message receipts including one paid cutoff. No unknown charge or delivery. No further sends. Check offline with `python3 -I -B work/scripts/targeted/continue_screen.py` in the original environment. The old dispatch record and the first price estimate are historical.
+
+| Paper | Attempt | Status | Input | Output | Seconds | USD at list price |
+|---|---:|---|---:|---:|---:|---:|
+| GraphRAG | 1 | complete | 561 | 358 | 2.067 | $0.0002351 |
+| HippoRAG 2 | 1 | cut off | 606 | 512 | 3.191 | $0.0003166 |
+| HippoRAG 2 | 2 | complete | 605 | 307 | 1.710 | $0.0002140 |
+| LinearRAG | 1 | complete | 689 | 344 | 1.813 | $0.0002409 |
+| Wikontic | 1 | complete | 621 | 427 | 2.167 | $0.0002756 |
+| Lightfoot | 1 | complete | 857 | 408 | 2.270 | $0.0002897 |
+| SpecsQA | 1 | complete | 562 | 310 | 1.925 | $0.0002112 |
+| BM25 Wins at Scale | 1 | complete | 638 | 354 | 2.105 | $0.0002408 |
+| **Total** | **8** | **7 complete** | **5,139** | **3,020** | **17.248** | **$0.0020239** |
+
+The first two calls used the original settings. The remaining six use the exception. Each complete response was inspected separately. Time from first reservation at 22:52:23 to last response at 23:41:22 was about 49 minutes including the pause and offline work. The provider call times above count the cutoff once. The seven free counts used the prior settings. Disabling thinking changed the measured input by one token per later call relative to those counts. Use paid receipts for pricing. At $0.10/M input and $0.50/M output the charge estimate is $0.0005139 + $0.0015100. The workspace invoice was not inspected. Both runners are closed. No other paid work started.

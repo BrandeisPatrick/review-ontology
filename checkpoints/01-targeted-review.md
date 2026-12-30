@@ -68,3 +68,7 @@ Seven full papers checked, five official implementations inspected without execu
 ### Continuation decision
 
 December 30 UTC. The owner authorized [one retry per confirmed cutoff](01-truncation.md), including the documented HippoRAG 2 cutoff. Preserve earlier receipts, pause and limits. The completed GraphRAG screen stands. The original locked text above remains intact.
+
+### Screening complete
+
+Seven complete candidate screens, one paid cutoff and zero unresolved deliveries. All eight [receipts](../work/search/targeted/README.md#closed-receipts) verified individually against the same ledger. The six additional responses cost $0.0014722, bringing the total to $0.0020239. Screening is closed. Final evidence review and the 1B decision follow separately.
