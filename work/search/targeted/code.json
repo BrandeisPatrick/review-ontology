@@ -1,0 +1,160 @@
+{
+  "as_of_utc": "2026-12-28",
+  "method": "Read-only inspection. Git blob IDs at the selected source revisions. No implementation was executed.",
+  "sources": [
+    {
+      "repo": "microsoft/graphrag",
+      "commit": "5faaaf4f5685fa2056fa8c3bf9342cb089f2942f",
+      "paths": [
+        {
+          "path": "README.md",
+          "blob": "eb7d564ece1b898600feec8261a96e7d9e1d1d88"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+        },
+        {
+          "path": "packages/graphrag/graphrag/query/structured_search/local_search/mixed_context.py",
+          "blob": "ad5d2888b9687b754d78f4e3559c01d912231467"
+        },
+        {
+          "path": "packages/graphrag/pyproject.toml",
+          "blob": "6c2ec4efd729245fb917f7a206f9f160805fdad6"
+        },
+        {
+          "path": "tests/unit/query/input/retrieval/test_entities.py",
+          "blob": "4f2675ce46fbe1cb98c779d8b0d3f42267ee87a0"
+        },
+        {
+          "path": "docs/get_started.md",
+          "blob": "786ea29bdfc479fae36f76acc752ab66da3e0b41"
+        }
+      ]
+    },
+    {
+      "repo": "OSU-NLP-Group/HippoRAG",
+      "commit": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+      "paths": [
+        {
+          "path": "README.md",
+          "blob": "8e59f8bdb22d150834a20464c8a02da9b91e2e40"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "281b68077e52aa0edc708b0daeeab60d4601c1d1"
+        },
+        {
+          "path": "src/hipporag/HippoRAG.py",
+          "blob": "c836d03332af9b3303a62add859b247005847dc6"
+        },
+        {
+          "path": "pyproject.toml",
+          "blob": "014180f9471d1e1d119b06e035023b89b2339659"
+        },
+        {
+          "path": "tests/test_gateway_llm.py",
+          "blob": "44b75679860facce70ba61257e89f9533fcf1cdd"
+        },
+        {
+          "path": "tests/test_openai_sdk_compat.py",
+          "blob": "3d9db59ea7ac650ab792c49148bb221de3e9791a"
+        }
+      ]
+    },
+    {
+      "repo": "DEEP-PolyU/LinearRAG",
+      "commit": "bcc94e66c221f798801255efba09311d6fbcd8d6",
+      "paths": [
+        {
+          "path": "readme.md",
+          "blob": "a5f8ca63bf0e51d537b736deaf20d3629184c40d"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "a2f52856327fe95e21f820c8a663db9e2d63d772"
+        },
+        {
+          "path": "src/LinearRAG.py",
+          "blob": "53aca014c86174e3011271f26e5e6264046b17ab"
+        },
+        {
+          "path": "run.py",
+          "blob": "4ea5b3b8f8855604ecb5e7dcbdab26c521595b2f"
+        },
+        {
+          "path": "requirements.txt",
+          "blob": "0c4f40c21fcbb80e39bff66200f49b39e0794d60"
+        }
+      ]
+    },
+    {
+      "repo": "screemix/Wikontic",
+      "commit": "6c72b6908f4dc02ae3ee689d7465d6eab7d12915",
+      "paths": [
+        {
+          "path": "README.md",
+          "blob": "d63bb62fe5bf72c4274cbfcb7e5e2014670b4081"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "335ea9d070ad1c319906aeff798584ded23c7387"
+        },
+        {
+          "path": "src/wikontic/utils/base_inference_with_db.py",
+          "blob": "36f25b65a8d2de78a2d508e6edc3124c74594529"
+        },
+        {
+          "path": "pyproject.toml",
+          "blob": "92c42d007b2558a875ef1dfbd4fa032f040da56f"
+        },
+        {
+          "path": "tests/test_05_inference_pipeline.py",
+          "blob": "f6d032f2cd51fcec26a74a287fa076e940a3087e"
+        },
+        {
+          "path": "tests/test_02_backend.py",
+          "blob": "1f815f9e2fbe933003449ece414143f646508cd4"
+        }
+      ]
+    },
+    {
+      "repo": "udayallu-ml/Lightfoot-GraphRAG",
+      "commit": "fbba969e73eaeaf45e1e8a8ad33a96cfeadbb66d",
+      "paths": [
+        {
+          "path": "README.md",
+          "blob": "97690daf8243586b46257fd8953d291a7f0710fb"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "99a75e7b7f8130e8e67053a3e1ce83248e0a0603"
+        },
+        {
+          "path": "lightfoot/api.py",
+          "blob": "6868cecd51badfa2c8a1693dbb9bcb7547d77361"
+        },
+        {
+          "path": "lightfoot/config.py",
+          "blob": "e582aba80020fbdd4c39dfa10b941582c099be35"
+        },
+        {
+          "path": "lightfoot/resolve.py",
+          "blob": "3216e0fdec6e9012296f9d2c9fb8c2fad53f5759"
+        },
+        {
+          "path": "requirements.txt",
+          "blob": "3d63def313dd64752e2352af45f341e0424c254b"
+        },
+        {
+          "path": "tests/test_lightfoot_hybrid.py",
+          "blob": "ba2d4d697161b48a6ceb5219b42667dc3d28a661"
+        },
+        {
+          "path": "tests/test_cost_and_run.py",
+          "blob": "f2b515123174047e9a795d3833996752eb78e924"
+        }
+      ]
+    }
+  ]
+}

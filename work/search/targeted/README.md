@@ -31,3 +31,11 @@ The organization spending dashboard is separate from the model catalog. The owne
 ### First dispatch receipts
 
 Seven token counts completed free. The GraphRAG call used 561 input and 358 output tokens ($0.0002351). The HippoRAG 2 call used 606 input and 512 output tokens ($0.0003166). The endpoint returned a receipt and `max_tokens` for the second call. The first runner marked it unresolved before writing the receipt cost into the ledger. A separate verified reconciliation appended the actual charge. No request was repeated. The first run paused after its second paid call. The remaining five had not been dispatched at this point.
+
+### Independent source verification
+
+The [primary comparison](evidence.md) cites seven full papers. The [static audit](code.json) covers all 30 paths pinned in the original manifest plus the GraphRAG command-line example at the identical revision. Each Git blob identifies the upstream bytes. To check a path, read the file at the recorded commit and compare its Git blob ID. No third-party source is copied here. No benchmark was run.
+
+**Interruption.** The two accepted requests ran from 22:52:23 to 22:52:28 UTC on December 30, using 2.067 and 3.191 seconds. The later reconciliation records the original duration a second time and is excluded from elapsed time and call counts. The three independent checks and evidence review were recorded by approximately 23:01 UTC, about 20 minutes from the scope change, including the interruption.
+
+[Anthropic's Haiku 5.5 guidance](https://platform.claude.com/docs/en/models/haiku-5-5/whats-new-haiku-5-5) explains that the response limit includes thinking and permits disabling it at low effort. The default setting and 512-token limit applied to both initial requests. An exception for a single confirmed truncation per paper and a 1,024-token ceiling with thinking disabled is a proposal only. It would require preserving and verifying the existing ledger, counting prior spend, retaining low effort and unchanged text, and testing duplicate prevention. Even reserving 16,000 input and 1,024 output tokens for each of at most eleven additional calls would bring the total to at most $0.0237837. This arithmetic assumes at most two attempts total per paper and no further attempts for the complete response. The current pause remains binding.

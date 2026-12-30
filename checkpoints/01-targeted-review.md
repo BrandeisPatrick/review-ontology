@@ -58,3 +58,9 @@ Keep only public references, hashes, a safe comparison, the reproduction procedu
 ### First dispatch
 
 **1B · December 30 UTC · paused.** The seven free counts sum to 4,539 input tokens. One reply completed. A second reply ended at the 512-token limit mid-sentence. Two accepted calls total 1,167 input and 870 output tokens, or $0.0005517 at the standard tariff. Both costs are known. No automatic retry. This is an interrupted review and carries no claim about framework performance.
+
+### Primary evidence at the pause
+
+Seven full papers checked, five official implementations inspected without execution. The [evidence table](../work/search/targeted/evidence.md) records comparable figures within each paper, contrary evidence, costs, update and identity risks and missing supplier measures. The procurement lead remains abstract-only. Existing results support keeping keyword, combined retrieval and ordinary SQL. They cannot rank these systems on council suppliers. The proposed method remains untested.
+
+**1B stays paused.** Two independent checks and a separate goal check support this interim status. Only one of seven complete screens. No exception to the dispatch rule has been applied. The two accepted requests used 5.258 seconds of call time. No further spending, no framework run and no advance to #2.
