@@ -46,5 +46,11 @@
   "sha256": "86f9e56aa86f6c2dd8156ce6f40120884cc443125c0813255ab701b8c0bb52ec",
   "locked_on": "2026-12-31",
   "why": "Owner authorized the local privacy review method on December 31 2026 UTC. Preserve every row and verify independently. No change to study eligibility, budget or later audit."
+ },
+ {
+  "page": "checkpoints/02-source-capacity.md",
+  "sha256": "c82edfb37d5f15d9db3a7d19f27c6c50718f5205781ed41a4f03d26c116ba13a",
+  "locked_on": "2026-12-31",
+  "why": "Owner authorized routine Phase 1 through Phase 2 work. Read-only supplier capacity check under the existing question and proof rules only, December 31 2026 UTC."
  }
 ]

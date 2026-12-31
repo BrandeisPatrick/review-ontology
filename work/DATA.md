@@ -92,7 +92,7 @@ The final [seven-paper reconciliation](search/targeted/evidence.md) is 15,942 by
 
 ### S2 inspection
 
-The [aggregate file](inspection/summary.json) contains 1,316 bytes, SHA-256 `00948d11e024535b86c1600478ebe27ed2617efcc73fd114bc57a0974bf6d30e`. The [read-only script](scripts/inspection/records.py) fixes the private source revision, digest of the manifest and permitted paths. No private checklist, source records, supplier mapping or answers are in Git. See the [result and reproduction commands](../checkpoints/02-record-inspection.md#result) for limits and unresolved human checks. The records are unfrozen.
+The [aggregate file](inspection/summary.json) contains 1,316 bytes, SHA-256 `00948d11e024535b86c1600478ebe27ed2617efcc73fd114bc57a0974bf6d30e`. The [read-only script](scripts/inspection/records.py) fixes the private source revision, digest of the manifest and permitted paths. No private checklist, source records, supplier mapping or answers are in Git. See the [historical result](../checkpoints/02-record-inspection.md#result) for limits. The [later local S2 freeze](../checkpoints/02-local-privacy.md#decision) applies to the corrected derivative only.
 
 ### Private owner checklist
 
