@@ -211,6 +211,8 @@ class Measures:
     dependable: Fraction | None
     same_wrong: Fraction | None
     missing_values: int
+    build_order: tuple[str, ...]
+    correct_by_build: tuple[int, ...]
 
     @property
     def incorrect(self):
@@ -267,8 +269,10 @@ def summarize(rubric, key, replies, *, builds):
     if not missing and all(g.item_recall is not None for g in grades.values()):
         recall = sum(g.item_recall for g in grades.values()) / n
     rates = (accuracy,*partition,recall,Fraction(panels,n))
+    hits = tuple(sum(decisions[b,t] for t in (1,2,3)) for b in builds or ('control',))
+    details = (missing, builds, hits)
     if not control and len(builds)<3:
-        return Measures(*rates,None,None,None,missing)
+        return Measures(*rates,None,None,None,*details)
     if control:
         sets = [tuple(('control',t) for t in (1,2,3))]
     else:
@@ -276,13 +280,13 @@ def summarize(rubric, key, replies, *, builds):
                 for n in range(3)]
     dependable = Fraction(sum(all(decisions[k] for k in slots) for slots in sets),len(sets))
     if missing:
-        return Measures(*rates,None,dependable,None,missing)
+        return Measures(*rates,None,dependable,None,*details)
     same, same_wrong = 0,0
     for slots in sets:
         pairs = [rubric.same(data[i],data[j]) for i,j in combinations(slots,2)]
         same += all(pairs)
         same_wrong += all(pairs) and not any(decisions[k] for k in slots)
-    return Measures(*rates,Fraction(same,len(sets)),dependable,Fraction(same_wrong,len(sets)),0)
+    return Measures(*rates,Fraction(same,len(sets)),dependable,Fraction(same_wrong,len(sets)),*details)
 
 
 def blind_decision(votes):
