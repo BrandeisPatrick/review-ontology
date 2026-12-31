@@ -40,5 +40,11 @@
   "sha256": "38b8458cf519310dfe7dda1ac2e037f0b21457d6fa6d7c56fde1425531261667",
   "locked_on": "2026-12-30",
   "why": "Approved Phase 1 routine work, 2026-12-30 UTC. Existing S2 read-only inspection only. No change to criteria, use or cost."
+ },
+ {
+  "page": "checkpoints/02-local-privacy.md",
+  "sha256": "86f9e56aa86f6c2dd8156ce6f40120884cc443125c0813255ab701b8c0bb52ec",
+  "locked_on": "2026-12-31",
+  "why": "Owner authorized the local privacy review method on December 31 2026 UTC. Preserve every row and verify independently. No change to study eligibility, budget or later audit."
  }
 ]

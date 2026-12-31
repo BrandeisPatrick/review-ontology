@@ -59,3 +59,7 @@ The [summary checker](../work/scripts/inspection/check_replies.py) is an offline
 `check_replies(document, version, *summaries)` requires each summary to account for every entry exactly once, including outstanding entries. The four number codes and 321 spelling codes have distinct ranges. An explicit choice in a previous partial reply survives a later pending entry. Matching replies are idempotent. Stop on a stale list, extra text, inconsistent totals, missing code, duplicate or conflicting choice. Keep Mask, Unsure and Pending open. No status performs masking, freezes data or authorizes use.
 
 The unit test `python3 -I -B work/scripts/inspection/test_replies.py` uses only artificial inputs. The optional browser test `test_review_ui.py` feeds artificial partial and full replies back through the checker. No actual review has been inferred.
+
+### December 31 amendment
+
+The owner authorized [a local privacy scan, masking and independent verification](02-local-privacy.md) in place of the manual name check. The above checklist is historical. No human choices were inferred and no other hold was lifted.
