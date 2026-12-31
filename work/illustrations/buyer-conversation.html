@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>North Depot · A buyer’s conversation</title>
+<style>
+:root{color-scheme:light;--ink:#152f2b;--sub:#516661;--paper:#f3f4ef;--rule:#dce3da;--deep:#165844;--green:#d9efe1;--mint:#eaf4ed;--yellow:#fff2cd;--shadow:0 4px 30px #0c342309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--rule);border-radius:9px;background:white;text-align:left;line-height:1.35}
+button:hover{background:var(--mint);border-color:#6b9987}
+button:focus-visible,summary:focus-visible{outline:3px solid #109174;outline-offset:3px}
+h1,h2,p{margin:0}
+.wrap{width:min(1136px,94%);margin:auto;padding:26px 0 36px}
+.kicker{font-size:11px;font-weight:720;letter-spacing:.13em;text-transform:uppercase;color:var(--sub)}
+header,#turnHead,.bar{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding-bottom:23px}
+h1{font-family:Georgia,serif;font-size:clamp(26px,3.2vw,40px);font-weight:normal;letter-spacing:-.032em;line-height:1.12;margin:8px 0}
+.hint{font-size:14px;color:var(--sub)}
+#reset{white-space:nowrap;padding:9px 14px;background:transparent;border-color:#b4c6bb;font-size:14px}
+#reset:hover{background:white}
+main{display:grid;grid-template-columns:minmax(0,1fr) 336px;align-items:start;gap:20px}
+section,aside{background:white;border:1px solid var(--rule);border-radius:17px;box-shadow:var(--shadow)}
+section{display:flex;flex-direction:column;max-height:calc(100dvh - 190px);min-height:535px;overflow:hidden}
+#turnHead{padding:16px 23px;border-bottom:1px solid var(--rule)}
+h2{font-size:16px;letter-spacing:-.015em;font-weight:680}
+#status{font-weight:620;font-size:12px;color:var(--deep);border-radius:30px;background:var(--mint);padding:4px 12px}
+#history{flex:auto;padding:22px 24px 4px;overflow-y:auto;scrollbar-width:thin}
+.turn{margin-bottom:21px;display:flex;gap:10px;align-items:flex-start}
+.buyer{flex-direction:row-reverse}
+.avatar{border-radius:50%;width:30px;height:30px;flex:none;display:grid;place-items:center;background:#dcebe2;color:var(--deep);font-size:13px;font-weight:750;margin-top:1px}
+.buyer .avatar{background:#eae8dd;color:#715732}
+.msg{max-width:85%;font-size:15px;line-height:1.5}
+.who{font-size:12px;color:var(--sub);font-weight:650;margin:0 0 5px}
+.buyer .who{text-align:right}
+.words{white-space:pre-line;overflow-wrap:anywhere}
+.buyer .words{padding:11px 15px;background:#ecf0ed;border-radius:15px 2px 15px 15px}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.sources button{font-size:12px;color:var(--deep);padding:4px 9px;border-color:#bbd1c5}
+.note{background:var(--mint);padding:12px 14px;border-left:3px solid var(--deep);border-radius:0 9px 9px 0;white-space:pre-line}
+#next{border-top:1px solid var(--rule);background:#fafbf8;padding:16px 23px 20px}
+#choices{display:grid;gap:8px;margin-top:11px}
+#choices button{color:var(--deep);padding:10px 13px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;border-color:#a9caba;font-weight:560}
+#choices button:after{content:'→';font-size:18px}
+#choices button:first-child{background:var(--deep);color:white;border-color:var(--deep)}
+#choices button:first-child:hover{background:#0d4334}
+aside{padding:21px}
+#judgment{margin:14px 0 18px;padding:13px 15px;border-radius:10px;background:var(--yellow);font-size:14px;line-height:1.48}
+#judgment.good{background:var(--green)}
+#judgment strong{display:block;font-size:15px;margin-bottom:4px}
+dl{display:grid;grid-template-columns:86px 1fr;gap:8px 4px;font-size:14px;margin-bottom:22px}
+dt{color:var(--sub)}
+dd{margin:0;font-weight:570}
+details{border-top:1px solid var(--rule);padding:12px 2px;font-size:14px}
+summary{cursor:pointer;color:var(--deep);font-weight:620}
+details p{color:var(--sub);padding:9px 2px 0;font-size:13px;white-space:pre-line}
+details[open]{background:#fafbf8}
+.bar{margin:16px 0 9px}
+footer{margin-top:18px;font-size:12px;color:var(--sub)}
+#via{font-weight:640;color:var(--deep)}
+#complete{font-size:14px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr) 285px;gap:12px}aside{padding:16px}.wrap{width:96%}#history{padding:18px 15px 0}.msg{max-width:88%}}
+@media(max-width:720px){.wrap{width:94%;padding-top:16px}header{align-items:start;padding-bottom:16px;position:relative}#reset{position:absolute;top:0;right:0;font-size:12px;padding:5px 8px}h1{margin:17px 0 7px}main{grid-template-columns:1fr}section{min-height:0;max-height:none}#turnHead,#next{padding:13px 14px}#history{max-height:54dvh}.turn{gap:7px;margin-bottom:17px}.msg{max-width:88%;font-size:15px}.avatar{height:24px;width:24px;font-size:12px}.hint{font-size:13px}aside{scroll-margin-top:10px}#choices button{font-size:14px}}
+@media(max-width:365px){.kicker{font-size:10px;letter-spacing:.07em}#reset{font-size:11px;padding:4px 6px}.wrap{width:95%}}
+details.excluded summary{color:var(--sub)}details.excluded{background:#f3f4ef}
+@media print{section,#history{max-height:none;overflow:visible}#reset,#next{display:none}main{display:block}.turn{break-inside:avoid}aside{margin-top:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><div class="kicker">Procurement · Fictional example</div>
+<h1>Did we overpay for cleaning?</h1>
+<p class="hint">Play the buyer. Pick a reply, follow the evidence and leave with a note for Finance.</p></div>
+<button id="reset" aria-label="Restart the conversation">↻ &nbsp; Restart</button></header>
+<main>
+<section aria-label="Conversation">
+<div id="turnHead"><h2>Buyer &amp; assistant</h2><span id="status">Checking scope</span></div>
+<div id="history" role="log" aria-live="polite" tabindex="0" aria-label="Conversation history"></div>
+<div id="next"><div id="prompt" class="kicker">Your next reply</div><div id="choices"></div></div>
+</section>
+<aside id="context"><h2>What the records show</h2>
+<div id="judgment" aria-live="polite"></div>
+<dl><dt>Site</dt><dd id="site">Unconfirmed</dd><dt>Year ending</dt><dd id="year">Unconfirmed</dd><dt>Site limit</dt><dd id="cap">Unconfirmed</dd></dl>
+<div class="bar"><span class="kicker">Source documents</span><span class="hint" id="count">0</span></div>
+<div id="files"><p class="hint">Sources will appear here as the conversation develops.</p></div></aside>
+</main>
+<footer>Illustration only. All records and replies are scripted. Runs offline, calls no model and sends no messages.</footer>
+</div>
+<noscript>This walkthrough needs JavaScript enabled in your local browser.</noscript>
+<script>
+const el=id=>document.getElementById(id);
+const docs={
+ prev:['Payment report · 2025/26','1 April 2025 – 31 March 2026\nCleaning supplier, all sites · £128,000\nNo site breakdown.'],
+ pay:['Payment report · 2024/25','1 April 2024 – 31 March 2025\nCleaning supplier, all sites · £112,000\nNo site breakdown.'],
+ cap:['North Depot contract','1 April 2024 – 31 March 2025\nNorth Depot cleaning · Agreement ND-04\n£100,000 maximum for payments made under this agreement during the year, excluding VAT. Includes all approved changes. Payment reports also exclude VAT.'],
+ split:['Reconciled payment schedule','1 April 2024 – 31 March 2025\nNorth Depot cleaning · ND-04 payments made · £94,500\nOther sites · £17,500\nAll sites · £112,000\nExcludes VAT. Reconciled to the payment report. Invoice detail and duplicate checks are outside this schedule.']
+};
+let gotBreakdown=false, askedProof=false,originalDate=false;
+const create=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt)x.textContent=txt;return x};
+function showDoc(name) {
+ let d=el('doc-'+name);
+ if(!d){if(!el('files').querySelector('details'))el('files').replaceChildren();
+ d=create('details');d.id='doc-'+name;d.append(create('summary','',docs[name][0]),create('p','',docs[name][1]));
+ el('files').append(d);el('count').textContent=el('files').childElementCount}
+ return d;
+}
+function turn(isBuyer,words,evidence=[],note=false){
+ const row=create('div','turn'+(isBuyer?' buyer':''));
+ const text=create('div','msg');
+ text.append(create('div','who',isBuyer?'You · Buyer':note?'Assistant · Draft for Finance':'Assistant'),create('div',note?'note':'words',words));
+ if(evidence.length){const chips=create('div','sources');for(const id of evidence){
+ const d=showDoc(id),b=create('button','',docs[id][0]);b.onclick=()=>{d.open=true;d.querySelector('summary').focus({preventScroll:true});d.scrollIntoView({block:'nearest'});};chips.append(b)}text.append(chips)}
+ const letter=create('div','avatar',isBuyer?'B':'A');letter.setAttribute('aria-hidden','true');
+ row.append(letter,text);el('history').append(row);
+}
+const buyer=s=>turn(true,s), assistant=(s,r)=>turn(false,s,r);
+function evidence(heading,body,good=false){
+ const box=el('judgment');box.className=good?'good':'';box.replaceChildren(create('strong','',heading),create('span','',body))
+}
+function menu(status,actions,done=false){
+ el('status').textContent=status;
+ el('prompt').textContent=done?'Draft ready · Nothing sent':'Your next reply';
+ const list=el('choices');list.replaceChildren();
+ for(const [label,action] of actions){
+  const b=create('button','',label);
+  b.onclick=()=>{if(!done)buyer(label);action();el('history').scrollTop=el('history').scrollHeight;el('choices').firstChild?.focus({preventScroll:true})};
+  list.append(b)
+ }
+ el('history').scrollTop=el('history').scrollHeight
+}
+function start(){
+ gotBreakdown=askedProof=originalDate=false;
+ el('files').replaceChildren(create('p','hint','Sources will appear here as the conversation develops.'));
+ el('count').textContent='0';
+ el('history').replaceChildren();
+ for(const id of ['site','year','cap'])el(id).textContent='Unconfirmed';
+ evidence('A £12,000 concern','First, identify the site and the correct financial year.');
+ buyer('Finance thinks we’ve overpaid for cleaning by £12k. Can you check before my 3 o’clock?');
+ assistant('Which site is this for, and what period are they looking at?');
+ menu('Checking scope',[['North Depot. Year ending March 2026, I think.',firstYear],['North Depot. The year to March 2025. The limit was £100k.',rightYear]]);
+}
+function firstYear(){
+ originalDate=true;el('site').textContent='North Depot';el('year').textContent='31 March 2026';
+ evidence('£128,000 across all sites','The report doesn’t show the North Depot share.');
+ assistant('The cleaning supplier received £128,000 that year across all sites. I can’t isolate North Depot from this report. What figure is Finance comparing it with?',['prev']);
+ menu('Check the date',[['Sorry, my mistake. March 2025, not 2026. The limit was £100k.',rightYear]]);
+}
+function rightYear(){
+ if(originalDate){const last=el('doc-prev');last.open=false;last.className='excluded';last.querySelector('summary').textContent='2025/26 · Excluded after date correction';}
+ el('site').textContent='North Depot';el('year').textContent='31 March 2025';el('cap').textContent='£100,000';
+ evidence('Site spend unknown','£112,000 covers every site. The £100,000 limit covers North Depot alone.');
+ assistant((originalDate?'Got it. I’ve switched to April 2024 through March 2025. ':'')+'The supplier received £112,000 across all sites. The £100,000 limit applies only to North Depot, so those figures don’t establish a £12,000 overpayment.',['pay','cap']);
+ next();
+}
+function next(){
+ const choices=[];
+ if(!askedProof&&!gotBreakdown)choices.push(['Where did that £112k come from?',proof]);
+ if(!gotBreakdown)choices.push(['Hang on, I’ve got the breakdown by site. Here it is.',breakdown]);
+ choices.push(['Give me two lines I can send to Finance.',finish]);
+ menu(gotBreakdown?'Site total found':'Checking the claim',choices);
+}
+function proof(){
+ askedProof=true;showDoc('pay').open=true;
+ assistant('It’s the all-sites total in the 2024/25 supplier payment report. I’d need a site breakdown for that year to check the contract limit.',['pay']);next();
+}
+function breakdown(){
+ gotBreakdown=true;el('doc-pay').open=false;
+ evidence('£5,500 below the site limit','North Depot accounts for £94,500 of the £112,000. Recorded payments are below the contract limit. Invoice accuracy still needs checking.',true);
+ assistant('That helps. North Depot was £94,500 and the other sites were £17,500. That adds up to £112,000. North Depot was £5,500 under its limit. We’d still need invoices and payment references to check for duplicate charges.',['split','cap']);next();
+}
+function finish(){
+ turn(false,gotBreakdown?
+ 'In the year to March 2025, North Depot cleaning payments were £94,500, £5,500 below the £100,000 limit.\nThe £112,000 includes other sites, so it doesn’t establish a £12,000 overpayment. Check invoices and payment references separately for errors.':
+ 'We can’t verify a £12,000 overpayment. The £112,000 for the year to March 2025 covers all sites.\nPlease reconcile North Depot’s payments against its £100,000 limit before flagging any overpayment.',
+ gotBreakdown?['split','cap']:['pay','cap'],true);
+ menu('Ready for review',[['Restart and try another route',start]],true);
+}
+el('reset').onclick=start;start();
+</script></body></html>

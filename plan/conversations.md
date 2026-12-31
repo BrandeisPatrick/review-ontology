@@ -2,6 +2,10 @@
 
 **Design only · December 30, 2026 UTC.** The owner wants realistic conversations that end in a business decision. Keep the [approved one-pass comparison](GOAL.md) and [separate tool-using agent study](../checkpoints/09-ai-agent.md) unchanged. The following proposed pilot is outside the scored 200 and outside the agent study. No pilot has run. The draft authorizes no new tests, spending or changes to verdicts.
 
+## A fictional walkthrough
+
+Download [the offline buyer walkthrough](../work/illustrations/buyer-conversation.html) and open the HTML file in a browser. A buyer corrects a financial year, asks about payment evidence and requests a short note. The answer depends on whether a site breakdown is available. The amounts, documents, dialogue and branches are invented for illustration. Exclude this walkthrough from question writing, model prompts, tuning, evaluation and the proposed pilot. It makes no network requests and gives no evidence of model quality.
+
 ## What a buyer should see
 
 Start with the job a person has to finish, for example briefing a manager before a contract renewal. Let the buyer omit information, use a short name, correct a date, challenge a surprising answer or ask for proof. The conversation ends with a defensible answer, what cannot be established and a practical next step. A supplier's annual payments alone cannot prove which site, contract or invoice incurred them.

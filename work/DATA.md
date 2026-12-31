@@ -94,6 +94,10 @@ The final [seven-paper reconciliation](search/targeted/evidence.md) is 15,942 by
 
 The [aggregate file](inspection/summary.json) contains 1,316 bytes, SHA-256 `00948d11e024535b86c1600478ebe27ed2617efcc73fd114bc57a0974bf6d30e`. The [read-only script](scripts/inspection/records.py) fixes the private source revision, digest of the manifest and permitted paths. No private checklist, source records, supplier mapping or answers are in Git. See the [result and reproduction commands](../checkpoints/02-record-inspection.md#result) for limits and unresolved human checks. The records are unfrozen.
 
+### Business illustration
+
+The [fictional walkthrough](illustrations/buyer-conversation.html) is 13,487 bytes, SHA-256 `a159e7f2ae6d6bb2356fb181b4c26424f7323b0cfc13eb7eb68395c32fe5dabe`. It is self-contained original explanatory material. Keep it out of study inputs and every evaluation.
+
 ## Does not exist yet
 
 The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The records are not frozen yet.
