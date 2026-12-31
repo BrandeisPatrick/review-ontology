@@ -45,7 +45,7 @@ Keep credentials, private decisions, checks, answers, raw evidence and reviewer 
 
 ## Manuscript follow-up
 
-At completion of #2 or as soon as there is a solid, independently verified study finding, update the Review Ontology manuscript in the separate [manuscripts repository](https://github.com/BrandeisPatrick/manuscripts). Follow the [parallel paper structure and checks](paper/README.md#manuscript-update). Keep interim findings separate from the final report. The trigger is still pending. No framework result, no manuscript branch or transfer yet.
+**Working draft saved, 03:59 UTC.** The owner authorized an interim engineering manuscript in the shared repository. [Review Ontology at 9e43790](https://github.com/BrandeisPatrick/manuscripts/tree/9e437901de28862b27fc78b7a1883e594d689a7f/review-ontology) is on `draft/review-ontology-20261231`. The scope is the [supplier capacity check](checkpoints/02-source-capacity.md#follow-up-result) through cf730b9. All 17 changed files, the parent, tree and PDF matched. The original main and other papers are unchanged. No question, ranking, checkpoint pass, or final publication is implied. Refresh this draft at #2 completion or the next solid study finding using the [paper workflow](paper/README.md#manuscript-update). The final report still needs its separate approval.
 
 ## Owner decisions
 
@@ -92,6 +92,8 @@ S2 passed locally. The [capacity diagnostic](checkpoints/02-source-capacity.md#r
 The [private original inventory](work/DATA.md#private-s2-workspace) is pinned on the authorized project dataset. The local receipt ledger, checklist, comparison traces and checksum marker are same-machine only. The S2 derivative can be regenerated from the originals and exact scripts. A missing ledger cannot be recreated by repeating calls. The public branch has safe code and counts only. Never import hidden data into public files.
 
 **03:44 UTC update, supersedes the pending follow-up above.** The second usage checkpoint fee8ba155836a9c1886946aeebb5b338fbbd4769 and 72 files including this handoff were verified. An initial stale GitHub read was checked against the remote branch and refreshed successfully. The paired count ran once, with matching independent calculations. Do not dispatch it again as a new attempt. Independent review and the separate goal check support proof planning only. No assignment retained. No model calls or transfer. The ledger, ceilings, goal and remaining holds above are unchanged.
+
+**03:59 UTC update.** The verified cf730b9 recovery state includes the structural follow-up. The [working paper](paper/README.md#manuscript-update) is separately recoverable. The eight-receipt ledger and local seal verified again. They remain local only. No additional spend, model attempt, research dataset transfer or change in authority. Resume with #2 private proof planning only. Do not repeat the paired check or screening calls.
 
 ## What still runs
 

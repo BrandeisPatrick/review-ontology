@@ -20,7 +20,7 @@
 
 **2 · S2–S4 · [Test](02-questions-and-scoring.md#test) · [Decision rules](02-questions-and-scoring.md#pass-rule) · [Output](02-questions-and-scoring.md#result)**
 
-Can the questions and scoring be trusted after 1B passes? Check access, masking and licences, review names by hand and freeze the records with checksums. After the owner removes unrealistic examples, a separate writer prepares all 60 practice and 200 hidden questions with proofs before any answers. They include 24 and 95 linked questions respectively. Prepare two alternative wordings for 60 hidden questions and a separate 100-question email sample.
+Can the questions and scoring be trusted after 1B passes? Check access and licences. The [local privacy scan, independent verification and checksum freeze](02-local-privacy.md#decision) replaced the manual name checklist. The owner reviewed the examples with no exclusions. Once cleared, a separate writer prepares all 60 practice and 200 hidden questions with proofs before any answers. They include 24 and 95 linked questions respectively. Prepare two alternative wordings for 60 hidden questions and a separate 100-question email sample.
 
 Check that no single record suffices. Remove each required record in turn for three tries per linked question. Use [three fresh tries without records](../plan/PENDING.md#p2-no-record-trials) for each answerable question. Replace an item if a given condition yields at least two correct answers in three tries. Rewrite the recipe if more than a quarter fail the linked omission check.
 

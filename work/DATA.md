@@ -102,6 +102,10 @@ Recreate the [restricted local file](../checkpoints/02-record-inspection.md#owne
 
 The [fictional walkthrough](illustrations/buyer-conversation.html) is 13,487 bytes, SHA-256 `a159e7f2ae6d6bb2356fb181b4c26424f7323b0cfc13eb7eb68395c32fe5dabe`. It is self-contained original explanatory material. Keep it out of study inputs and every evaluation.
 
+### Interim engineering manuscript
+
+[Source, PDF, readable edition, aggregate figure values and instructions](https://github.com/BrandeisPatrick/manuscripts/tree/9e437901de28862b27fc78b7a1883e594d689a7f/review-ontology) at `9e437901de28862b27fc78b7a1883e594d689a7f` in the manuscripts repository. Parent `c2cbc6a44df6d6c39601561155dae0317a056c12`. The aggregate inputs come from this research repository at `cf730b9aa740f1d9536eb4791d28d98c352c22a6`. The public PDF is 130,057 bytes, SHA-256 `1f52020d5bfd5bd3c47cda33c4348f4277952241b037324f926aa304f2d3d49c`. Run `make` in that project folder. All six outputs matched a clean rebuild byte for byte. The two-page PDF, sources, 16 project files in total and the appended reading index were verified remotely. No private inputs are needed to redraw the chart. The underlying supplier calculation requires authorized records. This working draft describes engineering only.
+
 ## Does not exist yet
 
 The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The original store is unchanged. The local S2 derivative is frozen for integrity only.
