@@ -57,6 +57,14 @@ The narrow check below responds to the observed shortfall under the existing dec
 
 **Calculation fixed before the follow-up.** Leave all 60 practice slots intact. Reduce the single hidden notice and two-source demands to 28 and 63 for this calculation only. Add two composite slots. Independently compare the firms eligible for pairing in memory and check the maximum by enumerating all 8,192 subsets of the 13 groups. Require 258 distinct matches to exhibit this configuration. Expand them privately to the original 260 slots and verify the exact quotas, uniqueness across the two sets, at most two hidden uses per firm and 95 distinct hidden linked anchors. Discard assignments. If successful the six constrained groups would have no spare firm in this configuration.
 
+### Follow-up result
+
+**December 31, 03:44 UTC · $0.** The independent operator ran the [paired check](../work/scripts/inspection/reuse.py) once under the existing rule. Both programs found the same 57 firms with a qualifying three-record combination. The [separate calculation](../work/scripts/inspection/reuse_check.py) checked the 13 counts and all 8,192 group subsets. Both found 258 distinct matches. The in-memory expansion verified all **260 slots**, with 60 practice and 200 hidden, two hidden suppliers counted twice, 95 distinct hidden linked anchors, and zero overlap between practice and hidden **anchor IDs**. The original 258-of-260 single-use finding is unchanged. No change to exclusions, approved rules, input data or spending.
+
+The constrained groups still need every one of the 157 eligible firms in that configuration. The 57 possible pairs are not 57 spare firms. One unsuitable anchor can break this particular arrangement. The test checked metadata only, without allocating any questions or retaining any assignments. No proof of informative text, source truth, distinct facts, missing information, supplier separation across every role or absence of shortcuts. Keep the full range of eligible records available to the independent author under the original rules. A cautious view that sidesteps hard supplier names must not become a sampling rule.
+
+Use `python3 -I -B work/scripts/inspection/reuse.py --counts` only for an authorized, intentional local reproduction. It rechecks the primary diagnostic internally. The four software test suites are `test_capacity.py`, `test_capacity_check.py`, `test_reuse.py` and `test_reuse_check.py` in the same directory. All 28 tests passed after the two fixture and import repairs. The private data, firm identifiers and actual questions are not test fixtures.
+
 ## Decision
 
-Pending.
+**December 31, 03:44 UTC · local diagnostic complete, $0.** Independent business and technical reviews and a separate check against the goal support private proof planning. No proven structural shortage or mandatory stop. This result cannot demonstrate proof capacity or establish that any question is usable. No overall checkpoint pass, question allocation, provider permission or system run.
