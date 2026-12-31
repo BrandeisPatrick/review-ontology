@@ -120,6 +120,8 @@ def inspect(items, accounts, verifications, *, revision, practice, main, copies,
         linked,missing = item.kind in LINKS,item.kind=='missing'
         check(a.records <= (practice if split=='practice' else main), 'proof outside assigned input')
         check(bool(a.records) != missing, 'incorrect positive proof presence')
+        if item.kind in ('field', 'prose'):
+            check(len(a.records) == 1, 'single-record question needs exactly one record')
         if a.suppliers is None:
             unverified_suppliers.add(q)
         else:

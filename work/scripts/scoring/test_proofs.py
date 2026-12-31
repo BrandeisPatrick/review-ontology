@@ -12,11 +12,14 @@ from test_conditions import catalog
 
 class Proofs(unittest.TestCase):
     def setUp(self):
+        self.make_fixture()
+
+    def make_fixture(self, long_size=3):
         self.items, self.accounts, self.reviews = [], {}, {}
         self.source = dict(revision='fixture',practice=frozenset(str(i) for i in range(1242)),
                            main=frozenset(str(i) for i in range(2717)),copies=())
         self.cohort=[]
-        for i,row in enumerate(catalog()):
+        for i,row in enumerate(catalog(long_size)):
             # Generate ordinal labels only. Distinct per item and per role.
             base = 4*i + (0 if i<60 else 1242)
             n = 0 if row.kind=='missing' else max(1,len(row.omit))
