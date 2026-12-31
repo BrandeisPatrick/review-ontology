@@ -67,7 +67,7 @@ def pool(rows,keys,near,changed,*,cautious,distinct_sources):
     return eligible
 
 
-def maximum(eligible,demands):
+def maximum(eligible,demands,*,verify_complete=None):
     """Unit-capacity augmenting paths plus a joint deficiency certificate."""
     ensure(set(eligible)==set(demands) and
            all(type(n) is int and n>=0 for n in demands.values()),'bad demand')
@@ -100,6 +100,8 @@ def maximum(eligible,demands):
         left=bigger
     demand=sum(demands[g] for g in left)
     ensure(demand-len(right)==len(slots)-len(owners),'invalid deficiency witness')
+    if not left and verify_complete is not None:
+        verify_complete(owners)
     return len(owners),dict(groups=sorted(left),demand=demand,available=len(right))
 
 
@@ -127,7 +129,7 @@ def diagnostic(rows,keys,near,changed):
     return results
 
 
-def inspect():
+def inspect(*,analysis=diagnostic):
     folder=seal_local.verify()
     original=local_source.original()
     def read(name):
@@ -151,7 +153,7 @@ def inspect():
            {n for k in others for n in k['company_numbers']},'update supplier overlap')
     changed={e['id'] for e in read('edits.jsonl')}
     ensure(len(changed)==9 and changed<=ids,'edited row inventory')
-    result=diagnostic(rows,main,original['keys/near_copies.jsonl'],changed)
+    result=analysis(rows,main,original['keys/near_copies.jsonl'],changed)
     ensure(seal_local.verify()==folder,'seal drift')
     return result
 

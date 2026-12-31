@@ -55,6 +55,8 @@ Run `python3 -I -B work/scripts/inspection/capacity.py --counts` only with appro
 
 The narrow check below responds to the observed shortfall under the existing decision rule. Keep the 258 result unchanged. In the cautious source view require two distinct companies each capable of supporting one hidden notice slot and one hidden two-source slot on three distinct records. Reserve one notice and two other records of different source types, at least one of the latter a contract or notice. Each paired company is unavailable anywhere else. Check the remaining 256 slots against 256 other distinct companies, with independent eligibility and maximum checks. Equivalently, include two composite slots in the joint matching in place of four hidden slots. Keep counts only. This is an existence check on structural opportunities, never a change to the sample or a choice of questions. A miss would require a closer look under the full rules. It would not license a change in thresholds.
 
+**Calculation fixed before the follow-up.** Leave all 60 practice slots intact. Reduce the single hidden notice and two-source demands to 28 and 63 for this calculation only. Add two composite slots. Independently compare the firms eligible for pairing in memory and check the maximum by enumerating all 8,192 subsets of the 13 groups. Require 258 distinct matches to exhibit this configuration. Expand them privately to the original 260 slots and verify the exact quotas, uniqueness across the two sets, at most two hidden uses per firm and 95 distinct hidden linked anchors. Discard assignments. If successful the six constrained groups would have no spare firm in this configuration.
+
 ## Decision
 
 Pending.

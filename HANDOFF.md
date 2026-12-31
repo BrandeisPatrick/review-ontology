@@ -83,6 +83,14 @@ At 03:30 UTC, 659eb45 and 62 remote files had been verified. The boundary and le
 
 At 03:35 UTC, bd7ab71 and 62 GitHub files had been verified. Final suffix checks required no further record changes. The [S2 local result](checkpoints/02-local-privacy.md#decision) passed independent review and the separate goal check. The owner-only local seal was recorded and independently read back. The paid ledger and receipts were verified again. No new charge, delivery, private transfer, question, benchmark, release or manuscript update. No monitor can infer the account usage percentage here. Verify the draft and handoff again on the next owner usage notice.
 
+### Recovery at the second usage warning
+
+**03:43 UTC.** Verified dd03f29 and 68 files remotely. The [goal](plan/GOAL.md) remains the five-way business comparison, our own framework and the agreed controls. Phase 1 and 2 routine steps remain approved within the fixed gates. No new spending, private transfer, main change, PR, release, optional pilot, additional model or manuscript work. The seven-paper review is closed. Eight receipts including one cutoff reconcile to $0.0020239 at list price, 17.248 seconds. Remaining internal ceilings are $49.9979761 for practice, $200 for main and cross-checks, $16 for the separate agent test. They are not credit balances. No rentals. No unsettled, in-flight or scheduled attempts.
+
+S2 passed locally. The [capacity diagnostic](checkpoints/02-source-capacity.md#result) gave 260 in three views and 258 in one. The two-use follow-up code is ready, with no study inputs processed by that follow-up yet. A mixed-type invented fixture initially failed. All 28 tests for the four supplier modules passed after repair. **Resume** by verifying the seal and running `python3 -I -B work/scripts/inspection/reuse.py --counts` locally once with the authorized independent checker, unless a later run entry has superseded this step. Verify aggregate results, independent reviews and the separate goal check before any advance. No change to the 60/200 question requirement or later 20-answer owner audit. The full page remains open.
+
+The [private original inventory](work/DATA.md#private-s2-workspace) is pinned on the authorized project dataset. The local receipt ledger, checklist, comparison traces and checksum marker are same-machine only. The S2 derivative can be regenerated from the originals and exact scripts. A missing ledger cannot be recreated by repeating calls. The public branch has safe code and counts only. Never import hidden data into public files.
+
 ## What still runs
 
 No study or paid job. The local reviews are complete. All CP1A collection and verification commands ended. The hourly check ended on December 28, 2026, at 10 AM New York time and was removed. No machine is rented and no scheduled job is running.
