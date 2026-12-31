@@ -92,6 +92,9 @@ class OmissionChecks(unittest.TestCase):
         k = self.pfull
         self.rows[k] = replace(self.rows[k], complete=False, examined=frozenset({'2716'}),
                                witness=frozenset({'2716'}))
+        for other in self.rows:
+            if other[:2] == k[:2] and other != k:
+                self.rows[other] = replace(self.rows[other], witness=frozenset({'2716'}))
         self.alternate(k, True)
         self.shortcut(k, True)
         out = self.check()
@@ -103,7 +106,9 @@ class OmissionChecks(unittest.TestCase):
     def test_witness_lengths_and_distinct_failed_items(self):
         for n, label in [(1,'single'), (2,'shorter'), (3,'same_length'), (4,'longer')]:
             k = self.long
-            self.rows[k] = replace(self.rows[k], witness=frozenset(str(i) for i in range(n)))
+            for key in self.rows:
+                if key[:2] == k[:2]:
+                    self.rows[key] = replace(self.rows[key], witness=frozenset(str(i) for i in range(n)))
             self.alternate(k, True)
             self.shortcut(k, n == 1)
             out = self.check()
@@ -111,7 +116,9 @@ class OmissionChecks(unittest.TestCase):
             self.assertEqual(out['items_with_surviving_proof'], 1)
             self.assertEqual(out['hidden_linked_with_structural_checks'], 94)
         other = next(key for key in self.rows if key[:2] == k[:2] and key != k)
-        self.rows[other] = replace(self.rows[other], witness=frozenset({'0', '1'}))
+        # This shorter route needs each of the other original contributions.
+        witness = self.f.accounts[k[0]].records - {other[2]}
+        self.rows[other] = replace(self.rows[other], witness=witness)
         out = self.check()
         self.assertEqual(out['items_with_surviving_proof'], 1)
         self.assertEqual(out['items_with_longer_proof'], 1)
@@ -131,7 +138,9 @@ class OmissionChecks(unittest.TestCase):
 
     def test_one_confirmed_shortcut_and_a_missing_omission(self):
         k = self.long
-        self.rows[k] = replace(self.rows[k], witness=frozenset({'0'}))
+        for key in self.rows:
+            if key[:2] == k[:2]:
+                self.rows[key] = replace(self.rows[key], witness=frozenset({'0'}))
         self.shortcut(k, True)
         self.alternate(k, True)
         other = next(key for key in self.rows if key[:2] == k[:2] and key != k)
@@ -142,6 +151,30 @@ class OmissionChecks(unittest.TestCase):
         self.assertEqual(out['open_linked_source_items'], 1)
         self.assertEqual(out['reported_alternate_proofs'], 1)
         self.assertEqual(out['hidden_linked_with_structural_checks'], 94)
+
+    def test_same_witness_cannot_disappear(self):
+        k = self.pfull
+        self.rows[k] = replace(self.rows[k], witness=frozenset({'2716'}), complete=False)
+        self.shortcut(k, True)
+        self.alternate(k, True)
+        with self.assertRaisesRegex(InvalidTrials, 'surviving proof conflicts'):
+            self.check()
+
+    def test_smaller_witness_survives_expansion(self):
+        k = self.p
+        # The other proof row alone is enough. The other removal takes it away.
+        witness = self.f.accounts[k[0]].records - {k[2]}
+        self.rows[k] = replace(self.rows[k], witness=witness)
+        self.shortcut(k, True)
+        self.alternate(k, True)
+        with self.assertRaisesRegex(InvalidTrials, 'surviving proof conflicts'):
+            self.check()
+        self.alternate(self.pfull, True)
+        self.rows[self.pfull] = replace(self.rows[self.pfull], witness=witness | {'2716'})
+        with self.assertRaisesRegex(InvalidTrials, 'surviving proof conflicts'):
+            self.check()
+        self.rows[self.pfull] = replace(self.rows[self.pfull], witness=witness)
+        self.assertEqual(self.check()['items_with_single_proof'], 1)
 
     def test_version_and_unique_observation_keys(self):
         row = self.rows[self.h]

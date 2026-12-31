@@ -49,7 +49,7 @@ def summarize(items, accounts, verifications, searches, *, revision, practice, m
           'invalid earlier review register')
     used = set(previous_reviews)
     results = {}
-    paths = defaultdict(set)
+    paths, by_item = defaultdict(set), defaultdict(list)
     for s in searches:
         check(isinstance(s, Search) and all(map(identifier, (s.item, s.size, s.omitted, s.review)))
               and s.allocation == expected_allocation, 'invalid or stale search')
@@ -65,6 +65,7 @@ def summarize(items, accounts, verifications, searches, *, revision, practice, m
               'complete search with missing rows')
         check(isinstance(s.witness, frozenset) and s.witness <= s.examined,
               'surviving proof outside searched records')
+        by_item[s.item].append(s)
         n = len(s.witness)
         results[key] = (True if n else (False if s.complete else None),
                         True if n == 1 else (False if s.complete else None), s.complete)
@@ -72,6 +73,17 @@ def summarize(items, accounts, verifications, searches, *, revision, practice, m
             kind = ('single' if n == 1 else 'shorter' if n < expected[key]
                     else 'same_length' if n == expected[key] else 'longer')
             paths[kind].add(s.item)
+
+    # A claimed minimum cannot be longer than a known proof still available.
+    # Check both collections, including a witness from an incomplete search.
+    # If the changed context invalidates a proof, reconcile it at source first.
+    for rows in by_item.values():
+        for row in rows:
+            if row.complete:
+                for other in rows:
+                    if other.witness and other.witness <= row.examined:
+                        check(row.witness and len(row.witness) <= len(other.witness),
+                              'surviving proof conflicts with another complete search')
 
     any_path, single = defaultdict(list), defaultdict(list)
     open_items = set()
