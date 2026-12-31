@@ -51,3 +51,11 @@ The artificial tests in `test_records.py` and `test_review.py` use only the Pyth
 The records have the same supplier label, stored single company number, reporting period and filing date, with distinct source URLs. After removing those header fields, both of the practice report's two labelled fields also occur in the main-only report with identical values. Seventeen more labels occur only in the latter. The parser compares exact labels and ordered values in the indexed group. It cannot detect paraphrases or unindexed overlap. It does not establish that one was an amendment, that the link is correct or that an answer has leaked.
 
 Before using either record in a proof, check the specific fact in both, including whether withholding one still leaves the answer. Never count a repeated fact as two independent sources. Check each practice answer separately at both sizes. Keep the supplier separation rule in force. No record has been dropped and no question has been written. Human privacy review remains open.
+
+### Partial owner replies
+
+The [summary checker](../work/scripts/inspection/check_replies.py) is an offline aid for the human review. Use it in memory with the verified, freshly reproduced local HTML, the version from `prepare_review.py` and only summaries confirmed in the original private chat. A digest binds the reply to the ordered list. It cannot authenticate a person or establish that a label is safe. Never put an actual summary on a command line, in a public file or in a log.
+
+`check_replies(document, version, *summaries)` requires each summary to account for every entry exactly once, including outstanding entries. The four number codes and 321 spelling codes have distinct ranges. An explicit choice in a previous partial reply survives a later pending entry. Matching replies are idempotent. Stop on a stale list, extra text, inconsistent totals, missing code, duplicate or conflicting choice. Keep Mask, Unsure and Pending open. No status performs masking, freezes data or authorizes use.
+
+The unit test `python3 -I -B work/scripts/inspection/test_replies.py` uses only artificial inputs. The optional browser test `test_review_ui.py` feeds artificial partial and full replies back through the checker. No actual review has been inferred.
