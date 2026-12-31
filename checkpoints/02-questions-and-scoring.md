@@ -1,6 +1,6 @@
 # 2. Do our questions need linked records, and is our scoring right?
 
-**Design review · December 31, 2026.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. Human checks remain open. The owner approved the three-attempt no-record check. The rest of the page remains under review. No freeze, question writing, simulation or model check has run. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
+**Design review · December 31, 2026.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. Human checks remain open. The owner approved the three-attempt no-record check. The rest of the page remains under review. An [offline software draft](../work/scripts/scoring/README.md) has unit checks on invented inputs. No freeze, question writing, formal audit, simulation or model check has run. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
 
 ## Question
 
