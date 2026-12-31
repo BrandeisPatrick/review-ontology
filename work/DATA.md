@@ -113,3 +113,7 @@ The 60 practice and 200 hidden questions with their answers, graphs, answers and
 | Raw notice downloads with public contact names and e-mails | Not needed. The saved package holds them without those fields |
 | First installs of the five frameworks | Can be installed again from the fixed versions |
 | Downloads for the first question (ontologies, other data sets) and copies of papers | No longer used; all are public |
+
+## Private S2 workspace
+
+The project Git administration directory contains `s2-20261231/source/`, a local owner-only mirror of the nine approved inspection inputs and the full manifest, with nested separators encoded as double hyphens. Recover exactly those paths from the authorized private project dataset at the [pinned revision](scripts/inspection/records.py). For each file the original pinned manifest gives exact bytes and SHA-256. No raw drafts or study questions are in this mirror. The local tools and public tokenizer vocabulary under the same administrative folder are replaceable. See [reproduction](../checkpoints/02-local-privacy.md#reproduce-locally). Keep this directory and all derived private work outside commits and the public report.

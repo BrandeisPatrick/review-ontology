@@ -28,7 +28,13 @@ Resolve technical defects locally and repeat the checks after a repair. Hold any
 
 ## Result
 
-Pending.
+**December 31 · input verification only · $0.** All nine pinned inputs, the historical inspection output and the old checklist layout matched. The original 2,717 main records have 620,876 tokens, and the 190 update records have 25,784. The tokenizer matched every row. The nine additional payment spellings on the alternate-name lines did not occur on the 321-entry list. The independent checker resolved all 141 Find a Tender numbers to whole headings and exact matching source references. Six apparent company-number matches in other fields were seven-digit monetary values matching unrelated numbers only after padding. Keep the values. The contact, address and name checks still need review of the proposed edits.
+
+### Reproduce locally
+
+Use [local_source.py](../work/scripts/inspection/local_source.py) only with the approved project access. Its default is offline. The explicit `--stage-originals` option fetches missing originals at the pinned revision into the owner-only Git administration directory. The recheck verifies bytes, all original digests and token lengths. The [independent checker](../work/scripts/inspection/independent_privacy.py) has separate detection, linkage and edit-replay logic. Its [tests](../work/scripts/inspection/test_independent_privacy.py) use invented records. Broad flags can include ordinary vocabulary, dates or amounts. A scan without edit reconciliation cannot authorize use.
+
+Tools installed only under the private project administration directory for this check are Python 3.12.14 (PSF), tiktoken 0.14.0 (MIT), regex 2026.12.32 (Apache-2.0 and CNRI-Python), requests 2.34.2 (Apache-2.0), certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT), idna 3.22 (BSD-3-Clause), urllib3 2.8.1 (MIT), Faker 37.12.0 (MIT) and tzdata 2026.6 (Apache-2.0). The public OpenAI vocabulary host gave a proxy error and HTTP 403. Recovered the same 199,998 ranks from the integrity-checked [npm tiktoken 1.0.22](https://www.npmjs.com/package/tiktoken/v/1.0.22) distribution (MIT). Serializing the base64 tokens in rank order with their integer ranks and LF matched the exact [OpenAI vocabulary digest](https://github.com/openai/tiktoken/blob/main/tiktoken_ext/openai_public.py) required by the installed package. No model was run. Install tiktoken with its dependencies in `tokenizer/` and Faker in `language/` under the private working directory. The verified vocabulary cache goes under `enc/`. Use owner-only permissions and the cache filename specified in the source.
 
 ## Decision
 
