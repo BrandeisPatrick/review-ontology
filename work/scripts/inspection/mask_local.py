@@ -185,9 +185,9 @@ def award_blocks(text,known=frozenset()):
 
 
 def address_risk(address):
-    return bool(re.search(r'\b(?:flat|apartment|apt)\s+\d+\b|'
-                          r'\b(?:home|private|residential) address\b',address,re.I)
-                and not re.search(r'(?i)\[(?:private |home )?address\]',address))
+    visible=re.sub(r'(?i)\[(?:private |home )?address\]',' ',address)
+    return bool(re.search(r'\b(?:flat|apartment|apt)\s+\d+[A-Z]?\b|'
+                          r'\b(?:home|private|residential) address\b',visible,re.I))
 
 
 def address_key(s):

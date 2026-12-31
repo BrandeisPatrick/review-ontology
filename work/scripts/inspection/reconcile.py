@@ -32,6 +32,15 @@ COUNTS = {
 }
 
 
+def reference_context(row,key,line,start,value):
+    # Independent check of the role, full line, source and stored URL.
+    ref=key.get('draft_id','')
+    return (row['source']=='contracts_finder' and ref.startswith('cf-') and len(ref)>3
+            and key['source_url']=='https://www.contractsfinder.service.gov.uk/Notice/'+ref[3:]
+            and re.fullmatch(r'Reference: [A-Za-z]+',line[:start])
+            and line[start:]==value and re.fullmatch(r'[0-9]{10,11}',value))
+
+
 def email_context(match, known_at):
     term=match[0]
     if term=='@':
@@ -152,7 +161,7 @@ def reconcile(bundle,lex,report,history=(),original=None,prefix='candidate_'):
                 heading=audit._exact_notice(row,key)
                 if heading and m[0]==heading and m.end()==len(row['text'].partition('\n')[0]):
                     why='exact notice heading'
-                elif row['source']=='contracts_finder' and scan.company_reference(
+                elif reference_context(row,key,
                         row['text'][row['text'].rfind('\n',0,m.start())+1:].partition('\n')[0],
                         m.start()-row['text'].rfind('\n',0,m.start())-1,m[0]):
                     why='alphanumeric reference'
@@ -180,8 +189,7 @@ def reconcile(bundle,lex,report,history=(),original=None,prefix='candidate_'):
                         category+='_date_overlap'
                     elif audit._overlaps(m.span(),amounts):
                         category+='_amount_overlap'
-                    if (row['source']=='contracts_finder' and
-                        scan.company_reference(line,m.start(),m[0])):
+                    if reference_context(row,key,line,m.start(),m[0]):
                         reason='alphanumeric reference'
                     elif (category!='possible_phone'
                           and not audit.PHONE.search(audit.DATE.sub('Q',audit.MONEY.sub('Q',line)))

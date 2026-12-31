@@ -36,12 +36,31 @@ Resolve technical defects locally and repeat the checks after a repair. Hold any
 
 The latest proposal covers all 321 listed spellings and nine alternate payment spellings. It changes 19 occurrences in eight of 2,907 rows. Ten occurrences are four possible personal spellings, six are possible residential address occurrences and three are ambiguous numbers. The retained number outside the 141 notice headings is part of an alphanumeric contract reference in a dedicated field. No new supplier collision, duplicate text pair, changed verified label, monetary value, date, source, split, key or order detected in replay. Recomputed main and update totals are 620,865 and 25,784 tokens. No use or release follows from these interim checks. Complete free-text checks, reconcile all changes against the originals, privately reproduce digests and obtain fresh independent review. Treat the candidate as pseudonymized.
 
+### Offline rerun
+
+**December 31 · private candidate, $0.** Two independent programs scanned the records. A separate free-text check examined adjacent possible personal names and residential language. The first pass incorrectly counted a location on an address continuation as an unresolved pair. The corrected check requires a bounded award address, commercial label, postcode, place ending and absence of direct personal cues for that exception.
+
+The proposal recorded 4,324 observations. The comparison logged 4,574 checks before masking. All 23 initial concerns were traced to specific edits. Some detectors flag the same occurrence. In the candidate, 4,542 checks left zero unresolved flags under these rules. This includes 146 possible adjacent name pairs and four broader residential contexts. The categories use field roles, registration or other commercial evidence, surrounding language and address boundaries. Nine payment aliases, 567 award lines, all original number matches, all 321 historical spellings and prior substitutions were checked. The retained contract reference matched the whole alphanumeric reference field and the record had the expected source and notice URL format. No independent confirmation of its meaning from the issuer was obtained.
+
+The private manifest and all eight files reproduced byte for byte from the verified inputs in a separate process. The replay checked every changed span and all unchanged text. Only identical visible spellings repeated a code. Cross-update alias matches stayed at zero. There were 283 shared normalized aliases between the nested practice subset and the rest of main both before and after. This is a record-level property. Supplier separation for the future question sets must still be proved independently. The single near-copy pair crossing the two sizes retained the same overlap.
+
+| Group | Edited rows / all rows |
+|---|---|
+| Practice, rest of main, update | 6/1,242 · 2/1,475 · 0/190 |
+| Fully linked, partially linked, no trusted link, no named supplier | 3/2,275 · 0/14 · 5/298 · 0/320 |
+| Contracts register, Contracts Finder, Find a Tender, payments | 3/453 · 1/388 · 3/161 · 1/840 |
+| Company register, slavery register, ownership, payment reports | 0/429 · 0/147 · 0/40 · 0/449 |
+
+The changes are concentrated in unlinked rows. The linked and unlinked rates differ, so a low overall count cannot rule out an effect on retrieval. Stable placeholders may change tokenization or matching difficulty. Never use edits, hidden links or substitutions as facts to test. Check each proposed proof in the approved private workflow. Ordinary registered offices can be homes and a lexical check can miss free text. No anonymity, permission, performance result or broad business conclusion follows from this candidate.
+
 ### Reproduce locally
 
 Use [local_source.py](../work/scripts/inspection/local_source.py) only with the approved project access. Its default is offline. The explicit `--stage-originals` option fetches missing originals at the pinned revision into the owner-only Git administration directory. The recheck verifies bytes, all original digests and token lengths. The [independent checker](../work/scripts/inspection/independent_privacy.py) has separate detection, linkage and edit-replay logic. Its [tests](../work/scripts/inspection/test_independent_privacy.py) use invented records. Broad flags can include ordinary vocabulary, dates or amounts. A scan without edit reconciliation cannot authorize use.
 
 Tools installed only under the private project administration directory for this check are Python 3.12.14 (PSF), tiktoken 0.14.0 (MIT), regex 2026.12.32 (Apache-2.0 and CNRI-Python), requests 2.34.2 (Apache-2.0), certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT), idna 3.22 (BSD-3-Clause), urllib3 2.8.1 (MIT), Faker 37.12.0 (MIT) and tzdata 2026.6 (Apache-2.0). The public OpenAI vocabulary host gave a proxy error and HTTP 403. Recovered the same 199,998 ranks from the integrity-checked [npm tiktoken 1.0.22](https://www.npmjs.com/package/tiktoken/v/1.0.22) distribution (MIT). Serializing the base64 tokens in rank order with their integer ranks and LF matched the exact [OpenAI vocabulary digest](https://github.com/openai/tiktoken/blob/main/tiktoken_ext/openai_public.py) required by the installed package. No model was run. Install tiktoken with its dependencies in `tokenizer/` and Faker in `language/` under the private working directory. The verified vocabulary cache goes under `enc/`. Use owner-only permissions and the cache filename specified in the source.
 
+After the offline source check, run `python3 -I -B work/scripts/inspection/review_local.py` to check in memory. With the owner's local review authorization, `--retain-private` saves the review copy and `--check-existing` freshly recomputes it and compares all bytes. The [runner](../work/scripts/inspection/review_local.py) has no dispatch or freeze action. The [supplementary checks](../work/scripts/inspection/screen_text.py), [verification tests](../work/scripts/inspection/test_review_local.py) and [proposal tests](../work/scripts/inspection/test_mask_local.py) cover additional context, failed comparisons and unsafe files. The original inputs, derived fields and private history remain separate. Use the [private inventory](../work/DATA.md#private-s2-workspace).
+
 ## Decision
 
-Pending.
+Pending independent review. No freeze or transfer.
