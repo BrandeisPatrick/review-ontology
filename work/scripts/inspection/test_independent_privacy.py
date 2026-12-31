@@ -232,6 +232,27 @@ class Verifier(unittest.TestCase):
         e = change(a, b, "Tera Example", "[supplier 08345678]")
         self.assertEqual(self.check(a, b, [e])["official_number_codes"], 1)
 
+    def test_unlabelled_continuation_edits(self):
+        a = fake()
+        add(a, "Header\nDescription: follow up\nCall 07700 900123\nTera Example")
+        b = copy.deepcopy(a)
+        edits = [change(a, b, "07700 900123", "[phone]"),
+                 change(a, b, "Example", "[personal contact]")]
+        r = self.check(a, b, edits)
+        self.assertEqual(r["heading_or_label_edits"], 0)
+        self.assertEqual(r["replay_mismatches"], 0)
+        self.assertEqual(r["name_boundary_review"], 1)
+        self.assertEqual(r["edited_rows"], 1)
+
+    def test_heading_and_field_label_edits_still_flagged(self):
+        a = fake()
+        add(a, "Header\nSupplier: Test Services")
+        b = copy.deepcopy(a)
+        edits = [change(a, b, "Header", "[personal contact]"),
+                 change(a, b, "Supplier", "[personal contact]")]
+        r = self.check(a, b, edits)
+        self.assertEqual(r["heading_or_label_edits"], 2)
+
     def test_all_2907_generated_in_memory(self):
         a = fake()
         for i in range(2907):

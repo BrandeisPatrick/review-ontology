@@ -428,7 +428,7 @@ def _replay(row, proposed, changes, old_masks, known, out):
         pos = a.rfind("\n", 0, start) + 1
         line = a[pos:].partition("\n")[0]
         field, sep, _ = line.partition(":")
-        out["heading_or_label_edits"] += int(pos == 0 or (sep and start <= pos + len(field)))
+        out["heading_or_label_edits"] += int(pos == 0 or (sep == ":" and start <= pos + len(field)))
         out["confirmed_alias_edits"] += _key(before) in known
         out["sensitive_numeric_edits"] += bool(NUMBER.search(before))
         out["numeric_fact_review"] += int(any(c.isdigit() for c in before)
@@ -436,7 +436,9 @@ def _replay(row, proposed, changes, old_masks, known, out):
             and not (after == "[private address]" and (STREET.search(before) or POST.search(before)))
             and not (after == "[personal contact]" and MAIL.search(before)))
         if after == "[personal contact]" or CODE.fullmatch(after):
-            left = a[pos:start].partition(":")[2].strip()
+            # A continuation has no label. Keep all preceding words in view.
+            prefix = a[pos:start]
+            left = (prefix.partition(":")[2] if ":" in prefix else prefix).strip()
             right = a[end:].partition("\n")[0].strip()
             ambiguous = (re.match(r"^[A-Z][^\W\d_]{2,}(?:\s|$)", right)
                          or re.search(r"(?:^|\s)[A-Z][^\W\d_]{2,}$", left))
