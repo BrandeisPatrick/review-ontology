@@ -38,6 +38,17 @@ class Checklist(unittest.TestCase):
         self.assertNotIn('fixture',out)
         self.assertIn("default-src 'none'",out)
 
+    def test_award_first_same_spelling(self):
+        d=artificial()
+        d['records.jsonl'][1]['text']='Awarded to: Example Limited, ADDRESS'
+        d['keys/record_keys.jsonl'][1].update(suppliers_named=1,doubtful=[],all_linked=True)
+        d['records.jsonl'].reverse()
+        _,before=review.collect(d)
+        d['records.jsonl'].sort(key=lambda r:r['id']=='b',reverse=True)
+        _,after=review.collect(d)
+        self.assertEqual(before,after)
+        self.assertIn('award prefix only',before[0][1])
+
     def test_ambiguous_award_stops(self):
         data=artificial()
         data['records.jsonl'][1]['text']='Awarded to: Example Limited, ADDRESS\nName: Misleading'

@@ -28,6 +28,7 @@ def collect(data):
     names = collections.defaultdict(set)
     contacts = []
     doubtful = set()
+    award_prefixes = set()
     for row in data['records.jsonl'] + data['update_records.jsonl']:
         key = keys[row['id']]
         text = row['text']
@@ -37,6 +38,7 @@ def collect(data):
             # a comma and an address. Never send address fields to the checklist.
             lines = re.findall(r'(?mi)^Awarded to: ([^\r\n]*)', text)
             found = {line.partition(',')[0].strip() for line in lines} - {''}
+            award_prefixes.update(found)
             if key['suppliers_named'] or found:
                 m.ensure(all(x.partition(',')[0].strip() and ',' in x for x in lines)
                          and found == m.raw_names(text), 'ambiguous award structure')
@@ -50,8 +52,6 @@ def collect(data):
                 names[value].add('unlinked')
             if key['suppliers_named'] > 1 and not key['all_linked']:
                 names[value].add('partial award')
-            if award and value in names:
-                names[value].add('award prefix only')
         snippets = []
         for match in m.CONTACT['phone'].finditer(text):
             v = match.group()
@@ -65,6 +65,8 @@ def collect(data):
             snippets.append((left, v, right))
         if snippets:
             contacts.append((row['source'], snippets))
+    for value in names.keys() & award_prefixes:
+        names[value].add('award prefix only')
     m.ensure(doubtful <= names.keys(), 'additional doubtful labels need review')
     priority = sorted(names, key=lambda n:(bool(ORG_WORD.search(n)), n.casefold(), n))
     return contacts, [(name, ', '.join(sorted(names[name]))) for name in priority]
