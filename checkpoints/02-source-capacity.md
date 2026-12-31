@@ -32,7 +32,28 @@ The independent author and validator must still prove the exact 60 and 200, incl
 
 ## Result
 
-Pending.
+**December 31 · preliminary counts · $0.** A separate operator and the lead reproduced the same aggregate counts after verifying the source seal. The two programs agreed in all four cases. They found the following possible supplier counts, including the same firm in different columns when eligible. No assignments retained.
+
+| View and size | Field | Notice | Two | Longer | Collection | Missing request |
+|---|---:|---:|---:|---:|---:|---:|
+| Practice requested | 8 | 10 | 16 | 8 | 8 | 10 |
+| Broad practice, rows | 242 | 139 | 141 | 133 | 231 | 290 |
+| Broad practice, sources | 242 | 139 | 141 | 133 | 231 | 290 |
+| Cautious practice, rows | 240 | 59 | 101 | 94 | 228 | 244 |
+| Cautious practice, sources | 240 | 59 | 101 | 94 | 228 | 244 |
+| Hidden requested | 25 | 30 | 65 | 30 | 20 | 30 |
+| Broad main, rows | 381 | 216 | 191 | 177 | 380 | 454 |
+| Broad main, sources | 381 | 216 | 180 | 174 | 380 | 454 |
+| Cautious main, rows | 379 | 121 | 146 | 134 | 375 | 401 |
+| Cautious main, sources | 379 | 121 | 135 | 132 | 375 | 401 |
+
+A row-based view counts different records for linked opportunities. A source-based view requires different source types. Matching all 260 slots simultaneously to different suppliers succeeded in both broad views and the cautious row view. The cautious source view matched **258 of 260**. The 159 notice and linked slots together have only 157 available suppliers in that view. These include 40 notice slots and 119 linked slots, across both question sets. This bottleneck is invisible from the individual counts alone. It does not establish a shortage under the actual two-use rule. The old planning estimates of 176 and 59 had no matching executable definition in this diagnostic. Do not interpret the new counts as additional verified questions.
+
+Run `python3 -I -B work/scripts/inspection/capacity.py --counts` only with approved local access. The [matching algorithm](../work/scripts/inspection/capacity.py) checks the maximum against [independent group counts and subset enumeration](../work/scripts/inspection/capacity_check.py). Both use the Python standard library. The tests use only invented metadata.
+
+### Follow-up proposed before any further inspection
+
+The narrow check below responds to the observed shortfall under the existing decision rule. Keep the 258 result unchanged. In the cautious source view require two distinct companies each capable of supporting one hidden notice slot and one hidden two-source slot on three distinct records. Reserve one notice and two other records of different source types, at least one of the latter a contract or notice. Each paired company is unavailable anywhere else. Check the remaining 256 slots against 256 other distinct companies, with independent eligibility and maximum checks. Equivalently, include two composite slots in the joint matching in place of four hidden slots. Keep counts only. This is an existence check on structural opportunities, never a change to the sample or a choice of questions. A miss would require a closer look under the full rules. It would not license a change in thresholds.
 
 ## Decision
 
