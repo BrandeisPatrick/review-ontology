@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Private supplier privacy check</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132e2b;background:#f5f5ef;font:16px/1.45 system-ui,sans-serif}
+main{width:min(940px,95%);margin:20px auto}h1{margin:5px 0 9px;font:normal 32px/1.1 Georgia,serif;letter-spacing:-.03em}
+p{margin:6px 0}small{font-size:12px;color:#506560}.tag{overflow-wrap:anywhere;font-weight:700;color:#7e4715;font-size:12px;letter-spacing:.09em}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:15px 0}
+nav{position:sticky;top:0;background:#f5f5ef;padding:6px 0;border-bottom:1px solid #c4d3c7}
+nav .bar{margin:0}button,select{font:inherit;color:#104d39;background:white;border:1px solid #a4bbb1;border-radius:7px;padding:8px 12px;cursor:pointer}
+button{font-size:14px;font-weight:620}button:hover{background:#e5f2ec}button:disabled{cursor:default;opacity:.45}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #05a888;outline-offset:2px}
+table{width:100%;border-collapse:collapse;background:white;table-layout:fixed}th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #e3eae4}
+th{font-size:13px;color:#465a56}th:first-child{width:82px}th:last-child{width:145px}select{width:100%;font-size:14px}
+td .value{white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:plaintext;font-weight:570}
+tr[data-state="clear"]{background:#eaf5ef}tr[data-state="mask"]{background:#fde5dc}tr[data-state="check"]{background:#fff2c5}
+#return{background:white;padding:17px;border:1px solid #d7e2da;border-radius:12px;margin:16px 0}
+h2{font-size:18px;margin:0 0 8px}textarea{width:100%;font-size:14px;line-height:1.35;min-height:78px;padding:10px;border-radius:6px;border:1px solid #c3d2cd;background:#fafbf8}
+#next{background:#135741;color:white}progress{width:100%;accent-color:#135741;height:10px}
+@media(max-width:580px){th,td{padding:8px 4px}th:first-child{width:49px}th:last-child{width:91px}td .value{font-size:14px}button,select{font-size:13px;padding:7px 4px}h1{font-size:27px}.bar{gap:6px}body{font-size:15px}}
+</style>
+</head>
+<body><main>
+<div class="tag">OWNER ONLY &nbsp;·&nbsp; OFFLINE &nbsp;·&nbsp; S2_VERSION</div>
+<h1>Check possible personal details</h1>
+<p>Read each entry. Mark <b>Mask</b> for a person’s name or contact detail, <b>Unsure</b> if you need context, and <b>Clear</b> for an organization or an ordinary reference. Check the highlighted numbers first. Each highlighted occurrence has its own code. Use Unsure to request a private context check.</p>
+<p><small>Organization words help sort the list. Read each name. An award prefix ends at the first comma to leave out addresses. If it looks cut short, choose Unsure. This checks privacy only. Nothing is saved or sent automatically. Keep the file private.</small></p>
+<nav aria-label="Review pages"><div class="bar">
+<button id="prev">← Back</button><b id="page"></b><span id="stats" role="status"></span><button id="next">Next →</button>
+</div><progress id="bar" value="0" max="1" aria-label="Reviewed"></progress></nav><p id="open" role="status"></p>
+<noscript>To prepare a code-only summary, open this HTML file in a browser with JavaScript enabled.</noscript>
+<table><thead><tr><th>Code</th><th>Candidate</th><th>Your check</th></tr></thead>
+<tbody><!--PRIVATE_ROWS--></tbody></table>
+<div class="bar"><button id="reviewed">Clear remaining names on this page</button><button id="undo" disabled>Undo page action</button><button id="find">Next pending</button></div>
+<div id="return"><h2>Reply with codes only</h2>
+<p>Copy your full or partial summary into this private project chat before closing the file. Share only the summary. Mask, Unsure and Pending stay open for follow-up. Sending these codes does not change records or authorize a run.</p>
+<textarea readonly aria-label="Review summary" id="result" spellcheck="false" placeholder="No decisions yet"></textarea>
+<button id="select">Select summary</button> <small>Use your usual copy shortcut.</small></div>
+</main>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const rows=[...document.querySelectorAll('tbody tr')];
+const contacts=rows.filter(r=>r.dataset.id.startsWith('P')),names=rows.filter(r=>r.dataset.id.startsWith('N'));
+const pages=contacts.length?[contacts]:[];
+for(let i=0;i<names.length;i+=20)pages.push(names.slice(i,i+20));
+let current=0,undo=[],confirming=false;
+const choice=r=>r.querySelector('select');
+function pack(codes){
+ const ranges=[];
+ for(const code of codes){
+  const last=ranges[ranges.length-1];
+  if(last && last[1][0]===code[0] && Number(last[1].slice(1))+1===Number(code.slice(1)))last[1]=code;
+  else ranges.push([code,code]);
+ }
+ return ranges.map(([a,b])=>a===b?a:a+'–'+b).join(', ')||'none';
+}
+function update(){
+ confirming=false;byId('reviewed').textContent='Clear remaining names on this page';
+ const groups={clear:[],mask:[],check:[],pending:[]};
+ rows.forEach(r=>{const s=choice(r).value||'pending';groups[s].push(r.dataset.id);r.dataset.state=s});
+ const reviewed=rows.length-groups.pending.length;
+ byId('stats').textContent=reviewed+' / '+rows.length+' checked';
+ byId('open').textContent=(rows.length-groups.clear.length)+' open · '+groups.pending.length+' pending · '+groups.mask.length+' to mask · '+groups.check.length+' unsure';
+ byId('page').textContent=(current+1)+' of '+pages.length;
+ byId('bar').max=rows.length;byId('bar').value=reviewed;
+ byId('prev').disabled=current===0;byId('next').disabled=current===pages.length-1;
+ byId('reviewed').disabled=pages[current]===contacts||!pages[current].some(r=>!choice(r).value);
+ byId('undo').disabled=!undo.length;
+ byId('find').disabled=reviewed===rows.length;
+ const summary=['S2_VERSION',reviewed===rows.length?'Reviewed all '+rows.length:'Incomplete, '+reviewed+' of '+rows.length,
+ 'Mask '+groups.mask.length+' · '+pack(groups.mask),'Unsure '+groups.check.length+' · '+pack(groups.check),
+ 'Clear '+groups.clear.length+' · '+pack(groups.clear),'Pending '+groups.pending.length+' · '+pack(groups.pending)];
+ byId('result').value=reviewed?summary.join('\n'):'';
+ byId('select').disabled=!reviewed;
+}
+function go(i){
+ if(i<0||i>=pages.length)return;
+ current=i;undo=[];
+ rows.forEach(r=>{r.hidden=!pages[current].includes(r)});
+ update();window.scrollTo(0,0)
+}
+rows.forEach(r=>{choice(r).value='';choice(r).onchange=()=>{undo=[];update()}});
+byId('prev').onclick=()=>go(current-1);
+byId('next').onclick=()=>go(current+1);
+byId('reviewed').onclick=()=>{
+ if(pages[current]===contacts)return;
+ const remaining=pages[current].filter(r=>!choice(r).value);
+ if(!confirming){
+  confirming=true;byId('reviewed').textContent='Confirm I checked all '+remaining.length+' remaining names on this page';return;
+ }
+ undo=remaining;
+ undo.forEach(r=>{choice(r).value='clear'});update();
+};
+byId('undo').onclick=()=>{undo.forEach(r=>{choice(r).value=''});undo=[];update()};
+byId('find').onclick=()=>{const p=pages.findIndex(page=>page.some(r=>!choice(r).value));if(p<0)return;go(p);choice(pages[p].find(r=>!choice(r).value)).focus()};
+byId('select').onclick=()=>{byId('result').focus();byId('result').select()};
+if(pages.length)go(0)
+</script></body></html>

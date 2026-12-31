@@ -94,6 +94,10 @@ The final [seven-paper reconciliation](search/targeted/evidence.md) is 15,942 by
 
 The [aggregate file](inspection/summary.json) contains 1,316 bytes, SHA-256 `00948d11e024535b86c1600478ebe27ed2617efcc73fd114bc57a0974bf6d30e`. The [read-only script](scripts/inspection/records.py) fixes the private source revision, digest of the manifest and permitted paths. No private checklist, source records, supplier mapping or answers are in Git. See the [result and reproduction commands](../checkpoints/02-record-inspection.md#result) for limits and unresolved human checks. The records are unfrozen.
 
+### Private owner checklist
+
+Recreate the [restricted local file](../checkpoints/02-record-inspection.md#owner-checklist) only with project authorization. Initial file size 125,342 bytes. The file identifies the ordered rows with a private SHA-256 prefix and the source revision. The preparer checks the entire local file byte for byte. Keep the generated HTML, digest, replies and correspondence with the entries private. No owner decisions have been entered by the program. The [template](scripts/inspection/review-template.html) contains no source data.
+
 ### Business illustration
 
 The [fictional walkthrough](illustrations/buyer-conversation.html) is 13,487 bytes, SHA-256 `a159e7f2ae6d6bb2356fb181b4c26424f7323b0cfc13eb7eb68395c32fe5dabe`. It is self-contained original explanatory material. Keep it out of study inputs and every evaluation.
