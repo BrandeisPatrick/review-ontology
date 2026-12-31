@@ -90,6 +90,10 @@ The closed 1B ledger has 31 events and 9,298 bytes, SHA-256 `c1a94783b92a5568c8b
 
 The final [seven-paper reconciliation](search/targeted/evidence.md) is 15,942 bytes, SHA-256 `57a1d6c3069b1b192b0a796a98491724f228834f3dba0c92871bb8aa454e407a` at the #1B pass. The [closed audit](scripts/targeted/verify_closed.py) verifies both the private ledger and the public totals offline.
 
+### S2 inspection
+
+The [aggregate file](inspection/summary.json) contains 1,316 bytes, SHA-256 `00948d11e024535b86c1600478ebe27ed2617efcc73fd114bc57a0974bf6d30e`. The [read-only script](scripts/inspection/records.py) fixes the private source revision, digest of the manifest and permitted paths. No private checklist, source records, supplier mapping or answers are in Git. See the [result and reproduction commands](../checkpoints/02-record-inspection.md#result) for limits and unresolved human checks. The records are unfrozen.
+
 ## Does not exist yet
 
 The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The records are not frozen yet.

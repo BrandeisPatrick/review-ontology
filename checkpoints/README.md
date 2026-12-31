@@ -1,6 +1,6 @@
 # Checkpoints and experiments
 
-**Roadmap approved for phases 1 and 2.** [Targeted 1A and 1B](01-targeted-review.md#final-1b-decision) passed at $0.0020239 total including the cutoff. The [original pause](01-question-open.md#result) remains historical. The [read-only S2 inspection](02-record-inspection.md) is next. No question, scoring or framework trial has run. [Handoff](../HANDOFF.md#next-step) controls authorization.
+**Roadmap approved for phases 1 and 2.** [Targeted 1A and 1B](01-targeted-review.md#final-1b-decision) passed at $0.0020239 total including the cutoff. The [original pause](01-question-open.md#result) remains historical. The [read-only S2 inspection](02-record-inspection.md#result) found unresolved privacy checks. #2 stays open. No question, scoring or framework trial has run. [Handoff](../HANDOFF.md#next-step) controls authorization.
 
 Phase 1 groups design (#1A and #1B), implementation (#2), evaluation (#3–4) and a practice measurement (#5). Phase 2 covers the hidden comparison (#6), diagnosis (#7), transfer (#8) and agent test (#9). The phase numbers leave the original study IDs unchanged. A pilot cannot establish a winner. Additional model comparisons and the ontology study need a separate decision.
 
@@ -39,7 +39,7 @@ No checkpoint has a wall-clock deadline. The [eight-hour build limit and fallbac
 | Before 1A | Targeted rules, start and scope granted on December 30 | Complete |
 | Before 1B | Seven abstracts approved within $0.05. Check the v2 1A result, account and metering first | Only exceptions |
 | Before each page | Apply standing authority to agreed work. Review, lock and verify each page. Escalate missing rules, mandatory stops and changes | Only exceptions |
-| Before writing questions in 2 | Review 20 sample questions privately and strike unrealistic ones | About 10 minutes |
+| Before writing questions in 2 | The owner responded to the 20 examples with no exclusions and requested realistic conversations | Feedback received |
 | After 3 passes | Check 20 risky answers from 2. Any error triggers a whole-key recheck | About 20 minutes |
 | Before locking 5 | Decide the [proposed additional stop](../plan/PENDING.md#p3-detectable-lead) | Unspecified |
 | After 5 and 6 | Receive short reports. No extra sign-off for the report itself. The next page still needs approval. Decide the [optional side study](../plan/PENDING.md#separate-ontology-study) after 5 | Unspecified |

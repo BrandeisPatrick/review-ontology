@@ -22,7 +22,7 @@ This could avoid an inconclusive $125 comparison. It costs nothing to decide. A 
 
 ## P5 Spending limits
 
-**Before spending.** The [goal](GOAL.md) caps practice at $50 and main plus cross-checks at $200. The [plan](PLAN.md#6-stages-cost-and-time) allows practice savings to carry forward. Keep the goal's split unless the owner changes it. Resolve the conflict explicitly to avoid silently enlarging the main budget.
+**Before spending.** The [goal](GOAL.md) caps practice at $50 and main plus cross-checks at $200. The [plan](PLAN.md#6-stages-cost-and-time) allows practice savings to carry forward. The owner authorized separate limits. Use the goal’s $50 and $200 limits and the separate $16 agent limit. No carry forward. The other forecast issues below remain open.
 
 Price the conditional graph-off check, retries and any full rebuilds before the decision at 5. The [calculator](../work/numbers/cost.py) assumes an update costs 7% of a build. Page 4 charges a full build when updates fail. Two optional Wikontic builds cost about $56 and must fit inside the limits. Decide by money alone before seeing hidden scores, as required by [scoring](scoring.md#ranges). These adjustments could trigger existing cuts earlier.
 
@@ -31,6 +31,10 @@ The estimates have no separate allowance for paid search refreshes before 6 and 
 ## P6 Agent comparison
 
 **Before results can affect selection.** Fix the 80 answerable question IDs and ten extra missing-fact questions privately before seeing the main outcomes. The [agent page](../checkpoints/09-ai-agent.md#next) currently puts writing the extras at the start of 9. Specify the widening calculation, comparison family and repetition reduction before the agent run. The [forecast](../work/numbers/power.py) uses a factor of 2.51 without fixing a scoring rule. This would limit selection bias and allow independent reproduction. Retain the proposed sample size, five-point minimum and $16 cap.
+
+## End-to-end business conversations
+
+The owner wants realistic follow-ups through a completed business task. The [20-case pilot proposal](conversations.md) separates conversation handling from the existing test with one request per question. It requires a private, independent source pool, a scope decision, review capacity and a cost ceiling before execution. Do not change the 200 hidden questions, 95 linked cases, agent test or verdicts.
 
 ## Separate ontology study
 
@@ -44,7 +48,7 @@ These are gaps for a future researcher to resolve before the affected work. The 
 |---|---|
 | 1B | Check the [meter and actual run status](../HANDOFF.md#next-step) before each authorized request. No blind retry or eighth input. |
 | 1A | Keep the original unresolved list archived. The replacement scope is limited to the seven named papers and five implementations. |
-| 2 | Authorized private card and full manifest check, human name review, UK company-record licence version and frozen checksums. The [curation script](../work/scripts/v2_data/curate_dataset.py) requires private `draft_records/masks.json`, absent from the [public input list](../work/DATA.md#behind-it-drafts-and-input-files). Verify its presence privately. |
+| 2 | The [S2 check](../checkpoints/02-record-inspection.md#result) verified the private card, manifest and masking input. Human name, contact and near-copy review, UK company-record licence version and the checksum freeze remain open. |
 | 2–3 | Questions, proofs, split IDs, alternate wordings, simulation seeds, scoring code and call counter. The 1% false-win check concerns one equal pair. The [plan's estimate across 20 comparisons](PLAN.md#3-the-test) is different. The 150-question stop floor leaves no permission to shrink the required 200. |
 | 3 | The [forecast](../work/numbers/checkpoint_odds.py) treats each of the 60 questions as one trial. The [cost model](../work/numbers/cost.py) prices three answers per question before cuts. Reconcile the assumptions with [averaging over tries](scoring.md#right-answer) before interpreting the odds. |
 | 3–5 | Opponent settings and tie handling, [meaning-search and reranking models](DESIGN.md#fixed-versions), reserve LightRAG version, adapters, synthetic texts, test questions and planted paths. Time to finish and actual model costs remain unknown. |

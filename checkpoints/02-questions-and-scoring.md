@@ -1,6 +1,6 @@
 # 2. Do our questions need linked records, and is our scoring right?
 
-**Design review · December 30, 2026.** Phase 1 is approved. Only the read-only [S2 record inspection](02-record-inspection.md) is scheduled. The trial count below is proposed. No freeze, question writing, simulation or model check has run. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
+**Design review · December 30, 2026.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. Human checks remain open. The trial count below is proposed. No freeze, question writing, simulation or model check has run. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
 
 ## Question
 
@@ -59,4 +59,4 @@ Empty. Later: go on, change or stop, with the date, the reason and who decided.
 
 ## Next
 
-First verify the [record inventory and privacy](../plan/DESIGN.md#steps) under S2. Keep question writing on hold until the owner review and data freeze. Checkpoint 3 depends on the pre-practice checks. No hidden run follows directly from this page.
+Complete the private [record and privacy checks](02-record-inspection.md#result) under S2. The owner indicated no sample exclusions and asked for realistic conversations. Keep question writing on hold until the data freeze. The [conversation proposal](../plan/conversations.md) is separate from this test. Checkpoint 3 depends on the pre-practice checks. No hidden run follows directly from this page.

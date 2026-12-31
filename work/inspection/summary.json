@@ -1,0 +1,54 @@
+{
+  "companies": 517,
+  "duplicate_groups": 41,
+  "duplicate_records": 96,
+  "exact_cross_set_text_overlap": 0,
+  "inputs_verified": 9,
+  "linked_alias_overlap": 0,
+  "linked_main_firms": 454,
+  "linked_update_firms": 63,
+  "main": 2717,
+  "main_flags": {
+    "named_without_trusted_link": 298,
+    "no_named_supplier": 320,
+    "partial_multi_awards": 25,
+    "uncertain": 24,
+    "with_name_derived_link": 28
+  },
+  "main_names_to_update_aliases": 0,
+  "mask_match_rows": 0,
+  "normalized_overlap": 0,
+  "pattern_hits": {
+    "email": 0,
+    "number_hint": 0,
+    "phone": 143
+  },
+  "phone_occurrences": {
+    "embedded_in_reference": 1,
+    "notice_identifier_confirmed": 141,
+    "payment_line_needs_review": 3
+  },
+  "phone_rows": {
+    "embedded_in_reference": 1,
+    "notice_identifier_confirmed": 141,
+    "payment_line_needs_review": 1
+  },
+  "practice": 1242,
+  "practice_crossing_groups": 1,
+  "record_keys": 2907,
+  "shared_company_ids": 0,
+  "short_label_overlap": 0,
+  "short_main_labels": 15,
+  "short_update_labels": 0,
+  "sources": 8,
+  "unlinked_name_candidates": 209,
+  "update": 190,
+  "update_flags": {
+    "named_without_trusted_link": 0,
+    "no_named_supplier": 0,
+    "partial_multi_awards": 0,
+    "uncertain": 0,
+    "with_name_derived_link": 0
+  },
+  "update_names_to_main_aliases": 0
+}
