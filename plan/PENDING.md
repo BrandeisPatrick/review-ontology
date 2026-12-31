@@ -10,6 +10,15 @@ The owner replaced the exhaustive two-provider screen with the [targeted seven-p
 
 **Resolved by the owner on December 31, 2026.** The earlier reference to one additional no-record check means one condition with three fresh attempts for each of 220 answerable questions. Replace an item if Claude answers correctly at least twice. This retains the [existing rule](../checkpoints/02-questions-and-scoring.md#pass-rule) and the 660 no-record attempts already in the [cost calculation](../work/numbers/checkpoint_odds.py). The separate [local privacy check](../checkpoints/02-local-privacy.md) and permission to make calls remain independent.
 
+## Checkpoint 2 evidence and repeatability
+
+**Asked December 31. Neither interpretation has been adopted.** Preserve the existing rules pending a decision.
+
+- **Surviving multi-record evidence.** If another combination still proves the answer after removing a required record, the original proof cannot establish that all of its rows are necessary. Recommend a same-category replacement, accounting for the alternate proof separately. Keep the original part (a) trigger for a single-record shortcut or at least two correct replies in a given omission condition. A no-record-only failure belongs to part (b). Do not expand the 30-of-119 trigger on this proposal.
+- **Repeatability.** For two money or percentage replies, 99 is within 1% of 100 but 100 is outside 1% of 99. Recommend requiring acceptance both ways for each pair. This would leave accuracy relative to the correct value unchanged. The [current draft](../work/scripts/scoring/answers.py) leaves a directional conflict unresolved.
+
+Neither proposal settles study authorization. See [proof checks](proof-checks.md), the [checkpoint](../checkpoints/02-questions-and-scoring.md) and the [handoff](../HANDOFF.md#next-step).
+
 ## P3 Detectable lead
 
 **Before locking [5](../checkpoints/05-worth-its-price.md#pass-rule).** The owner must decide whether to add a stop and review before the main test if the smallest provable gap on all 200 exceeds 13 points for frameworks built three times. The [estimated odds](../work/numbers/checkpoint_odds.txt) give a 66% chance of recognizing a true 15-point advantage at a 13-point cutoff. Even a 10-point cutoff gives only 50% detection of a true 10-point gain.
