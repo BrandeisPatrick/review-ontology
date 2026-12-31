@@ -104,7 +104,7 @@ The [fictional walkthrough](illustrations/buyer-conversation.html) is 13,487 byt
 
 ## Does not exist yet
 
-The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The records are not frozen yet.
+The 60 practice and 200 hidden questions with their answers, graphs, answers and call logs. The original store is unchanged. The local S2 derivative is frozen for integrity only.
 
 ## Only on the temporary machine, not saved on purpose
 
@@ -119,3 +119,5 @@ The 60 practice and 200 hidden questions with their answers, graphs, answers and
 The project Git administration directory contains `s2-20261231/source/`, a local owner-only mirror of the nine approved inspection inputs and the full manifest, with nested separators encoded as double hyphens. Recover exactly those paths from the authorized private project dataset at the [pinned revision](scripts/inspection/records.py). For each file the original pinned manifest gives exact bytes and SHA-256. No raw drafts or study questions are in this mirror. The local tools and public tokenizer vocabulary under the same administrative folder are replaceable. See [reproduction](../checkpoints/02-local-privacy.md#reproduce-locally). Keep this directory and all derived private work outside commits and the public report.
 
 The local S2 review directory is `s2-20261231/candidate-<manifest digest>/` under the project Git administration directory. This is same-machine only. It is reproducible with the pinned inputs and exact script version in the [review procedure](../checkpoints/02-local-privacy.md#reproduce-locally). Its private manifest gives bytes and SHA-256 for both proposed JSONL files, observation and edit histories, the two scan traces, the mapping of resolved flags and the comparison report. Its own SHA-256 names the directory. The comparison contains the revised source counts and token totals. The original source table is unchanged. Never expose this directory to a study system or a public repository. Files are owner-only and checked without overwriting prior copies.
+
+The owner-only local marker `s2-20261231/s2-local-v1.json` binds the digests and sizes of the two revised files to the private review manifest and locked goal and rule. The [seal verifier](scripts/inspection/seal_local.py) requires that exact manifest, complete files, protected permissions and the same verification scripts. No private copy, checksum marker or raw evidence is carried by a public clone. Keep the original store, review history and sealed derivative distinct. No private transfer or release is authorized by this marker.

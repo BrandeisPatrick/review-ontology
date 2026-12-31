@@ -70,6 +70,8 @@ There were 4,324 proposal observations and 4,731 original comparison checks. All
 
 The earlier 25 incompletely linked multi-winner records include 14 with some trusted links and 11 counted under no trusted link here. Edits touch 2.01% of records with no trusted link and 0.13% of fully linked records. This can matter even though only 0.31% of all records changed. Keep these limitations with future business conclusions.
 
+**Final context check.** The potentially competing registered spelling had separate registration and commercial evidence. No competing spelling remains on hold. Of the 146 possible adjacent pairs in the revised records, six abutted a legal ending. Five had registered wording. The other was in a comma-separated list of companies with both procurement and industry language and no personal contact or title cues. Required this context explicitly for a prose exception and added a test for an unsupported example. The 39 tests passed. Only the two private traces and manifest changed. All other candidate files, including both record files and the exact edits, stayed identical. Again all nine files reproduced from the pinned inputs. Two independent result checks support a local checksum freeze only.
+
 ### Reproduce locally
 
 Use [local_source.py](../work/scripts/inspection/local_source.py) only with the approved project access. Its default is offline. The explicit `--stage-originals` option fetches missing originals at the pinned revision into the owner-only Git administration directory. The recheck verifies bytes, all original digests and token lengths. The [independent checker](../work/scripts/inspection/independent_privacy.py) has separate detection, linkage and edit-replay logic. Its [tests](../work/scripts/inspection/test_independent_privacy.py) use invented records. Broad flags can include ordinary vocabulary, dates or amounts. A scan without edit reconciliation cannot authorize use.
@@ -80,4 +82,6 @@ After the offline source check, run `python3 -I -B work/scripts/inspection/revie
 
 ## Decision
 
-Pending independent review. No freeze or transfer.
+**December 31, 03:35 UTC · passed for local integrity only · $0.** Independent business and engineering review and a separate check against the goal support this scoped decision. No unresolved material issue was detected for this operation. The [local checksum seal](../work/scripts/inspection/seal_local.py) was recorded after a fresh recheck and verified in a separate process. It binds both record files to the reviewed evidence, source revision and locked rules. No authority for transfer or system use. The remaining #2 tests and later owner audit are still open.
+
+Run `python3 -I -B work/scripts/inspection/seal_local.py` to verify the existing seal. For authorized restoration from the pinned inputs and the matching code, repeat the full checks above. Only with the recorded freeze decision and provenance verified, `--seal` reconstructs the private marker. It will not overwrite a different seal. A new copy cannot independently establish continuity with missing historical evidence.

@@ -39,6 +39,19 @@ def word_pairs(value):
             yield a,b
 
 
+def organization_list(body,a,b):
+    # Additional evidence for an unstructured notice list. A legal ending
+    # by itself, even on a supplier line, can never clear a name pair.
+    return (re.search(r'(?i)\b(?:suppliers?|tenderers?|awarded|firms?|providers?|lots?|'
+                      r'contractors?|organisations?|parties|appointed|partners|framework|'
+                      r'consortium)\b',body)
+            and not (PERSONAL.search(body) or audit.CONTACT.search(body) or audit.TITLE.search(body))
+            and INDUSTRY.search(body[:a.start()])
+            and re.search(r'(?i)\b(?:ltd|limited|llp|plc|cic|llc|inc)\b\s*,\s*$',body[:a.start()])
+            and re.match(r'(?i)\s+(?:ltd|limited|llp|plc|cic|llc|inc)\b\s*,',body[b.end():])
+            and len(re.findall(r'(?i)\b(?:ltd|limited|llp|plc|cic|llc|inc)\b\s*,',body))>=3)
+
+
 def classify(field,body,a,b,official):
     left=body[:a.start()]
     right=body[b.end():]
@@ -48,6 +61,11 @@ def classify(field,body,a,b,official):
     if pair in official:
         return 'registered word pair'
     next_word=re.match(r'\s+(\w+)',right)
+    if (audit.LEGAL.fullmatch(b[0]) or
+            (next_word and audit.LEGAL.fullmatch(next_word[1]))):
+        if organization_list(body,a,b):
+            return 'enumerated businesses with procurement and sector terms'
+        return 'hold free pair with legal ending'
     if (PLACE.fullmatch(b[0]) or scan.TERMS.fullmatch(b[0])
         or next_word and (PLACE.fullmatch(next_word[1]) or scan.TERMS.fullmatch(next_word[1]))):
         return 'adjacent property or business term'

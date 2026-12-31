@@ -49,6 +49,18 @@ class Checks(unittest.TestCase):
         self.assertIn('hold suffix without corroboration',
                       self.flags('Entry\nSupplier: Fiction Ltd trading as Ava Example Ltd'))
 
+    def test_unstructured_legal_ending_needs_evidence(self):
+        self.assertIn('hold free pair with legal ending',
+                      self.flags('Entry\nDescription: Ava Example Ltd'))
+        self.assertIn('hold free pair with legal ending',
+                      self.flags('Entry\nAwarded to: Toy Services, Toy Road (lots 1) Ava Example Ltd'))
+        self.assertIn('hold free pair with legal ending',
+                      self.flags('Entry\nA Ltd, Ava Example Ltd, B Ltd, another.'))
+        self.assertIn('enumerated businesses with procurement and sector terms',
+                      self.flags('Entry\nProviders include Toy Design Ltd, Ava Example Ltd, B Ltd, C.'))
+        self.assertIn('hold named person near contact cue',
+                      self.flags('Entry\nContact Toy Design Ltd, Ava Example Ltd, B Ltd, providers.'))
+
     def test_mask_does_not_suppress_neighbor(self):
         self.assertTrue(mask_local.address_risk('[private address] then Flat 3A'))
         self.assertFalse(mask_local.address_risk('[private address]'))
