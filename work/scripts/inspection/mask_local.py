@@ -215,6 +215,17 @@ def propose(bundle,lexicon,encoder):
         text=row['text']
         for role,offset,label in labels(text,known):
             mark=name_class(label,known,lexicon)
+            # Screen the stem even for a structured business label. Do
+            # not suppress personal evidence with a legal ending alone.
+            core=re.sub(r'(?i)\b(?:ltd|limited|plc|llp|llc|cic|inc|co|lp)\.?\s*$','',label).strip(' ,.')
+            if (mark=='business wording' and core!=label.strip(' ,.') and not TRADING.search(label)
+                    and not re.search(r'[\d&+]',core) and not TERMS.search(core)
+                    and (weak_pattern(core,lexicon) or name_class(core,set(),lexicon)=='personal pattern')
+                    and role not in {'ultimate parent company','parent organisation','earlier name'}):
+                if business_stem(core) in registered:
+                    mark='registered business stem'
+                else:
+                    mark='personal pattern'
             personal_parts=[part for part in TRADING.split(label) if part!=label
                             and name_class(part,known,lexicon)=='personal pattern']
             if personal_parts and mark=='personal pattern':

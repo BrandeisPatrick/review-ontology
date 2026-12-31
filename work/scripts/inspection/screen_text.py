@@ -21,6 +21,14 @@ RESIDENCE=re.compile(r'(?i)\b(?:residen(?:ce|tial)|private|person(?:al)?|home|'
                      r'ap(?:ar)?t(?:ment)?|flat|suite|cottage|care of|c/o)\b.{0,25}\b'
                      r'(?:[a-z]{1,2}\d[a-z\d]?\s*\d[a-z]{2}|(?:\d|no\.)\s*\d+\s+'
                      r'\w+\s+(?:lane|way|court|road|street))\b')
+INDUSTRY=re.compile(
+    r'(?i)\b(?:agency|trade|insurance|park|coach|event|strategy|consultancy|staffing|care|'
+    r'management|social|travel|group|education|food|design|training|homes|property|club|'
+    r'fitness|sport|resources|data|healthcare|market|medical|environmental|law|surveys|'
+    r'restaurant|art|audit|construction|plumbing|media|building|technology|solutions|builders|'
+    r'software|business|access|finance|capital|school|partnership|energy|lighting|employment|'
+    r'architects|commercial|support|networks|consulting|it|recruitment|transport|digital|'
+    r'expert|legal|works)\b')
 INSTITUTION=re.compile(r'(?i)\b(?:care|nursing|hospital|sheltered|lodge|centre|senior|health)\b')
 
 
@@ -53,20 +61,85 @@ def classify(field,body,a,b,official):
     return 'hold bare name pair'
 
 
+def suffix_review(bundle,lex):
+    """Look through legal endings. A suffix in isolation never settles a name."""
+    keys={k['id']:k for k in bundle[audit.KEYS]}
+    firms={f['company_number']:f for f in bundle[audit.FIRMS]}
+    exact={audit._key(s) for f in firms.values() for s in [f['official_name']]+[
+           v['name'] for v in f.get('former_names',[])] if s}
+    findings=[]
+    trading={}
+    for fn in scan.FILES:
+        for row in bundle[fn]:
+            for j,(field,body) in enumerate(audit._line_parts(audit._plain(row['text']))):
+                if field not in audit.SUPPLIER|audit.EXTRA:
+                    continue
+                for label in audit._labels(field,body,exact):
+                    parts=audit.TRADING.split(label)
+                    for part in parts:
+                        text=part.strip(' ,.')
+                        core=audit.LEGAL.sub('',text).strip(' ,.')
+                        words=scan.name_words(core)
+                        if not words or core==text:
+                            continue
+                        initials=audit.INITIAL.match(core) or (len(words[0])==1 and len(words)>1)
+                        if not (scan.name_class(core,set(),lex)=='personal pattern' or
+                                scan.weak_pattern(core,lex) or initials or audit.TITLE.search(core)):
+                            continue
+                        linked_names=[s for n in keys[row['id']]['company_numbers']
+                                      for f in [firms[n]] for s in [f['official_name']]+
+                                      [v['name'] for v in f.get('former_names',[])] if s]
+                        if audit._key(text) in exact:
+                            why='registered spelling'
+                        elif (scan.business_stem(text) and
+                              any(scan.business_stem(text)==scan.business_stem(s) for s in linked_names)):
+                            why='registered business stem'
+                        elif audit.TITLE.search(core):
+                            why='hold title before suffix'
+                        elif (scan.TERMS.search(core) or audit.ORG.search(core)):
+                            why='commercial words within stem'
+                        elif (re.search(r'[A-Za-z]\d|\d[A-Za-z]',core) and
+                              len(words)>=2 and field=='awarded to'):
+                            why='alphanumeric trading label in award'
+                        elif (field in {'ultimate parent company','parent organisation'} and
+                              re.search(r'(?i)\b(?:llp|ltd|limited|plc|cic)$',text)
+                              and linked_names and len([w for w in words if len(w)==1])>=2):
+                            why='corporate parent and acronym'
+                        elif (field=='awarded to' and len(words)>=4 and
+                              all(len(s)==1 for s in words[:3]) and INDUSTRY.fullmatch(words[-1])
+                              and words[-1] not in lex[1] and audit.POST.search(body)):
+                            why='business sector with acronym and postal award'
+                        elif (len(parts)>1 and re.search(r'[&+]',core)):
+                            why='check repeated trading organization'
+                        else:
+                            why='hold suffix without corroboration'
+                        identity=scan.plain(text)
+                        trading.setdefault(identity,set()).add(row['source'])
+                        findings.append((row['id'],j,body.find(part),'legal_ending',why,identity,field))
+    for rid,j,pos,rule,why,word,field in findings:
+        if why=='check repeated trading organization':
+            why=('trading organization repeated across sources' if len(trading[word])>1
+                 else 'hold trading name')
+        elif (why=='hold suffix without corroboration' and len(trading[word])>1
+              and field in {'ultimate parent company','parent organisation'}):
+            why='parent field corroborated across sources'
+        yield rid,j,pos,rule,why
+
+
 def screen(bundle,lex):
     registered={scan.plain(s) for comp in bundle[audit.FIRMS] for s in
                 [comp.get('official_name')]+[t['name'] for t in comp.get('former_names',[])] if s}
     official={(a[0],b[0]) for s in registered for a,b in word_pairs(s)}
-    trace=[]
+    trace=list(suffix_review(bundle,lex))
     for fn in scan.FILES:
         for row in bundle[fn]:
             text=audit._plain(row['text'])
-            addresses=set()
+            addresses=[]
+            starts=[0]+[z.end() for z in re.finditer(r'\r\n|[\n\r\v\f\x1c-\x1e\x85\u2028\u2029]',text)]
             for a,b,label,addr,ok in scan.award_blocks(text,registered):
                 if (ok and scan.TERMS.search(label) and audit.POST.search(addr)
                         and not PERSONAL.search(addr) and not scan.address_risk(addr)):
-                    # Use only continuation lines fully inside an address.
-                    addresses.update(range(1+text.count('\n',0,a),1+text.count('\n',0,b)))
+                    addresses.append((a,b))
             for j,(field,body) in enumerate(audit._line_parts(text)):
                 for a,b in word_pairs(body):
                     if not (a[0].casefold() in lex[0] and b[0].casefold() in lex[1]):
@@ -75,7 +148,9 @@ def screen(bundle,lex):
                             or (a[0].isupper() and b[0].isupper())):
                         continue
                     why=classify(field,body,a,b,official)
-                    if (why=='hold bare name pair' and not field and j in addresses
+                    if (why=='hold bare name pair' and not field and
+                            any(x<=starts[j]+a.start() and starts[j]+b.end()<=y
+                                for x,y in addresses)
                             and re.fullmatch(r'(?i)north|east|west|south|green|industrial|uk',b[0])):
                         why='place ending within verified address boundary'
                     trace.append((row['id'],j,a.start(),'free_pair',why))

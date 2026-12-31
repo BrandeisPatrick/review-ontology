@@ -35,6 +35,20 @@ class Checks(unittest.TestCase):
         self.assertIn('hold bare name pair',self.flags(award.replace('AB1 2CD','unknown')))
         self.assertIn('hold bare name pair',self.flags("Entry\nAva Green,\n"+award))
 
+    def test_only_the_address_span_is_exempt(self):
+        award="Entry\nAwarded to: Fiction Services, Test Road,\nAB1 2CD (lots 1) Ava Green"
+        self.assertIn('hold bare name pair',self.flags(award))
+
+    def test_legal_ending_does_not_clear_person(self):
+        for label in ('Ava Example Limited','A. Example Ltd','Élodie Testeur plc'):
+            for field in ('Supplier','Also written','Awarded to'):
+                with self.subTest(field=field,label=label):
+                    trail=', 2 Toy Street (lots 1)' if field=='Awarded to' else ''
+                    body='Entry\n'+field+': '+label+trail
+                    self.assertIn('hold suffix without corroboration',self.flags(body))
+        self.assertIn('hold suffix without corroboration',
+                      self.flags('Entry\nSupplier: Fiction Ltd trading as Ava Example Ltd'))
+
     def test_mask_does_not_suppress_neighbor(self):
         self.assertTrue(mask_local.address_risk('[private address] then Flat 3A'))
         self.assertFalse(mask_local.address_risk('[private address]'))

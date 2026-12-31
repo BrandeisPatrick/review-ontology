@@ -38,7 +38,7 @@ FORBIDDEN=('duplicate_ids','duplicate_firm_keys','firm_key_difference','key_prop
            'multiple_supported_prefixes','aliases_cross_update','duplicate_text_pairs',
            'number_inventory_errors','spelling_inventory_errors','key_errors','key_id_errors',
            'duplicate_key_ids','key_order_errors','duplicate_draft_ids','missing_supplier_labels')
-RULE_MAPPING={'name pattern':'supplier spelling','ambiguous two-word label':'supplier spelling',
+RULE_MAPPING={'suffix without corroboration':'supplier spelling','name pattern':'supplier spelling','ambiguous two-word label':'supplier spelling',
               'initials in supplier':'supplier spelling','bare name pair':'supplier spelling',
               'numeric exposure':'unresolved contact number','number':'unresolved contact number',
               'residential signal':'potential home address','possible home':'potential home address'}
@@ -192,7 +192,7 @@ def covered_holds(original,after,orig,edits):
                 continue
             if rule=='possible_phone' and len(position.rsplit('\n',1)[-1])!=offset:
                 continue
-            if rule in ('free_pair','initials'):
+            if rule in ('free_pair','initials','legal_ending'):
                 left=position.rsplit('\n',1)[-1]
                 body=(left.partition(':')[2] if ':' in left else left).lstrip()
                 if not len(body)<=offset<len(body)+len(independent._plain(e['before'])):

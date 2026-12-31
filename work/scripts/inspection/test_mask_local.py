@@ -61,6 +61,17 @@ class Local(unittest.TestCase):
         self.assertFalse(d[KEYS][0]['all_linked'])
         self.assertIn('registered and trading spelling',{t[-1] for t in self.trace(d)})
 
+    def test_protect_unverified_personal_stem(self):
+        for label in ('Ava Example Ltd','A. Example Limited','Élodie Testeur plc'):
+            d=fake()
+            add(d,'Entry\nSupplier: '+label)
+            c,e,_=self.propose(d)
+            self.assertEqual([x['before'] for x in e],[label])
+            self.assertNotIn(label,c[MAIN][0]['text'])
+            d=fake()
+            add(d,'Entry\nSupplier: '+label,company='01234567',official=label)
+            self.assertEqual(self.propose(d)[1],[])
+
     def test_trading_name(self):
         d=fake()
         add(d,"Entry\nSupplier: Ava Example trading as Fiction Services")
