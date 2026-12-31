@@ -22,7 +22,7 @@
 
 Can the questions and scoring be trusted after 1B passes? Check access, masking and licences, review names by hand and freeze the records with checksums. After the owner removes unrealistic examples, a separate writer prepares all 60 practice and 200 hidden questions with proofs before any answers. They include 24 and 95 linked questions respectively. Prepare two alternative wordings for 60 hidden questions and a separate 100-question email sample.
 
-Check that no single record suffices. Remove each required record in turn for three tries per linked question. Test answerable questions without records too. Replace items still answered correctly in two of three tries. The [no-record count needs resolution](../plan/PENDING.md#p2-no-record-trials). Rewrite the recipe if more than a quarter fail the linked omission check.
+Check that no single record suffices. Remove each required record in turn for three tries per linked question. Use [three fresh tries without records](../plan/PENDING.md#p2-no-record-trials) for each answerable question. Replace an item if a given condition yields at least two correct answers in three tries. Rewrite the recipe if more than a quarter fail the linked omission check.
 
 A key-blind helper verifies all 200 answers from sources. Require at most 2% errors. Below 150 provable hidden questions, fewer than 50 linked suppliers or over 2% errors after one whole-key repair means stop. The floor does not reduce the required 200. The owner checks 20 risky answers after 3 passes. One error triggers full rechecking.
 

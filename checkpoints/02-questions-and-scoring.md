@@ -1,6 +1,6 @@
 # 2. Do our questions need linked records, and is our scoring right?
 
-**Design review · December 30, 2026.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. Human checks remain open. The trial count below is proposed. No freeze, question writing, simulation or model check has run. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
+**Design review · December 31, 2026.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. Human checks remain open. The owner approved the three-attempt no-record check. The rest of the page remains under review. No freeze, question writing, simulation or model check has run. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
 
 ## Question
 
@@ -20,7 +20,7 @@ A separate agent runs this check. Whoever tunes the systems or designs our own f
 
 **(a) Really linked?** A program checks that no single record holds both the thing asked about and the answer. Then an AI gets each of the 119 linked questions (24 practice and 95 hidden) with one needed record missing, each in turn, three fresh tries per omission. Check for duplicate records giving away the same fact. Count a failed question only once even when more than one omission fails.
 
-**(b) Known by heart?** The [proposed clarification](../plan/PENDING.md#p2-no-record-trials) is to run one additional condition with no records. For each of the 220 answerable questions (50 practice and 170 hidden), use three fresh tries. The 40 deliberately unanswerable items are excluded from this check. Three trials implement the existing two-of-three rule and match the [cost worksheet](../work/numbers/checkpoint_odds.py).
+**(b) Known by heart?** Under the [approved clarification](../plan/PENDING.md#p2-no-record-trials), run one additional condition with no records. For each of the 220 answerable questions (50 practice and 170 hidden), use three fresh tries, for 660 planned calls in this condition. The 40 deliberately unanswerable items are excluded from this check. Three trials implement the existing two-of-three rule and match the [cost worksheet](../work/numbers/checkpoint_odds.py).
 
 **(c) Right key?** A helper without access to the key answers all 200 hidden questions from the sources. Resolve discrepancies at the source. Record original errors before correcting them. The owner checks 20 of the riskiest name matches after #3 passes. This second audit is separate from reviewing the 20 examples. It remains open until complete.
 

@@ -1,6 +1,17 @@
 # Paper
 
-The report does not exist yet. It is written after checkpoint 9 and judged at [checkpoint 10](../checkpoints/10-claims.md). Its form stands in section 7 of [the plan](../plan/PLAN.md). The finished text goes to the owner's manuscripts repository, only after the owner's yes.
+The final report is written after checkpoint 9 and judged at [checkpoint 10](../checkpoints/10-claims.md). Its form stands in [section 7 of the plan](../plan/PLAN.md#7-the-report). The owner requested an earlier progress update in the manuscripts repository on December 31, 2026.
+
+## Manuscript update
+
+At completion of #2 or when solid, independently verified study findings become available, whichever comes first, prepare a clearly labelled interim update in [BrandeisPatrick/manuscripts](https://github.com/BrandeisPatrick/manuscripts). File checks, cost forecasts, a literature review and a fictional walkthrough alone cannot establish framework performance. If #2 finishes before comparative results, report the validated data, question and scoring checks with the remaining limitations. Make no ranking or purchasing claim.
+
+- Recheck the [repository instructions](https://github.com/BrandeisPatrick/manuscripts/blob/c2cbc6a44df6d6c39601561155dae0317a056c12/AGENTS.md) and [reading index](https://github.com/BrandeisPatrick/manuscripts/blob/c2cbc6a44df6d6c39601561155dae0317a056c12/README.md) at the latest revision. Use a dedicated draft branch. Use the existing project directory if one has appeared, otherwise use `review-ontology/`. No Review Ontology folder was present on December 31.
+- Match the other papers. Provide `README.md` with reading and reproduction instructions, `paper.tex`, the relevant section files, `references.bib`, `paper.bbl`, `paper.pdf` and `generated/paper.md`. Supply `figures.py`, checked figure values in `generated/figures.md` and all build inputs when there are figures. Mirror the root index links to the PDF, readable text, figure values where relevant, guide and research source. Limit edits to this project and its index entry.
+- Keep experiments here. Carry over checked aggregate findings with revision identifiers and citations. Keep private source records, hidden prompts, raw replies, owner decisions and review notes out of the manuscript repository. Use the established LaTeX format for business readers and state Claude’s actual role. Update the abstract, methods, results, limitations and captions together.
+- Follow the manuscript repository’s two review rounds with revision between them. Verify numbers and references, rebuild from clean sources, inspect every page and check figures in grayscale. Show the text to the owner before a public upload. Preserve the separate approval of the finished report. No main changes, PR, merge or release under this instruction.
+
+## Research notes
 
 | Page | What it holds |
 |---|---|

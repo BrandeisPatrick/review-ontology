@@ -21,7 +21,7 @@ for Q in (95,200):
 f=lambda v:' / '.join(f'{x:5.1f}' for x in v); K=range(3); R=[run(k) for k in K]; g=lambda s:[sum(v for n,v in r.items() if n.startswith(s)) for r in R]; add=lambda *v:[sum(x) for x in zip(*v)]
 scr,start,st1=g('1 Title'),g('1 Start'),g('1 ')
 opp=[300*(2*c('haiku',PLAIN[k])+c('haiku',SQL[k]))+2*60*3*(one('haiku',k)+c('haiku',RIGHT[k])) for k in K]          # tuning of the opponents and their practice answers: both already in stage 1
-miss=[(16*2+8*3.5+65*2+30*3.5+220)*3*c('haiku',RIGHT[k]) for k in K]                                               # each needed record missing in turn; every answerable question once more with no record
+miss=[(16*2+8*3.5+65*2+30*3.5+220)*3*c('haiku',RIGHT[k]) for k in K]                                               # three attempts per omission and three without records for each answerable question
 mini=[200*120/228*builds(SIX,'small','haiku',k)/1242+(20+30)*(ask(SIX,'haiku',k)+one('haiku',k)) for k in K]     # 200 short texts; 20 questions while repairing, then 30 new ones, asked once; opponents too
 half=[.5*300*ask(SIX,'haiku',k)+2/3*(60*3*ask(DEAR,'haiku',k)+60*6*ask(CHEAP,'haiku',k)) for k in K]   # what the cut still saves after the opponents have run
 rest=[st1[k]-scr[k]-opp[k]-start[k] for k in K]; prac=add(st1,miss,mini)

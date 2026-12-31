@@ -1,6 +1,6 @@
 # Decisions still open
 
-**P1 revised. P2–P6 remain pending.** The [v2 goal](GOAL.md) and [handoff](../HANDOFF.md#next-step) govern the approved phases. Only the owner changes scope, controls, cutoffs or budget.
+**P1 revised. P2 resolved. P3–P6 still have open items.** The [v2 goal](GOAL.md) and [handoff](../HANDOFF.md#next-step) govern the approved phases. Only the owner changes scope, controls, cutoffs or budget.
 
 ## P1 Search coverage
 
@@ -8,7 +8,7 @@ The owner replaced the exhaustive two-provider screen with the [targeted seven-p
 
 ## P2 No-record trials
 
-**Before approving [2](../checkpoints/02-questions-and-scoring.md#test).** The no-record instruction describes one more attempt, while the replacement rule requires two correct answers in three. Specify three no-record tries per answerable question. This makes the rule usable and agrees with the [cost calculation](../work/numbers/checkpoint_odds.py). It adds calls compared with a literal single attempt. Do not change the threshold or quietly exempt this check.
+**Resolved by the owner on December 31, 2026.** The earlier reference to one additional no-record check means one condition with three fresh attempts for each of 220 answerable questions. Replace an item if Claude answers correctly at least twice. This retains the [existing rule](../checkpoints/02-questions-and-scoring.md#pass-rule) and the 660 no-record attempts already in the [cost calculation](../work/numbers/checkpoint_odds.py). This clarification does not complete the separate human privacy check or authorize immediate calls.
 
 ## P3 Detectable lead
 
@@ -54,7 +54,7 @@ These are gaps for a future researcher to resolve before the affected work. The 
 | 3–5 | Opponent settings and tie handling, [meaning-search and reranking models](DESIGN.md#fixed-versions), reserve LightRAG version, adapters, synthetic texts, test questions and planted paths. Time to finish and actual model costs remain unknown. |
 | 6–7 | Frozen settings and in-house method, per-framework graph-off definitions, winner and set tie handling, pairing, repetitions and interval method for the graph-off comparison. [Cost estimates](../work/numbers/checkpoint_odds.py) use three tries per condition. Page 7 describes one run per condition. |
 | 8–9 | Exact second-provider model, compatibility, repeats, balanced email selection, agent model and move limits, how to count wasted moves and repeated paths. The [cost model](../work/numbers/cost.py) includes extra email controls beyond the plan's plain-search comparison. Budget assumptions alone do not define the experimental design. |
-| All outputs and 10 | Private per-run directories, filenames for exports beyond the [declared schemas](DESIGN.md#files), final manuscript path, and access for authorized recomputation. [Current inventory](../work/DATA.md#does-not-exist-yet) records no experimental results. |
+| All outputs and 10 | Private per-run directories, filenames for exports beyond the [declared schemas](DESIGN.md#files), the [manuscript workflow](../paper/README.md#manuscript-update) and access for authorized recomputation. [Current inventory](../work/DATA.md#does-not-exist-yet) records no experimental results. |
 
 ## Limits on interpretation
 
