@@ -4,13 +4,13 @@ No credentials, model, network, storage, retry, runtime budget control or
 authorization. Global standard Haiku 5.5 list price as of January 1, 2027.
 All money is in integer billionths of a US dollar. Keep all inputs private.
 """
-from dataclasses import astuple, dataclass
+from dataclasses import astuple, dataclass, replace
 from hashlib import sha256
 import json
 
 from conditions import check, identifier
 from payloads import audit as check_projection
-from receipts import Delivery, prepare, _hash
+from receipts import Delivery, Judgment, prepare, _hash, reconcile as trial_summary
 
 SCREENING = 2_023_900
 PRACTICE = 50_000_000_000
@@ -67,7 +67,7 @@ def ledger_id(events, *, expected_manifest, expected_view, previous_receipts,
     return sha256(json.dumps(prefix, separators=(',', ':')).encode('ascii')).hexdigest()
 
 
-def reconcile(items, accounts, plan, view, events, deliveries, *, expected_manifest,
+def _replay(items, accounts, plan, view, events, deliveries, *, expected_manifest,
               expected_view, expected_ledger, previous_receipts, previous_tickets,
               prior_nano, other_held_nano, revision, practice, main, copies):
     """Check original sequence, charged failures, open holds and delivery identity.
@@ -140,14 +140,63 @@ def reconcile(items, accounts, plan, view, events, deliveries, *, expected_manif
         check(d.fresh is True and (d.receipt, d.reply_hash, d.body_hash)
               == (row.receipt, row.reply_hash, bodies[d.ticket]), 'meter and reply differ')
         received.add(d.ticket)
-    return dict(**counts, planned=len(bodies), unattempted=len(bodies)-len(seen),
-                open_attempts=len(pending), unmatched_completions=len(completed)-len(received),
-                quarantined_completions=len(quarantine),
-                quarantined_deliveries=len(received & quarantine),
-                matched_within_bounds=len(received - quarantine),
-                settled_inputs=inputs, settled_outputs=outputs, settled_ns=elapsed,
-                settled_nano=spent, open_hold_nano=held, practice_spent_nano=prior_nano+spent,
-                practice_with_holds_nano=opening+spent+held, peak_nano=peak,
-                over_practice_limit=peak>PRACTICE, bound_violations=exceeded,
-                duplicate_question_texts=projected['duplicate_question_texts'],
-                duplicate_payloads=projected['duplicate_payloads'])
+    totals = dict(**counts, planned=len(bodies), unattempted=len(bodies)-len(seen),
+                  open_attempts=len(pending), unmatched_completions=len(completed)-len(received),
+                  quarantined_completions=len(quarantine),
+                  quarantined_deliveries=len(received & quarantine),
+                  matched_within_bounds=len(received - quarantine),
+                  settled_inputs=inputs, settled_outputs=outputs, settled_ns=elapsed,
+                  settled_nano=spent, open_hold_nano=held, practice_spent_nano=prior_nano+spent,
+                  practice_with_holds_nano=opening+spent+held, peak_nano=peak,
+                  over_practice_limit=peak>PRACTICE, bound_violations=exceeded,
+                  duplicate_question_texts=projected['duplicate_question_texts'],
+                  duplicate_payloads=projected['duplicate_payloads'])
+    return totals, frozenset(quarantine), {s.ticket:s.item for s in manifest.slots}
+
+
+def reconcile(items, accounts, plan, view, events, deliveries, **context):
+    """Return aggregate accounting facts only. No verdict or eligible ticket list."""
+    return _replay(items, accounts, plan, view, events, deliveries, **context)[0]
+
+
+def check_trials(items, accounts, plan, view, events, deliveries, judgments,
+                 verifications, searches, *, previous_reviews, expected_manifest,
+                 previous_receipts, revision, practice, main, copies, **cost_context):
+    """Join this exact meter to the first-round receipts inside the private validator.
+
+    Preserve billed outliers as ungraded deliveries. Never edit the original
+    judgments or replace an invalid trial. Raw receipts still require review.
+    """
+    items, accounts, deliveries = tuple(items), tuple(accounts), tuple(deliveries)
+    shared = dict(revision=revision, practice=practice, main=main, copies=tuple(copies),
+                  expected_manifest=expected_manifest, previous_receipts=previous_receipts)
+    totals, withheld, item_ids = _replay(items, accounts, plan, view, events, deliveries,
+                                         **shared, **cost_context)
+    checked = []
+    originals = {}
+    excluded = 0
+    for grade in judgments:
+        check(type(grade) is Judgment and _hash(grade.ticket)
+              and (grade.correct is None or type(grade.correct) is bool), 'invalid grade')
+        # Preserve the consistency rule even if one or both votes will be withheld.
+        check(grade.ticket in item_ids and _hash(grade.reply_hash), 'invalid grade binding')
+        if grade.correct is not None:
+            key = item_ids[grade.ticket], grade.reply_hash
+            check(originals.setdefault(key, grade.correct) is grade.correct,
+                  'conflicting original grades for the same item and reply')
+        if grade.ticket in withheld and grade.correct is not None:
+            grade = replace(grade, correct=None)
+            excluded += 1
+        checked.append(grade)
+    # Match receipt IDs, reply digests and uniqueness even for withheld grades.
+    # Preserve source checks, unresolved conditions and any confirmed failures.
+    result = trial_summary(items, accounts, verifications, searches, plan, deliveries, checked,
+                           previous_reviews=previous_reviews, expected_digest=expected_manifest,
+                           previous_receipts=previous_receipts, revision=revision,
+                           practice=practice, main=main, copies=shared['copies'])
+    trials = result['trials']
+    check(trials['required_slots'] == totals['planned']
+          and trials['delivered_without_grade'] >= totals['quarantined_deliveries']
+          and trials['missing_deliveries'] + totals['matched_within_bounds']
+          + totals['quarantined_deliveries'] == totals['planned'], 'inconsistent trial totals')
+    return dict(meter=totals, withheld_grades=excluded, **result)

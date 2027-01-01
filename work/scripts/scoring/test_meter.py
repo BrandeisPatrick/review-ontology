@@ -6,8 +6,9 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from conditions import InvalidTrials
-from meter import Reserve, Close, price, ledger_id, reconcile, SCREENING, PRACTICE
-from receipts import prepare, Delivery
+from meter import Reserve, Close, price, ledger_id, reconcile, check_trials, SCREENING, PRACTICE
+from receipts import prepare, Delivery, Judgment
+import test_omissions
 import test_payloads
 
 
@@ -44,6 +45,81 @@ class Costs(unittest.TestCase):
         options.update(x.f.source)
         return reconcile(x.f.items, x.f.accounts.values(), x.plan, x.view,
                          events, deliveries, **options)
+
+    def joined(self, events, arrivals, grades):
+        x = self.fixtures
+        o = test_omissions.OmissionChecks()
+        o.setUp()
+        assert o.f.bind() == x.plan.allocation
+        snapshot = ledger_id(events,**self.context())
+        return check_trials(iter(x.f.items), x.f.accounts.values(), x.plan, x.view, iter(events),
+                            iter(arrivals), iter(grades), x.f.reviews.values(), o.rows.values(),
+                            previous_reviews=frozenset(),expected_ledger=snapshot,
+                            **self.context(), **x.f.source)
+
+    def test_billed_outlier_cannot_supply_second_positive(self):
+        events = [self.start(self.a),self.end(self.a),self.start(self.b),self.end(self.b,outputs=12)]
+        arrivals = [self.delivery(s) for s in [self.a,self.b]]
+        grades = [Judgment(d.ticket,d.receipt,d.reply_hash,True) for d in arrivals]
+        out = self.joined(events,arrivals,grades)
+        self.assertEqual(out['meter']['settled_nano'],27000)
+        self.assertEqual(out['withheld_grades'],1)
+        self.assertTrue(grades[1].correct)
+        self.assertEqual(out['trials']['failed_b'],0)
+        self.assertEqual(out['trials']['delivered_without_grade'],1)
+        self.assertEqual(out['trials']['unresolved_slots'],1487)
+        self.assertTrue(out['review']['incomplete_or_unresolved'])
+        # Two verified positives remain decisive even if the third is unusable.
+        events.extend([self.start(self.c),self.end(self.c)])
+        d = self.delivery(self.c)
+        out = self.joined(events,arrivals+[d],grades+[Judgment(d.ticket,d.receipt,d.reply_hash,True)])
+        self.assertEqual(out['trials']['failed_b'],1)
+        self.assertEqual(out['review']['distinct_replacements'],1)
+        self.assertEqual(out['trials']['unresolved_slots'],1486)
+
+    def test_withholding_never_hides_conflicting_original_votes(self):
+        ds = [self.delivery(s) for s in (self.a,self.b)]
+        grades = [Judgment(d.ticket,d.receipt,d.reply_hash,v)
+                  for d,v in zip(ds,[True,False],strict=True)]
+        for first, second in [(10,12),(12,10),(12,12)]:
+            e = [self.start(self.a),self.end(self.a,outputs=first),
+                 self.start(self.b),self.end(self.b,outputs=second)]
+            self.assertEqual(self.run_audit(e,ds)['settled_nano'],16000+500*(first+second))
+            for order in [grades,grades[::-1]]:
+                with self.assertRaisesRegex(InvalidTrials,'conflicting original grades'):
+                    self.joined(e,ds,order)
+
+    def test_outlier_review_preserves_ticket_and_receipt_validation(self):
+        e = [self.start(self.a),self.end(self.a,outputs=12)]
+        d = self.delivery(self.a)
+        j = Judgment(d.ticket,d.receipt,d.reply_hash,False)
+        for grades in [[j,j],[replace(j,receipt='z')],[replace(j,correct=1)],
+                       [replace(j,reply_hash='a'*64)],[replace(j,ticket=self.b.ticket)]]:
+            with self.assertRaises(InvalidTrials):
+                self.joined(e,[d],grades)
+        report = self.joined(e,[d],[])
+        self.assertEqual(report['trials']['unresolved_slots'],1488)
+        self.assertEqual(report['meter']['quarantined_deliveries'],1)
+        self.assertEqual(report['withheld_grades'],0)
+
+    def test_join_covers_all_slots_and_skips_failed_attempt(self):
+        entries, arrivals, grades = [],[],[]
+        for s in self.slots:
+            entries.append(self.start(s))
+            if s == self.b:
+                entries.append(self.end(s,'cutoff'))
+                continue
+            entries.append(self.end(s))
+            d = self.delivery(s)
+            arrivals.append(d)
+            grades.append(Judgment(d.ticket,d.receipt,d.reply_hash,False))
+        report = self.joined(entries,arrivals,grades)
+        self.assertEqual(report['meter']['settled_nano'],1488*13000)
+        self.assertEqual(report['meter']['unmatched_completions'],0)
+        self.assertEqual(report['meter']['cutoff'],1)
+        self.assertEqual(report['trials']['missing_deliveries'],1)
+        self.assertEqual(report['trials']['unresolved_slots'],1)
+        self.assertTrue(report['review']['incomplete_or_unresolved'])
 
     def test_global_price_tier_both_sides(self):
         self.assertEqual(price(100000,3),10001500)

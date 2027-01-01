@@ -4,6 +4,7 @@ No storage, prompts, provider or dispatch code. All identifiers are private.
 The caller verifies actual source files, raw requests, settings and original
 provider receipts separately. These functions cannot authenticate a ledger.
 """
+from collections import Counter
 from dataclasses import dataclass, field
 from hashlib import sha256
 import json
@@ -175,6 +176,31 @@ def reconcile(items, accounts, verifications, searches, plan, deliveries, judgme
     # of shortcut/omission, no-record and verified multi-row failures.
     trials_failed = {q for q, row in tested.by_item.items() if row.replace}
     replacements = trials_failed | multiple
+    # Decompose the three linked causes, without changing the original trial
+    # trigger. One omission condition must independently reach two positives.
+    positive = Counter((t.item, t.omitted) for t in trials
+                       if t.omitted is not None and t.correct is True)
+    omission = {q for (q, _), n in positive.items() if n >= 2}
+    single = {i.item for i in items if i.shortcut is True}
+    linked = {i.item for i in items if i.omit}
+    unaided = {q for q in linked if tested.by_item[q].failed_no_records}
+    open_omission = {q for q in linked if tested.by_item[q].open_omissions}
+    check(omission | single == {q for q,row in tested.by_item.items()
+                               if row.failed_omission_or_shortcut}
+          and len(single) == evidence['items_with_single_proof'],
+          'inconsistent linked cause accounting')
+    reasons = dict(original_linked=len(linked), omission_positive=len(omission),
+                   omission_conditions_positive=sum(n >= 2 for n in positive.values()),
+                   open_omission_items=len(open_omission),
+                   omission_positive_with_open_slots=len(omission & open_omission),
+                   single_record=len(single), multi_record=len(multiple),
+                   omission_and_single=len(omission & single),
+                   omission_and_multi=len(omission & multiple),
+                   single_and_multi=len(single & multiple),
+                   all_three=len(omission & single & multiple),
+                   any_linked_cause=len(omission | single | multiple),
+                   no_record_positive=len(unaided),
+                   no_record_and_linked_cause=len(unaided & (omission | single | multiple)))
     counts['missing_deliveries'] = len(slots) - len(received)
     counts['delivered_without_grade'] = sum(grades.get(k) is None for k in received)
     check(counts['unresolved_slots'] ==
@@ -199,7 +225,7 @@ def reconcile(items, accounts, verifications, searches, plan, deliveries, judgme
     # do not change the result for part (a). This is not a replacement decision.
     combined = True if counts['rewrite_required'] is True else (
         None if open_sources or duplicated or repeats else counts['rewrite_required'])
-    return {'sources': evidence, 'trials': counts,
+    return {'sources': evidence, 'trials': counts, 'linked_causes': reasons,
             'review': {'distinct_replacements': len(replacements),
                        'additional_multi_record_replacements': len(multiple - trials_failed),
                        'overlapping_multi_record_replacements': len(multiple & trials_failed),

@@ -268,6 +268,41 @@ class ReceiptChecks(unittest.TestCase):
         self.assertEqual(result['review']['overlapping_multi_record_replacements'], 1)
         self.assertEqual(result['review']['additional_multi_record_replacements'], 0)
 
+        linked = result['linked_causes']
+        self.assertEqual(linked['original_linked'],119)
+        self.assertEqual(linked['omission_conditions_positive'],2)
+        for name in ('omission_positive','single_record','multi_record','omission_and_single',
+                     'omission_and_multi','single_and_multi','all_three','any_linked_cause',
+                     'no_record_positive','no_record_and_linked_cause'):
+            self.assertEqual(linked[name],1)
+
+    def test_omissions_count_questions_once_and_preserve_gaps(self):
+        a,b,c,d = self.f.cohort[:4]
+        self.mark_path(c, ('0',))
+        self.mark_path(d, ('1','2'))
+        for j,slot in enumerate(self.manifest.slots):
+            if slot.item not in (a,b) or slot.omitted is None:
+                continue
+            # One correct per omission on b must never be pooled across omissions.
+            if slot.index <= (2 if slot.item == a else 1):
+                h = token('positive')
+                self.arrivals[j] = replace(self.arrivals[j],reply_hash=h)
+                self.grades[j] = replace(self.grades[j],reply_hash=h,correct=True)
+            elif slot.item == a:
+                self.grades[j] = replace(self.grades[j],correct=None)
+        out = self.report()
+        causes = out['linked_causes']
+        self.assertEqual(causes['omission_positive'],1)
+        self.assertEqual(causes['omission_conditions_positive'],2)
+        self.assertEqual(causes['omission_positive_with_open_slots'],1)
+        self.assertEqual(causes['open_omission_items'],1)
+        self.assertEqual(causes['omission_and_single'],0)
+        self.assertEqual(causes['single_and_multi'],0)
+        self.assertEqual(causes['any_linked_cause'],3)
+        self.assertEqual(out['trials']['failed_a'],2)
+        self.assertEqual(out['review']['distinct_replacements'],3)
+        self.assertIsNone(out['review']['rewrite_with_source_checks'])
+
     def test_known_replacement_and_missing_search_or_slot(self):
         q = self.f.cohort[0]
         self.mark_path(q, ('0','1'), complete=False)
