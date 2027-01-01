@@ -202,7 +202,7 @@ def comparison_id(roster, *, graph, control, builds, metric, seed):
 
 
 def against_control(rows, roster, *, graph, control, builds, metric, seed,
-                    expected_id, largest_peer_variance=None):
+                    expected_id, largest_peer_variance=None, audit_resamples=None):
     """Draft function for later controlled use. No trial launcher or default seed."""
     require(expected_id==comparison_id(roster,graph=graph,control=control,
                                        builds=builds,metric=metric,seed=seed),
@@ -213,7 +213,11 @@ def against_control(rows, roster, *, graph, control, builds, metric, seed,
     rng = np.random.Generator(np.random.PCG64(seed))
     n = len(groups.sizes)
     draws = rng.integers(n,size=(DRAWS,n),dtype=np.int64)
-    return Estimate(groups.gap,_sample_variance(*groups.resamples(draws)),extra,metric)
+    result = Estimate(groups.gap,_sample_variance(*groups.resamples(draws)),extra,metric)
+    if audit_resamples is not None:
+        draws.flags.writeable = False
+        audit_resamples(draws,result.group_variance)
+    return result
 
 
 def monthly_break_even(*, gain, extra_answer_cost, build, update, days,
