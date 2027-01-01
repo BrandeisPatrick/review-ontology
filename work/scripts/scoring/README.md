@@ -1,6 +1,6 @@
 # Offline scoring draft
 
-**Engineering only, January 1, 2027.** These functions use caller-provided, typed values and opaque metadata. They do not read records, create questions, call providers, run a framework, freeze data or issue study approvals. The [handoff](../../../HANDOFF.md#next-step), [goal](../../../plan/GOAL.md), [scoring sheet](../../../plan/scoring.md) and [checkpoint 2](../../../checkpoints/02-questions-and-scoring.md) control later use. No formal 30-case audit or 1,000-draw calibration has run. Software fixtures are excluded from both.
+**Engineering only, January 1, 2027.** These functions use caller-provided, typed values and opaque metadata. They do not read records, create questions, call providers, run a framework, freeze data or issue study approvals. The [handoff](../../../HANDOFF.md#next-step), [goal](../../../plan/GOAL.md), [scoring sheet](../../../plan/scoring.md) and [checkpoint 2](../../../checkpoints/02-questions-and-scoring.md) control later use. The [formal synthetic checks](../../../checkpoints/02-questions-and-scoring.md#result) are complete. Software fixtures were excluded. The [original archive](../../DATA.md#checkpoint-2d-local-audit) is available for read-only verification on the same machine.
 
 ## Record omissions and no-record attempts
 

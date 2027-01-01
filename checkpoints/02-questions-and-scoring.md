@@ -1,6 +1,6 @@
 # 2. Do our questions need linked records, and is our scoring right?
 
-**Design locked · January 1, 2027. Checkpoint open.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. The owner replaced the manual privacy checklist with [local verification](02-local-privacy.md). The later 20-answer owner audit remains open. The owner approved the three-attempt no-record check. Both [scoring interpretations](../plan/PENDING.md#checkpoint-2-evidence-and-repeatability) were approved on January 1. The lead applied the [standing Phase 1 authorization](README.md#what-we-need-from-the-owner) after independent review. The design lock leaves execution gates in place. An [offline software draft](../work/scripts/scoring/README.md) has unit checks on invented inputs. The [S2 private checksum freeze](02-local-privacy.md#decision) is complete. The 30 independent scorer cases have been checked. No study questions, calibration or benchmark model check yet. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
+**Design locked · January 1, 2027. Checkpoint open.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. The owner replaced the manual privacy checklist with [local verification](02-local-privacy.md). The later 20-answer owner audit remains open. The owner approved the three-attempt no-record check. Both [scoring interpretations](../plan/PENDING.md#checkpoint-2-evidence-and-repeatability) were approved on January 1. The lead applied the [standing Phase 1 authorization](README.md#what-we-need-from-the-owner) after independent review. The design lock leaves execution gates in place. An [offline software draft](../work/scripts/scoring/README.md) has unit checks on invented inputs. The [S2 private checksum freeze](02-local-privacy.md#decision) is complete. [Part (d)](#result) met its synthetic thresholds. The unchanged scoring sheet is frozen. Parts (a)–(c) remain open. No study questions or framework trials yet. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
 
 ## Question
 
@@ -51,12 +51,23 @@ A separate agent runs the private question checks. Whoever tunes the systems or 
 
 ## Result
 
-**January 1, 2027 · part (d) only.** The two independent synthetic keys agreed on all 30 cases before scoring. The single formal pass at 3d9313a returned 30 correct output vectors with no difference or error. This is separate from the development tests. See the [bound procedure](../plan/scorer-check.md) and [local recovery](../work/DATA.md#checkpoint-2d-local-audit). Calibration, result review and all outstanding source and trial checks remain open.
+**January 1, 2027 UTC · part (d) only.** Two independent keys agreed on all 30 synthetic cases before scoring. The checker worked from unlabeled inputs. Both supplied separate coverage checks. All 30 output vectors matched on the sole attempt, with zero differences or errors. Case scoring took 0.0072 seconds. Development tests did not count. The [protocol](../plan/scorer-check.md) was fixed at f1fbc36 before implementation 3d9313a.
+
+The paired simulations ran once for 54.718 seconds. Each row covers 1,000 draws of 200 positions in 100 groups of two, three graph builds and 10,000 paired group resamples per draw. All attempts were retained. The [archive check](../work/DATA.md#checkpoint-2d-local-audit) verified the 2,000 receipts. An independent calculation recovered every verdict and both uncertainty summaries from the recorded fractions. Total external cost **$0**.
+
+| Expected lead | Better | Worse | No big gain | Cannot tell | Win rate | Simulation SE in points | 95% Wilson interval for win rate |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Zero | 5 | 1 | 886 | 108 | 0.50% | 0.223 | 0.214% to 1.165% |
+| 20 points | 998 | 0 | 0 | 2 | 99.80% | 0.141 | 99.274% to 99.945% |
+
+At equality the five false wins meet the maximum of ten. The one loss is reported separately. The 998 correct wins at a 20-point advantage meet the minimum of 950. The first interval extends above 1%. Passing the count rule does not establish an underlying false-win probability below 1%.
+
+This checks one artificial comparison at the specified noise level. Smaller leads, unequal supplier groups, the 95 linked items and simultaneous comparisons may behave differently. Real answer extraction, framework integration, accuracy, costs and purchase advice remain untested.
 
 ## Decision
 
-Empty. Later: go on, change or stop, with the date, the reason and who decided.
+**Part (d) met. Checkpoint 2 remains open.** On January 1 the lead froze the [unchanged scoring sheet](../plan/scoring.md) under the approved goal after independent business and engineering reviews and a separate goal check. The reviewers of the result saw the method and aggregate evidence. Individual cases and answers stay private. The two approved interpretations and all pass rules stand. No extra trial, spending or authority follows.
 
 ## Next
 
-Verify the [S2 local seal](02-local-privacy.md#decision) and assess proof and supplier capacity privately before any question allocation. The owner indicated no sample exclusions and asked for realistic conversations. The local seal alone grants no permission to write questions, run a system or transfer data. Start only the [synthetic scoring checks](../plan/scorer-check.md) after their separate preflight. Keep real inputs, private questions and paid validation on hold. The [conversation proposal](../plan/conversations.md) is separate from this test. Checkpoint 3 depends on the pre-practice checks. No hidden run follows directly from this page.
+The local S2 seal has been reverified. Keep [private authoring and source verification](../plan/proof-checks.md#keep-responsibilities-separate) on hold pending specific authority and verified role separation. The structural count cannot establish valid proofs. Preserve realistic self-contained requests, all quotas and the [separate conversation proposal](../plan/conversations.md). No private transfer, model dispatch or checkpoint 3 until the relevant requirements are met. Keep the 20-answer owner audit after #3.

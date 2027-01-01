@@ -58,5 +58,11 @@
   "sha256": "03a06494474f2b376713c123b52bf078cc19b7ee59db8eaef18c13170158a976",
   "locked_on": "2027-01-01",
   "why": "Standing Phase 1 authority for routine checkpoint work. Independent design review and both owner scoring decisions verified January 1, 2027 UTC. Preserve all study access, spending and audit gates."
+ },
+ {
+  "page": "plan/scoring.md",
+  "sha256": "9b6cb13b1a8c6f4c8f12950267195d1fe30c67eac2a7c3a1ef21b6c31e3cd34e",
+  "locked_on": "2027-01-01",
+  "why": "Approved goal and Phase 1 standing authority. Freeze unchanged scoring sheet after the independent checkpoint 2d tests on January 1, 2027 UTC. No study or system verdict."
  }
 ]
