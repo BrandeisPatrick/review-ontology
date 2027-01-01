@@ -22,11 +22,11 @@
 
 Can the questions and scoring be trusted after 1B passes? Check access and licences. The [local privacy scan, independent verification and checksum freeze](02-local-privacy.md#decision) replaced the manual name checklist. The owner reviewed the examples with no exclusions. Once cleared, a separate writer prepares all 60 practice and 200 hidden questions with proofs before any answers. They include 24 and 95 linked questions respectively. Prepare two alternative wordings for 60 hidden questions and a separate 100-question email sample.
 
-Check that no single record suffices. Remove each required record in turn for three tries per linked question. Use [three fresh tries without records](../plan/PENDING.md#p2-no-record-trials) for each answerable question. Replace an item if a given condition yields at least two correct answers in three tries. Rewrite the recipe if more than a quarter fail the linked omission check.
+Check that no single record suffices. Remove each required record in turn for three tries per linked question. Use [three fresh tries without records](../plan/PENDING.md#p2-no-record-trials) for each answerable question. Replace an item if a given condition yields at least two correct answers in three tries. Also replace verified surviving multi-row proofs within category and track them separately. Rewrite the recipe at 30 distinct original linked items with a single-row shortcut or at least two successes for the same omission. Count each item once across overlapping replacement reasons.
 
 A key-blind helper verifies all 200 answers from sources. Require at most 2% errors. Below 150 provable hidden questions, fewer than 50 linked suppliers or over 2% errors after one whole-key repair means stop. The floor does not reduce the required 200. The owner checks 20 risky answers after 3 passes. One error triggers full rechecking.
 
-Require all 30 hand-made scoring cases correct. In 1,000 draws on 200 questions at the middle noise assumption, allow ≤1% false wins for an equal pair and require ≥95% detection of a 20-point lead. Freeze scoring before practice. Keep the question file, proofs and checks private.
+Require all 30 [independent scoring cases](../plan/scorer-check.md) correct. In 1,000 draws on 200 questions at the middle noise assumption, allow ≤1% false wins for an equal pair and require ≥95% detection of a 20-point lead. Freeze scoring before practice. Keep the question file, proofs and checks private.
 
 ## Room to improve
 
