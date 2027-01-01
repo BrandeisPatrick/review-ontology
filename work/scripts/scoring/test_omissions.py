@@ -124,6 +124,27 @@ class OmissionChecks(unittest.TestCase):
         self.assertEqual(out['items_with_longer_proof'], 1)
         self.assertEqual(out['items_with_shorter_proof'], 1)
 
+    def test_padded_single_or_multi_cannot_count_as_another_proof(self):
+        k = self.h
+        for short in (frozenset({'0'}), frozenset({'0','1'})):
+            for key, row in self.rows.items():
+                if key[:2] == k[:2]:
+                    self.rows[key] = replace(row, witness=short, additional=(short | {'2'},))
+            self.shortcut(k, len(short) == 1)
+            self.alternate(k, True)
+            with self.assertRaisesRegex(InvalidTrials, 'nested proofs'):
+                self.check()
+
+    def test_pooled_proofs_across_sizes_cannot_pad_the_same_proof(self):
+        for key, row in self.rows.items():
+            if key[0] == self.p[0]:
+                other = (frozenset({'0','1'}),) if key[1]=='main' else ()
+                self.rows[key] = replace(row, witness=frozenset({'0'}), additional=other)
+                self.alternate(key, True)
+        self.shortcut(self.p, True)
+        with self.assertRaisesRegex(InvalidTrials, 'nested proofs'):
+            self.check()
+
     def test_witness_must_be_seen_and_omitted_row_absent(self):
         k = self.p
         original = self.rows[k]

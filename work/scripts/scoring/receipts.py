@@ -10,7 +10,7 @@ import json
 import re
 
 from conditions import SLOTS, Trial, audit, check, identifier, inventory, roster_id
-from omissions import summarize
+from omissions import _checked_searches
 from proofs import inspect
 
 
@@ -135,7 +135,7 @@ def reconcile(items, accounts, verifications, searches, plan, deliveries, judgme
     source = dict(revision=revision, practice=practice, main=main, copies=copies)
     manifest = prepare(items, accounts, plan, **source)
     check(manifest.digest == expected_digest, 'wrong archived trial manifest')
-    evidence = summarize(items, accounts, verifications, searches, **source,
+    evidence, multiple = _checked_searches(items, accounts, verifications, searches, **source,
                          expected_roster=plan.roster, expected_allocation=plan.allocation,
                          previous_reviews=previous_reviews)
     check(isinstance(previous_receipts, frozenset) and all(map(identifier, previous_receipts)),
@@ -169,15 +169,18 @@ def reconcile(items, accounts, verifications, searches, plan, deliveries, judgme
             check(known.setdefault(key, grade) is grade,
                   'conflicting grades for the same item and reply')
         trials.append(Trial(s.item, s.omitted, s.index, d.receipt, d.fresh, grade))
-    counts = audit(items, trials, expected_roster=plan.roster).counts()
+    tested = audit(items, trials, expected_roster=plan.roster)
+    counts = tested.counts()
+    # Trial-only totals retain their original scope. Replacement is the union
+    # of shortcut/omission, no-record and verified multi-row failures.
+    trials_failed = {q for q, row in tested.by_item.items() if row.replace}
+    replacements = trials_failed | multiple
     counts['missing_deliveries'] = len(slots) - len(received)
     counts['delivered_without_grade'] = sum(grades.get(k) is None for k in received)
     check(counts['unresolved_slots'] ==
           counts['missing_deliveries'] + counts['delivered_without_grade'],
           'trial accounting mismatch')
     # A negative recipe trigger is never an eligibility statement.
-    multiple = sum(evidence['items_with_' + name + '_proof']
-                   for name in ('shorter', 'same_length', 'longer'))
     open_sources = any(evidence[k] for k in (
         'open_linked_source_items', 'missing_verifications', 'incomplete_answer_checks',
         'unverified_link_support', 'unchecked_supplier_scope',
@@ -188,16 +191,19 @@ def reconcile(items, accounts, verifications, searches, plan, deliveries, judgme
     # question content even when wrappers differ. Absent-fact items have no slot.
     questions = [r.question_hash for r in plan.requests if r.omitted is None]
     repeats = len(questions) - len(set(questions))
-    incomplete = bool(open_sources or counts['unresolved_items'] or multiple or duplicated or repeats)
+    incomplete = bool(open_sources or counts['unresolved_items'] or duplicated or repeats)
     source_failures = any(evidence[k] for k in (
         'failed_answer_checks', 'suppliers_across_splits', 'hidden_suppliers_over_two',
-        'items_with_single_proof'))
+        'items_with_single_proof', 'items_with_multi_record_proof'))
     # A confirmed threshold stays confirmed. Missing no-record attempts alone
     # do not change the result for part (a). This is not a replacement decision.
     combined = True if counts['rewrite_required'] is True else (
-        None if open_sources or multiple or duplicated or repeats else counts['rewrite_required'])
+        None if open_sources or duplicated or repeats else counts['rewrite_required'])
     return {'sources': evidence, 'trials': counts,
-            'review': {'incomplete_or_unresolved': incomplete,
+            'review': {'distinct_replacements': len(replacements),
+                       'additional_multi_record_replacements': len(multiple - trials_failed),
+                       'overlapping_multi_record_replacements': len(multiple & trials_failed),
+                       'incomplete_or_unresolved': incomplete,
                        'known_source_failures': source_failures,
                        'duplicate_request_bodies': duplicated,
                        'duplicate_answerable_questions': repeats,

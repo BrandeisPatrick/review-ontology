@@ -43,7 +43,7 @@ All needed values (name, amount, date) stand in the material that the answering 
 
 Each graph has 3 builds (A, B, C) and 3 answers per build, 9 in all. A set of three takes one answer from each build. There are three such sets, fixed now: A1-B2-C3, A2-B3-C1, A3-B1-C2. Plain search and the database need no AI to build, so their three tries form one set.
 
-- **Same answer:** all three answers in a set are the same, right or wrong. Two answers are "the same" when the table above would accept one as the other. All three pairs must match.
+- **Same answer:** all three answers in a set are the same, right or wrong. All three pairs must match under the right-answer table. For money and percentages, [the owner approved](PENDING.md#checkpoint-2-evidence-and-repeatability) requiring acceptance both ways on January 1, 2027. The absolute difference must be at most 1% of the smaller absolute value. A zero matches only zero. Apply this rule to each component, with one shared one-to-one matching across directions for each pair of lists. Accuracy against the true answer is unchanged.
 - **Dependable:** all three are right.
 - **Same but wrong:** all three are the same and wrong.
 

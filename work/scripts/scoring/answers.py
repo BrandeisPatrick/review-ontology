@@ -116,37 +116,36 @@ class Rubric:
 
     def same(self, a, b):
         left, right = self.normalize(a), self.normalize(b)
-        forward = _match(left, right)[0]
-        reverse = _match(right, left)[0]
-        # Relative tolerances can be asymmetric. Do not choose a direction by row order.
-        require(forward == reverse, 'asymmetric tolerance needs a decision')
-        return forward
+        # Mutual tolerance must hold for each matched component, even in
+        # nested lists. Two separate assignments could pair different values.
+        return _match(left, right, mutual=True)[0]
 
 
-def _match(reference, actual):
+def _match(reference, actual, *, mutual=False):
     k = reference.kind
     a, b = reference.data, actual.data
     if k != actual.kind:
         return False, Fraction(0) if k=='list' and a else None
     if k in ('money','percentage'):
-        return abs(b-a)*100 <= abs(a), None
+        scale = min(abs(a), abs(b)) if mutual else abs(a)
+        return abs(b-a)*100 <= scale, None
     if k == 'days':
         return abs(b-a) <= 1, None
     if k == 'pair':
-        return all(_match(x,y)[0] for x,y in zip(a,b,strict=True)), None
+        return all(_match(x,y,mutual=mutual)[0] for x,y in zip(a,b,strict=True)), None
     if k == 'list':
-        found = _maximum_matching(a,b)
+        found = _maximum_matching(a,b,mutual=mutual)
         return found == len(a) == len(b), Fraction(found,len(a)) if a else None
     return a == b, None
 
 
-def _maximum_matching(expected, actual):
+def _maximum_matching(expected, actual, *, mutual=False):
     """One-to-one matches even when several entries share a tolerance band.
 
     Iterative augmenting paths avoid false negatives from greedy ordering and
     recursion depth failures for long lists.
     """
-    adjacent = [[j for j, response in enumerate(actual) if _match(target, response)[0]]
+    adjacent = [[j for j, response in enumerate(actual) if _match(target, response, mutual=mutual)[0]]
                 for target in expected]
     owner = {}
     for start in range(len(expected)):

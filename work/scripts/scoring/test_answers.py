@@ -106,9 +106,37 @@ class Reliability(unittest.TestCase):
                     for i,v in enumerate((4,5,6),1)],builds=())
         self.assertEqual((x.same,x.dependable,x.same_wrong),(0,1,0))
 
-    def test_asymmetric_tolerance_unresolved(self):
-        with self.assertRaises(NeedsReview):
-            self.r.same(V('money',99),V('money',100))
+    def test_mutual_tolerance_is_symmetric_but_truth_scoring_is_directional(self):
+        for kind in ('money', 'percentage'):
+            for sign in (1, -1):
+                a, b, c = (V(kind, sign*x) for x in (99, 100, 101))
+                self.assertTrue(self.r.score(b, a).correct)
+                self.assertFalse(self.r.score(a, b).correct)
+                for x, y, result in ((a, b, False), (b, c, True), (b, b, True),
+                                     (V(kind, 0), V(kind, 0), True),
+                                     (V(kind, 0), V(kind, '0.0001'), False)):
+                    self.assertIs(self.r.same(x, y), result)
+                    self.assertIs(self.r.same(y, x), result)
+            self.assertFalse(self.r.same(V(kind,'100.00'), V(kind,'101.0000001')))
+
+    def test_all_agreement_pairs_even_if_every_answer_is_correct(self):
+        for amounts in permutations((100, 101, 102)):
+            replies = [Reply('control', t, V('money', v)) for t,v in enumerate(amounts, 1)]
+            x = summarize(self.r, V('money',101), replies, builds=())
+            self.assertEqual((x.correct, x.dependable, x.same, x.same_wrong), (1, 1, 0, 0))
+
+    def test_mutual_list_edges_use_one_assignment_across_directions(self):
+        def pair(a, b):
+            return V('pair', (V('money', a), V('percentage', b)))
+        left = (pair(100,99), pair('99.5','99.5'))
+        right = (pair(99,'99.5'), pair('99.5',100))
+        for aa, bb in product(permutations(left), permutations(right)):
+            a, b = V('list', aa), V('list', bb)
+            self.assertTrue(self.r.score(a,b).correct)
+            self.assertTrue(self.r.score(b,a).correct)
+            self.assertFalse(self.r.same(a,b))
+            self.assertFalse(self.r.same(b,a))
+            self.assertTrue(self.r.same(a, V('list', aa[::-1])))
 
     def test_fewer_builds_and_missing(self):
         for builds in (('A',),('A','B')):

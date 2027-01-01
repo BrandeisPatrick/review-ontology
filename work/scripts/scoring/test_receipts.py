@@ -212,6 +212,95 @@ class ReceiptChecks(unittest.TestCase):
         self.assertTrue(out['review']['incomplete_or_unresolved'])
         self.assertIs(out['review']['rewrite_with_source_checks'], True)
 
+    def mark_path(self, q, route, *, size='main', additional=(), complete=True):
+        rows = [k for k in self.searches if k[:2] == (q, size)]
+        self.assertTrue(rows)
+        for k in rows:
+            self.searches[k] = replace(self.searches[k], witness=frozenset(route),
+                                       additional=additional, complete=complete)
+        item = self.f.items[int(q)]
+        self.f.items[int(q)] = replace(item, shortcut=True if len(route) == 1 else (
+            item.shortcut if complete else None))
+        row = self.f.reviews[q, size]
+        self.f.reviews[q, size] = replace(row, alternate_survives=True)
+
+    def test_alternate_proof_does_not_convert_29_distinct_failures_to_30(self):
+        q = self.f.cohort[-1]
+        self.mark_path(q, ('0', '1'))
+        for n in (29, 30):
+            failed = set(self.f.cohort[:n])
+            for j, slot in enumerate(self.manifest.slots):
+                if slot.item in failed:
+                    self.grades[j] = replace(self.grades[j], correct=True)
+            result = self.report()
+            self.assertEqual(result['trials']['failed_a'], n)
+            self.assertEqual(result['review']['distinct_replacements'], n+1)
+            self.assertEqual(result['review']['additional_multi_record_replacements'], 1)
+            self.assertIs(result['review']['rewrite_with_source_checks'], n == 30)
+            self.assertTrue(result['review']['known_source_failures'])
+            self.assertFalse(result['review']['incomplete_or_unresolved'])
+
+    def test_practice_proof_in_main_only_then_both_sizes_is_one_replacement(self):
+        q = next(i.item for i in self.f.items if i.split == 'practice' and i.omit)
+        self.mark_path(q, ('2450','2451','2452','2453'))
+        out = self.report()
+        self.assertEqual(out['sources']['items_with_multi_record_proof'], 1)
+        self.assertEqual(out['review']['distinct_replacements'], 1)
+        self.assertEqual(out['trials']['failed_a'], 0)
+        self.mark_path(q, ('0','1'), size='practice')
+        self.mark_path(q, ('0','1'), additional=(frozenset(('2450','2451','2452','2453')),))
+        out = self.report()
+        self.assertEqual(out['review']['distinct_replacements'], 1)
+        self.assertEqual(out['sources']['items_with_multi_record_proof'], 1)
+
+    def test_shortcut_plus_multi_and_both_trial_failures_count_once(self):
+        q = self.f.cohort[0]
+        self.mark_path(q, ('0',), additional=(frozenset(('1','2')),))
+        for j, slot in enumerate(self.manifest.slots):
+            if slot.item == q:
+                self.grades[j] = replace(self.grades[j], correct=True)
+        result = self.report()
+        self.assertEqual(result['sources']['items_with_single_proof'], 1)
+        self.assertEqual(result['sources']['items_with_multi_record_proof'], 1)
+        self.assertEqual(result['trials']['failed_a'], 1)
+        self.assertEqual(result['trials']['failed_b'], 1)
+        self.assertEqual(result['review']['distinct_replacements'], 1)
+        self.assertEqual(result['review']['overlapping_multi_record_replacements'], 1)
+        self.assertEqual(result['review']['additional_multi_record_replacements'], 0)
+
+    def test_known_replacement_and_missing_search_or_slot(self):
+        q = self.f.cohort[0]
+        self.mark_path(q, ('0','1'), complete=False)
+        self.grades.pop()
+        out = self.report()
+        self.assertEqual(out['review']['distinct_replacements'], 1)
+        self.assertEqual(out['trials']['failed_a'], 0)
+        self.assertTrue(out['review']['incomplete_or_unresolved'])
+        self.assertTrue(out['review']['known_source_failures'])
+        self.assertIsNone(out['review']['rewrite_with_source_checks'])
+
+    def test_no_record_plus_alternate_route_does_not_enter_part_a(self):
+        q = self.f.cohort[0]
+        self.mark_path(q, ('0','1'))
+        for j, slot in enumerate(self.manifest.slots):
+            if slot.item == q and slot.omitted is None:
+                h = token('right')
+                self.arrivals[j] = replace(self.arrivals[j], reply_hash=h)
+                self.grades[j] = replace(self.grades[j], reply_hash=h, correct=True)
+        out = self.report()
+        self.assertEqual(out['trials']['failed_a'], 0)
+        self.assertEqual(out['trials']['failed_b'], 1)
+        self.assertEqual(out['review']['distinct_replacements'], 1)
+        self.assertEqual(out['review']['overlapping_multi_record_replacements'], 1)
+        self.assertIs(out['review']['rewrite_with_source_checks'], False)
+
+    def test_invalid_secondary_proof_cannot_create_a_replacement(self):
+        q = self.f.cohort[0]
+        for bad in (('0',), ('0','1'), ('not-in-inventory','4'), ()):
+            self.mark_path(q, ('0','1'), additional=(frozenset(bad),))
+            with self.assertRaisesRegex(InvalidTrials, 'invalid additional proof'):
+                self.report()
+
     def test_order_and_condition_integrity(self):
         p = self.plan
         k = next(i for i, r in enumerate(p.requests) if len(r.evidence) == 2)

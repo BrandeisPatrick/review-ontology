@@ -22,6 +22,8 @@ class Search:
     # An affirmative witness can stand even if the remaining search is incomplete.
     witness: frozenset[str]        # Smallest known surviving proof. Empty = none yet.
     review: str                    # Private reference to evidence, never in public output.
+    # Further substantiated routes, including a multi-row proof alongside a shortcut.
+    additional: tuple[frozenset[str], ...] = ()
 
 
 def _state(values):
@@ -30,11 +32,17 @@ def _state(values):
     return True if True in states else (None if None in states else False)
 
 
-def summarize(items, accounts, verifications, searches, *, revision, practice, main,
+def summarize(*args, **kwargs):
+    """Expose counts only. Never publish the private sets used for reconciliation."""
+    report, _ = _checked_searches(*args, **kwargs)
+    return report
+
+
+def _checked_searches(items, accounts, verifications, searches, *, revision, practice, main,
               copies, expected_roster, expected_allocation, previous_reviews):
     """Check a private first-round report against separately archived inputs.
 
-    Return counts only. Missing observations stay unknown. Conflicting flags
+    Return counts and private multi-row item IDs. Missing observations stay unknown. Flags
     supplied to the proof or trial accounting must never silently override these.
     """
     items, accounts = tuple(items), tuple(accounts)
@@ -50,6 +58,7 @@ def summarize(items, accounts, verifications, searches, *, revision, practice, m
     used = set(previous_reviews)
     results = {}
     paths, by_item = defaultdict(set), defaultdict(list)
+    multiple = set()
     for s in searches:
         check(isinstance(s, Search) and all(map(identifier, (s.item, s.size, s.omitted, s.review)))
               and s.allocation == expected_allocation, 'invalid or stale search')
@@ -67,6 +76,13 @@ def summarize(items, accounts, verifications, searches, *, revision, practice, m
               'surviving proof outside searched records')
         by_item[s.item].append(s)
         n = len(s.witness)
+        check(type(s.additional) is tuple and (not s.additional or n > 0)
+              and all(type(proof) is frozenset and len(proof) >= n and proof <= s.examined
+                      for proof in s.additional)
+              and len(set(s.additional)) == len(s.additional) and s.witness not in s.additional,
+              'invalid additional proof or incorrect minimum')
+        if n > 1 or any(len(proof) > 1 for proof in s.additional):
+            multiple.add(s.item)
         results[key] = (True if n else (False if s.complete else None),
                         True if n == 1 else (False if s.complete else None), s.complete)
         if n:
@@ -81,9 +97,17 @@ def summarize(items, accounts, verifications, searches, *, revision, practice, m
         for row in rows:
             if row.complete:
                 for other in rows:
-                    if other.witness and other.witness <= row.examined:
-                        check(row.witness and len(row.witness) <= len(other.witness),
-                              'surviving proof conflicts with another complete search')
+                    for proof in (other.witness,) + other.additional:
+                        if proof and proof <= row.examined:
+                            check(row.witness and len(row.witness) <= len(proof),
+                                  'surviving proof conflicts with another complete search')
+
+    # A purported independent proof cannot just pad a sufficient subset.
+    # Compare across omissions and practice sizes, including partial searches.
+    for rows in by_item.values():
+        proofs = {proof for row in rows for proof in (row.witness,) + row.additional if proof}
+        check(not any(a < b for a in proofs for b in proofs),
+              'nested proofs need source review')
 
     any_path, single = defaultdict(list), defaultdict(list)
     open_items = set()
@@ -114,8 +138,9 @@ def summarize(items, accounts, verifications, searches, *, revision, practice, m
         'missing_source_searches': missing,
         'incomplete_source_searches': incomplete,
         'open_linked_source_items': len(open_items),
+        'items_with_multi_record_proof': len(multiple),
         'items_with_surviving_proof': len(set().union(*paths.values())),
         **{'items_with_' + kind + '_proof': len(paths[kind])
            for kind in ('single', 'shorter', 'same_length', 'longer')},
     })
-    return report
+    return report, frozenset(multiple)

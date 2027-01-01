@@ -1,6 +1,6 @@
 # Decisions still open
 
-**P1 revised. P2 resolved. P3–P6 still have open items.** The [v2 goal](GOAL.md) and [handoff](../HANDOFF.md#next-step) govern the approved phases. Only the owner changes scope, controls, cutoffs or budget.
+**P1 revised. P2 and the two checkpoint 2 interpretations resolved. P3–P6 still have open items.** The [v2 goal](GOAL.md) and [handoff](../HANDOFF.md#next-step) govern the approved phases. Only the owner changes scope, controls, cutoffs or budget.
 
 ## P1 Search coverage
 
@@ -12,12 +12,12 @@ The owner replaced the exhaustive two-provider screen with the [targeted seven-p
 
 ## Checkpoint 2 evidence and repeatability
 
-**Asked December 31. Neither interpretation has been adopted.** Preserve the existing rules pending a decision.
+**Both approved January 1, 2027 UTC.** The original [December 31 proposals](https://github.com/BrandeisPatrick/review-ontology/blob/ab5b49b32ee38f24714466242dca80ccc9e73cdb/plan/PENDING.md#checkpoint-2-evidence-and-repeatability) remain available.
 
-- **Surviving multi-record evidence.** If another combination still proves the answer after removing a required record, the original proof cannot establish that all of its rows are necessary. Recommend a same-category replacement, accounting for the alternate proof separately. Keep the original part (a) trigger for a single-record shortcut or at least two correct replies in a given omission condition. A no-record-only failure belongs to part (b). Do not expand the 30-of-119 trigger on this proposal.
-- **Repeatability.** For two money or percentage replies, 99 is within 1% of 100 but 100 is outside 1% of 99. Recommend requiring acceptance both ways for each pair. This would leave accuracy relative to the correct value unchanged. The [current draft](../work/scripts/scoring/answers.py) leaves a directional conflict unresolved.
+- **Surviving multi-record evidence.** If another combination proves the answer after removing any required record, replace that question within the same split and category. Report these cases separately. Count each replacement once across all reasons. Keep the part (a) trigger at 30 of the original 119 distinct linked questions. Only single-record shortcuts or at least two correct replies in one omission condition enter that trigger. No-record-only failures stay in part (b).
+- **Repeatability.** Each pair of monetary or percentage replies must match within 1% in both directions, including equality. All three pairs must agree. Accuracy still uses only the true value as its reference. Against a true amount of 100, both 99 and 100 are accurate but do not agree with each other.
 
-Neither proposal settles study authorization. See [proof checks](proof-checks.md), the [checkpoint](../checkpoints/02-questions-and-scoring.md) and the [handoff](../HANDOFF.md#next-step).
+These interpretations do not change any spending limit, confer access to private materials or establish a checkpoint result. See [proof checks](proof-checks.md), [the scoring sheet](scoring.md#consistency), [checkpoint 2](../checkpoints/02-questions-and-scoring.md) and [current authority](../HANDOFF.md#next-step).
 
 ## P3 Detectable lead
 
@@ -57,7 +57,7 @@ These are gaps for a future researcher to resolve before the affected work. The 
 |---|---|
 | 1B | Check the [meter and actual run status](../HANDOFF.md#next-step) before each authorized request. No blind retry or eighth input. |
 | 1A | Keep the original unresolved list archived. The replacement scope is limited to the seven named papers and five implementations. |
-| 2 | The [S2 check](../checkpoints/02-record-inspection.md#result) verified the private card, manifest and masking input. The [local review](../checkpoints/02-local-privacy.md) replaces the manual name checklist. The local checksum freeze passed. The [proposal for item proofs](proof-checks.md) distinguishes alternate multi-row evidence from a single-record shortcut. Keep ambiguous evidence unresolved. Settle its effect before changing eligibility or trigger counts. Check actual proof overlaps, separate roles and UK company-record rights before affected use. |
+| 2 | The [S2 check](../checkpoints/02-record-inspection.md#result) verified the private card, manifest and masking input. The [local review](../checkpoints/02-local-privacy.md) replaces the manual name checklist. The local checksum freeze passed. The [proposal for item proofs](proof-checks.md) distinguishes alternate multi-row evidence from a single-record shortcut. Keep unverified alternatives unresolved. Apply the [approved rule](#checkpoint-2-evidence-and-repeatability) to established substitutes. Check actual proof overlaps, separate roles and UK company-record rights before affected use. |
 | 2–3 | Questions, proofs, split IDs, alternate wordings, simulation seeds, scoring code and call counter. The 1% false-win check concerns one equal pair. The [plan's estimate across 20 comparisons](PLAN.md#3-the-test) is different. The 150-question stop floor leaves no permission to shrink the required 200. |
 | 3 | The [forecast](../work/numbers/checkpoint_odds.py) treats each of the 60 questions as one trial. The [cost model](../work/numbers/cost.py) prices three answers per question before cuts. Reconcile the assumptions with [averaging over tries](scoring.md#right-answer) before interpreting the odds. |
 | 3–5 | Opponent settings and tie handling, [meaning-search and reranking models](DESIGN.md#fixed-versions), reserve LightRAG version, adapters, synthetic texts, test questions and planted paths. Time to finish and actual model costs remain unknown. |
