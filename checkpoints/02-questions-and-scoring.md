@@ -68,6 +68,24 @@ This checks one artificial comparison at the specified noise level. Smaller lead
 
 **Part (d) met. Checkpoint 2 remains open.** On January 1 the lead froze the [unchanged scoring sheet](../plan/scoring.md) under the approved goal after independent business and engineering reviews and a separate goal check. The reviewers of the result saw the method and aggregate evidence. Individual cases and answers stay private. The two approved interpretations and all pass rules stand. No extra trial, spending or authority follows.
 
+## Starting points in the masked records
+
+**January 2, 2027, 04:15 UTC · $0 engineering result.** The one [precommitted diagnostic](../plan/visible-evidence.md) at dfbe3b4 took 1.234 seconds. Both restricted readers agreed on all 2,717 records. The solver bound and a separate witness check agreed for every screen. No allocation or question was retained.
+
+| Screen | Maximum out of 260 | Unfilled | Maximum linked firms in isolation | Practice pools | Full pools |
+|---|---:|---:|---:|---|---|
+| Reference only | 217 | 43 | 82 | 229, 30, 45, 36, 125, 244 | 364, 71, 82, 63, 217, 401 |
+| Visible names | 212 | 48 | 72 | 229, 30, 41, 29, 125, 244 | 364, 71, 72, 51, 217, 401 |
+| Visible names plus numeric prose | 191 | 69 | 72 | 229, 2, 41, 29, 125, 244 | 364, 8, 72, 51, 217, 401 |
+
+Pools count distinct suppliers before combining the six requirements in order of field, notice, two rows, longer link, collection, missing-fact starting point. The main pool includes practice. All three joint results require 50 distinct hidden linked suppliers. The separate maxima for linked firms omit other uses.
+
+Of the 2,717 rows, 1,994 met the basic conditions and 723 did not. Overlapping flags covered 636 without one clear supplier, 28 name-only links, 24 doubtful cases, 96 near copies, nine edited rows, 357 unparsed parties and 287 ambiguous parties. Across the inventory 604 starts had repeated titles. Among the usable records the check found 361 formation dates, 652 payment targets, 130 distinct starting records, 82 notice passages and eight passages meeting the numeric pattern.
+
+These recipes need a separate starting record for each of 119 links and 40 notice questions. At least 29 are missing even before checking the other conditions. The two visible screens also have only 72 eligible linked firms. Every longer candidate can serve a two-record link. Reserving 50 for hidden leaves at most 22 for 24 practice links under the diagnostic's single-use restriction. Eight numeric signals cannot supply 40 notice questions. These gaps overlap. They cannot be added or attributed to one particular set of slots.
+
+**Decision.** None of the three restricted recipes suffices. The previous metadata findings stand. These restrictions favor simple names and titles. The reference screen can depend on private clues. Even a usable row cannot prove identity, necessity, absence or a valid business question. The results establish neither of the study's 150-question or 50-supplier stops. Continue independent source work within the original mix. No result for #2(a)–(c), procurement recommendation or paid test. Both independent result reviews and the separate goal check are complete.
+
 ## Next
 
-The local S2 seal has been reverified. The owner confirmed $0 local preparation on January 2. Check the [availability of visible evidence](../plan/visible-evidence.md) once as an engineering diagnostic. Verify [private writer and source validator separation](../plan/proof-checks.md#keep-responsibilities-separate) before giving either local process its restricted view. A structural count cannot establish valid proofs. Preserve realistic self-contained requests, all quotas and the [separate conversation proposal](../plan/conversations.md). No private transfer, model dispatch or checkpoint 3 until the relevant requirements are met. Keep the 20-answer owner audit after #3.
+The local S2 seal has been reverified. The owner confirmed $0 local preparation on January 2. The single diagnostic is complete. Keep its shortfalls. Assess distinct evidence such as dated contracts, fixed terms in notice prose and harder, verifiable name links. Verify [private writer and source validator separation](../plan/proof-checks.md#keep-responsibilities-separate) before giving either local process its restricted view. A structural count cannot establish valid proofs. Preserve realistic self-contained requests, all quotas and the [separate conversation proposal](../plan/conversations.md). No private transfer, model dispatch or checkpoint 3 until the relevant requirements are met. Keep the 20-answer owner audit after #3.

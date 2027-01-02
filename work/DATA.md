@@ -137,3 +137,10 @@ Both original simulation conditions finished. The private index `archive.json` l
 ## S3 preparation
 
 The prospective [visible evidence check](../plan/visible-evidence.md) binds the [sealed S2 copy](#private-s2-workspace), reference keys, locked rules, source code and environment. The one local attempt reserves `.git/visible-20270102/` with mode 0700. Keep only the start receipt, aggregate report or failure marker with mode 0600 there. No per-item assignment, record content or solver witness is retained. This directory is private to the original machine. Never recreate a missing attempt to fill an audit gap.
+
+**Completed once at dfbe3b45bffbbc71255b97d2a4e7215a907cbbe3.** The original local receipt pair, aggregate report and all 34 file hashes matched. Do not rerun. These files are outside Git and the remote dataset.
+
+| Local receipt under `.git/visible-20270102/` | Bytes | SHA-256 |
+|---|---:|---|
+| started.json | 3782 | 619607729115eb24bd0e2376017e5cc5ce4e8417641c736f167c5b11c46d8534 |
+| aggregate.json | 1902 | f6b1300a08a05938e98a39023e562aed41535a3fdfcf2f512c766641f93ea1ea |
