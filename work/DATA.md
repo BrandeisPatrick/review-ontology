@@ -185,3 +185,7 @@ The [notice evidence procedure](../plan/notice-coverage.md) relies on both priva
 | drafts.json | 46861 | aa89f885d45dd02fc4d690f6ca270d081fed9be061a14dc32e9084667878189d |
 | validation.json | 7942 | d8cecfc15f29b7275e4852b8ae728500012be4f866cb3022016583118b68a7fa |
 | report.json | 3748 | b75b4dfb215269c5aea791914ff8786cefdd24a6dfb19be976d4adb9d1b084df |
+
+## Title-free options
+
+[Local controller and dependencies](scripts/descriptions/README.md) with [private author and code bindings](scripts/descriptions/versions.json). Protected software under `.git/proof-descriptions-v1/author/`. The exclusive `.git/proof-descriptions-v1/attempt/` contains the local-only record for the [balance check](../plan/descriptions.md). Verify the three earlier indices without rerunning any role. Preserve failures. No system input, allocation or transfer.
