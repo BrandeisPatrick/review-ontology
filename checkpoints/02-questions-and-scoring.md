@@ -154,6 +154,40 @@ In this possible mix, 62 of 81 two-record items named the firm, including 49 of 
 
 **Decision.** Freeze the incomplete fit. Two independent result reviews and a separate goal check covered public methods and counts. A previously unused source of notice evidence and a check of reliance on already-named suppliers could help. No retry, vocabulary adjustment, new formal attempt, release, model use or inference of a mandatory study-wide stop. Parts (a)–(c) remain open and (d) remains frozen.
 
+## Additional notices and reliance on named firms
+
+**January 2, 2027, 05:18 UTC · 760b880 · $0.** One [distinct local preparation](../plan/notice-coverage.md) took 12.696 seconds. The combined pool can cover all **260 positions** under the drafting restrictions. This is a structural result. There is no selected roster, sealed key, absence proof, business meaning audit, trial or framework evaluation. Preserve the earlier 212 and 255. No repeats. Confirmed all four [protected files](../work/DATA.md#additional-notice-records) and 57 public bindings.
+
+| Prose type | Proposed | Matched | Distinct additional rows |
+|---|---:|---:|---:|
+| Terms in additional passages | 27 | 17 | 14 |
+| Explicit definitions | 10 | 7 | 5 |
+| Named references | 26 | 12 | 10 |
+| Total after accounting for overlap | 63 | 36 | 22 |
+
+There were 40 distinct submitted rows. The controller withheld 27 offers due to earlier prose submissions, including previously refused ones in the exclusion set of 37 rows. It routed 36. Fifteen were checked at both sizes with no discrepancy. Nine of the 22 new rows were in practice. Eleven of the 22 were also eligible as link starts. A resource cannot be spent twice. Practice now offers 23 notice rows from 22 firms within 57 main rows from 53 firms. The 17 above demand are not necessarily usable replacements. Other category pools are as in the [supplement](#supplementary-source-check). There were 2,940 distinct resources. The reported linkage spelling and shared-pair counts were unchanged.
+
+**How much simple lookup is necessary?** First maximize coverage. Next minimize named-supplier calendar calculations across both sets. Last minimize them in hidden while retaining both optima. Two formulations agreed. Both use HiGHS.
+
+| Pool | Joint capacity | Timelines in 81 two-record places | Practice timelines / 16 | Hidden timelines / 65 | Provisional answers | Unverified missing-year leads |
+|---|---:|---:|---:|---:|---:|---:|
+| Prior offers, new objective | 255 | 36 | 14 | 22 | 215 | 40 |
+| Including new prose | 260 | 30 | 16 | 14 | 220 | 40 |
+
+The previous 62 on the earlier pool was one possible arrangement. The new analysis preserves that observation. The earlier five openings are still notice positions. The new minimum of 30 implies at least 14 in hidden because practice has only 16 places. This solution attains that lower bound. It does not show that practice must have 16. The separate all-distinct-firm calculation reached 260. It cannot do so with only 30 timelines. The original [87 possible supplier-discovery firms](#private-draft-results-before-allocation) cannot supply 89 different firms for the remaining 119 − 30 links. In the all-distinct case at least 32 timelines are necessary.
+
+| One feasible solution at the three expanded optima | Practice | Hidden |
+|---|---:|---:|
+| Field, notice, two records, longer, collection, missing | 8, 10, 16, 8, 8, 10 | 25, 30, 65, 30, 20, 30 |
+| Firms / used more than once | 35 / 21 | 156 / 44 |
+| Firms in links / used more than once in links | 22 / 2 | 74 / 21 |
+| Incorporation / payment field | 5 / 3 | 6 / 19 |
+| Earlier passage / earlier term / continuation / expansion / named | 3 / 4 / 2 / 0 / 1 | 6 / 11 / 8 / 0 / 5 |
+| Timelines / discover formation / discover payments | 16 / 0 / 0 | 14 / 30 / 21 |
+| Longer mixed / two-year total | 5 / 3 | 18 / 12 |
+
+**Decision.** No allocation. Practice helps select the search opponent. A practice mix without two-record supplier discovery would poorly represent 51 such hidden cases. A maximum of 129 potential contract or notice descriptions follows from 40 notices and 89 possible discovery links, with only 18 practice and 111 hidden in this particular solution. All but the 18 original passage rows require an exact notice title. Even allowing snippets on all 18 and title-free starts on every eligible link, the existing offers can provide at most 107 such positions (89 + 18). These are opportunities, with no demonstration that the wording can identify the right start without quoting it. Never count a verbatim fragment as a verified independent description. Test balance and real title-free wording separately under a new prospective check. Preserve every quota, all refusals, the earlier diagnostics, both approved scoring interpretations and the owner audit. Two public-result reviews and a separate goal check supported preparation only. No registered study-wide stop established. No change to #2(a)–(d).
+
 ## Next
 
-The local S2 seal has been reverified. The owner confirmed $0 local preparation on January 2. The single diagnostic is complete. Keep its shortfalls. The [new preparation step](../plan/local-drafts.md) evaluates dated starts and fixed terms in notice prose. The 62 public checks, 134 independent writer checks and isolated dry run passed on invented inputs. That preparation is complete. The [supplementary procedure](../plan/additional-evidence.md) is complete. The [notice check](../plan/notice-coverage.md) is staged for one isolated use only after the prospective review and integrity checks. Keep all prior prose offers out, count overlaps with linked starts and minimize named-firm timelines only after maximizing coverage. Preserve the shortage and every draft, including failures. Additional suppliers, harder names and meaning checks remain open. Verify [private writer and source validator separation](../plan/proof-checks.md#keep-responsibilities-separate) before giving either local process its restricted view. A structural count cannot establish valid proofs. Preserve realistic self-contained requests, all quotas and the [separate conversation proposal](../plan/conversations.md). No private transfer, model dispatch or checkpoint 3 until the relevant requirements are met. Keep the 20-answer owner audit after #3.
+The local S2 seal has been reverified. The owner confirmed $0 local preparation on January 2. The single diagnostic is complete. Keep its shortfalls. The [new preparation step](../plan/local-drafts.md) evaluates dated starts and fixed terms in notice prose. The 62 public checks, 134 independent writer checks and isolated dry run passed on invented inputs. That preparation is complete. The [supplementary procedure](../plan/additional-evidence.md) is complete. The [additional notice check](../plan/notice-coverage.md) reached structural capacity only. No repeat. Next examine balance and title-free writing under a separate prospective method. Do not use the calendar-heavy solution for practice. Preserve the shortage and every draft, including failures. Additional suppliers, harder names and meaning checks remain open. Verify [private writer and source validator separation](../plan/proof-checks.md#keep-responsibilities-separate) before giving either local process its restricted view. A structural count cannot establish valid proofs. Preserve realistic self-contained requests, all quotas and the [separate conversation proposal](../plan/conversations.md). No private transfer, model dispatch or checkpoint 3 until the relevant requirements are met. Keep the 20-answer owner audit after #3.

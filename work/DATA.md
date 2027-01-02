@@ -176,3 +176,12 @@ The [additive drafting check](../plan/additional-evidence.md) uses the verified 
 ## Additional notice records
 
 The [notice evidence procedure](../plan/notice-coverage.md) relies on both private preparation attempts above. Keep the original receipts and the same masks, projections, text checks and topic list. The [new software](scripts/notices/README.md) uses a private author and synthetic checks under `.git/proof-notices-v1/author/`, with [role fingerprints](scripts/notices/versions.json). The operator reserves `.git/proof-notices-v1/attempt/` exclusively. All local files and drafts are machine-specific. Neither an assignment nor an answer or request may leave that environment.
+
+**Completed once at 760b8801d662edd7cd8892e79905c921e062a661.** Confirmed all four local files and 57 original public bindings. No allocation retained. Local evidence only.
+
+| Under `.git/proof-notices-v1/attempt/` | Bytes | SHA-256 |
+|---|---:|---|
+| started.json | 6586 | 685606fdf778fe40720233bbc97e9043a52802646b785482fd007904c0118e1d |
+| drafts.json | 46861 | aa89f885d45dd02fc4d690f6ca270d081fed9be061a14dc32e9084667878189d |
+| validation.json | 7942 | d8cecfc15f29b7275e4852b8ae728500012be4f866cb3022016583118b68a7fa |
+| report.json | 3748 | b75b4dfb215269c5aea791914ff8786cefdd24a6dfb19be976d4adb9d1b084df |
