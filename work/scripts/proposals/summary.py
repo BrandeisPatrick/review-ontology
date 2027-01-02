@@ -8,6 +8,13 @@ import confirm
 
 
 def summarize(rows,claims):
+    chosen,floor,maximum,cap=optimize(rows,claims)
+    require(confirm.verify(rows,claims,chosen,floor,maximum,cap) is True)
+    return describe(rows,claims,chosen,floor,maximum,cap)
+
+
+def describe(rows,claims,chosen,floor,maximum,cap):
+    """Count an independently verified solution without repeating optimization."""
     firms={slot:set() for slot in QUOTAS}
     bundles={slot:set() for slot in QUOTAS}
     signatures=set()
@@ -33,8 +40,6 @@ def summarize(rows,claims):
             for pair in combinations(refs,2):
                 overlaps.add(tuple(sorted(pair)))
 
-    chosen,floor,maximum,cap=optimize(rows,claims)
-    require(confirm.verify(rows,claims,chosen,floor,maximum,cap) is True)
     verified_counts=Counter((s,CATEGORY[claims[i]['op']]) for s,i in chosen)
     require(maximum==sum(verified_counts.values()))
     require(all(verified_counts[key]<=limit for key,limit in QUOTAS.items()))

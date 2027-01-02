@@ -13,11 +13,18 @@ from positions import LINKS, QUOTAS, require
 CATEGORY={'formed':'field','paid':'field','passage':'prose','supplier_date':'two',
           'supplier_spend':'two','supplier_pair':'longer','supplier_total':'longer',
           'fiscal_total':'collection','absent_year':'missing',
-          'term':'prose','age':'two'}
+          'term':'prose','age':'two',
+          'continuation':'prose','expansion':'prose','named':'prose'}
 
 
-def optimize(rows, claims):
+def optimize(rows, claims, *, minimize_age=False):
     """One binary variable per distinct bundle of resources, at either eligible size."""
+    # New diagnostic only. 66 exceeds all hidden two-record slots. 6000
+    # exceeds 81*66+65, the largest combined penalty under the quotas.
+    # Even one extra slot dominates all reductions in calendar joins.
+    scale=6000 if minimize_age else 1
+    def penalty(side,i):
+        return (66+int(side=='hidden') if minimize_age and claims[i]['op']=='age' else 0)
     offers={}
     firms=defaultdict(set)
     for i,c in enumerate(claims):
@@ -31,7 +38,7 @@ def optimize(rows, claims):
         # every year for the same firm one common reservation token.
         units=(-f,) if k=='missing' else tuple(sorted(c['refs']))
         for side in ('practice','hidden') if c['small'] else ('hidden',):
-            offers.setdefault((side,k,f,units),i)
+            offers.setdefault((side,k,f,units,penalty(side,i)),i)
     t,l=firms['two'],firms['longer']
     linked_bound=min(len(t|l),len(t)+30,len(l)+65,95)
     floor=50 if linked_bound>=50 else 0
@@ -52,12 +59,12 @@ def optimize(rows, claims):
     by_firm=defaultdict(list)
     by_quota=defaultdict(list)
     by_resource=defaultdict(list)
-    for (s,k,f,tokens),i in offers.items():
+    for (s,k,f,tokens,debit),i in offers.items():
         if f not in split:
             split[f]=var(None)
         if f not in linked and f in (t|l):
             linked[f]=var(None)
-        x=var((s,i),-1)
+        x=var((s,i),-scale+debit)
         by_firm[f,s].append(x)
         if s=='hidden' and k in LINKS:
             by_firm[f,'link'].append(x)
@@ -99,6 +106,7 @@ def optimize(rows, claims):
     require(res.success and res.status==0 and res.x is not None)
     require(np.all(np.minimum(np.abs(res.x),np.abs(res.x-1))<1e-6))
     chosen=tuple(v for v,x in zip(variables,res.x,strict=True) if x>.5 and v is not None)
-    require(abs(len(chosen)+res.fun)<1e-6 and abs(len(chosen)+res.mip_dual_bound)<1e-6
+    value=sum(scale-penalty(s,i) for s,i in chosen)
+    require(abs(value+res.fun)<1e-6 and abs(value+res.mip_dual_bound)<1e-6
             and abs(res.mip_gap)<1e-7)
     return chosen,floor,len(chosen),linked_bound

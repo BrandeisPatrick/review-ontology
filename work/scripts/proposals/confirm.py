@@ -28,6 +28,9 @@ _ROLES = {
     'fiscal_total': (4, _PAY, _PAY),
     'absent_year': (5, _COMPANY),
     'term': (1, _NOTICE),
+    'continuation': (1, _NOTICE),
+    'expansion': (1, _NOTICE),
+    'named': (1, _NOTICE),
     'age': (2, _COMPANY, _PAY),
 }
 

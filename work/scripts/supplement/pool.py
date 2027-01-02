@@ -135,7 +135,7 @@ def classify(r,d):
                     re.fullmatch(r'[0-9]{4}-(0[1-9]|1[0-2])',a[0]) and a[0][:4]!='0000'
                     and type(a[1]) is int and a[1]>=0)
         else:
-            require(text(a) and len(a)<=64)
+            require(text(a) and len(a)<=(120 if d['op'] in ('continuation','named','expansion') else 64))
         return 'ok' if d['answer']==a else 'disagree'
     require(r['status'] in ('role','scope','collision','locator','term','format','arithmetic','period'))
     require(a is None)
