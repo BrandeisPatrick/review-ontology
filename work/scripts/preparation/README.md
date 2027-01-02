@@ -27,3 +27,15 @@ GBP (-?[0-9]+)\.([0-9]{2}) on [0-9]+ lines, [0-9]+ invoice numbers
 7. **formed** is an ISO date string for company_register with a single Formed on value exactly YYYY-MM-DD or D/M/YYYY with one or two digits each for day and month. Require ASCII digits and a real calendar date in years 1 through 9999. Otherwise empty string.
 
 These strings and numbers are internal comparisons only. The text readers never receive the restricted supplier keys, source IDs, input split, other reader's work or design notes. The trusted local program compares all outputs before using the indicators and discards the text. No fallback if a reader disagrees.
+
+## Run and recovery
+
+Follow the [locked checkpoint](../../../checkpoints/02-questions-and-scoring.md) and [specific prospective scope](../../../plan/visible-evidence.md). The procedure uses [the exact position counts](positions.py), [local input checks](source.py), [two](visible.py) [readers](crosscheck.py) under [process restrictions](restricted.py), [opportunity construction](opportunities.py), [integer optimization](packing.py), [independent witness validation](witness.py) and the [one-use controller](diagnostic.py). Use Python 3.12.14 with SciPy 1.17.0 and NumPy 2.3.5. No service access is needed. For software checks only, run `python3 -I -B -m unittest discover -s work/scripts/preparation -p 'test_*.py'` from the project root. Those tests use invented ordinals.
+
+For the approved original attempt only, the command template is below. Use the independently recorded reviewed commit. A working checkout requires the original local evidence and the exact commit, with no other changes.
+
+```sh
+env -i PATH=/usr/bin:/bin LC_ALL=C.UTF-8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 "$(command -v python3)" -I -B work/scripts/preparation/diagnostic.py --once REVIEWED_COMMIT
+```
+
+Do not execute after the attempt directory exists. Compare existing receipt sizes and digests under the [local inventory](../../DATA.md#s3-preparation). Keep the original on interruption, failure or conflict and stop. The single check can summarize candidate rows only. No slot or private item is emitted or saved.

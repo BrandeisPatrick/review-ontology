@@ -2,6 +2,7 @@
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from restricted import READERS, compare, read_isolated
@@ -10,8 +11,13 @@ from restricted import READERS, compare, read_isolated
 class RestrictedTests(unittest.TestCase):
     def test_no_extra_fields_reach_a_reader(self):
         for name in READERS:
-            with self.assertRaises(ValueError):
-                read_isolated(name,[dict(source='payments',text='x',private='fixture')])
+            for value in [[dict(source='payments',text='x',private='fixture')],
+                          [dict(source='payments',text=[])],
+                          [dict(source='unknown',text='x')], ()]:
+                with patch('restricted.subprocess.Popen') as launch:
+                    with self.assertRaises(ValueError):
+                        read_isolated(name,value)
+                    launch.assert_not_called()
 
     def test_empty_inputs_after_access_denied(self):
         self.assertEqual(compare([]),[])

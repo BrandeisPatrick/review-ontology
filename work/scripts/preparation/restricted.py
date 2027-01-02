@@ -85,7 +85,15 @@ def worker(name):
 
 
 def read_isolated(name, rows):
-    require(name in READERS)
+    require(type(name) is str and name in READERS)
+    # No private metadata may cross the pipe even when the worker would reject it.
+    require(type(rows) is list)
+    for row in rows:
+        require(type(row) is dict and row.keys() == {'source','text'}
+                and all(type(k) is str and type(v) is str for k,v in row.items())
+                and row['source'] in {'contracts_register','contracts_finder','find_a_tender',
+                                     'company_register','payments','payment_reports',
+                                     'slavery_register','ownership'})
     raw = json.dumps(rows,ensure_ascii=False,allow_nan=False).encode('utf8')
     require(len(raw) < 12_000_000)
     with subprocess.Popen([sys.executable,'-I','-B','-S',str(Path(__file__).resolve()),name],
