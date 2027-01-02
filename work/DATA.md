@@ -215,3 +215,12 @@ The [source check](../plan/ledger-audit.md) uses [pinned readers](scripts/ledger
 ## Service and period preparation
 
 [Public procedure](../plan/service-scope.md) and [local instructions](scripts/service_scope/README.md). The [software and author bindings](scripts/service_scope/versions.json) cover the two public matchers, plus `topics.json` and `templates.json` in original-machine-only `.git/proof-service-v1/author/`. One protected `.git/proof-service-v1/attempt/` for the start, complete matching options and frozen choice of clue per source before answer binding, private scope and wording comparisons, and aggregate result. Do not repeat any preparation or turn a choice of clues into a choice of questions. Preserve all previous receipts.
+
+**Completed once at 15fbdf4898bf8ac1a118ceb48b76e479f3f451e7.** Confirmed all four local files and 92 original public bindings. No allocation retained. Local evidence only.
+
+| Under `.git/proof-service-v1/attempt/` | Bytes | SHA-256 |
+|---|---:|---|
+| started.json | 10618 | 0d4c344ba50d6d5b59090c9f448f8b2e3189ab9c0b7444ff54dd9b4fbea5d8c4 |
+| drafts.json | 80651 | 9d1ce2a90447d996d14e65223416dd20ea3425032e17a0930793dd9b90e4a9bc |
+| validation.json | 7787942 | 37e4686195f01e24852702517de2a2a3881456fa1aedeaaf870161a027fa6e61 |
+| report.json | 4333 | 0ca238e8567c7a75693e3d68ea9fa7fbe6085a5798b8bb818e385b6e581f9104 |
