@@ -1,0 +1,18 @@
+{
+  "confirm": {
+    "bytes": 5915,
+    "sha256": "06d8d630635b884557cabcd0a60e69a931c0c0c79a6e9a2451ddb957bc85287b"
+  },
+  "match": {
+    "bytes": 5329,
+    "sha256": "4e0f16401d988c6bf74c92f0a4c754d2c950f395c6fbb84f6dd69feec769f0c5"
+  },
+  "templates": {
+    "bytes": 5883,
+    "sha256": "841e5148986a44fa2f068b6994f48181778c857017375d6becf18b8c35b7f0e6"
+  },
+  "topics": {
+    "bytes": 104390,
+    "sha256": "f77bc303b9d893f45db4133d06a43d233fb603f64e6bcde3cbb01cbb7a33f396"
+  }
+}
