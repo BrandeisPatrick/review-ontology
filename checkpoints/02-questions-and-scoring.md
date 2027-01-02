@@ -1,6 +1,6 @@
 # 2. Do our questions need linked records, and is our scoring right?
 
-**Design locked · January 1, 2027. Checkpoint open.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. The owner replaced the manual privacy checklist with [local verification](02-local-privacy.md). The later 20-answer owner audit remains open. The owner approved the three-attempt no-record check. Both [scoring interpretations](../plan/PENDING.md#checkpoint-2-evidence-and-repeatability) were approved on January 1. The lead applied the [standing Phase 1 authorization](README.md#what-we-need-from-the-owner) after independent review. The design lock leaves execution gates in place. An [offline software draft](../work/scripts/scoring/README.md) has unit checks on invented inputs. The [S2 private checksum freeze](02-local-privacy.md#decision) is complete. [Part (d)](#result) met its synthetic thresholds. The unchanged scoring sheet is frozen. Parts (a)–(c) remain open. No study questions or framework trials yet. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
+**Design locked · January 1, 2027. Checkpoint open.** Phase 1 is approved. The read-only [S2 record inspection](02-record-inspection.md#result) verified the files. The owner replaced the manual privacy checklist with [local verification](02-local-privacy.md). The later 20-answer owner audit remains open. The owner approved the three-attempt no-record check. Both [scoring interpretations](../plan/PENDING.md#checkpoint-2-evidence-and-repeatability) were approved on January 1. The lead applied the [standing Phase 1 authorization](README.md#what-we-need-from-the-owner) after independent review. The design lock leaves execution gates in place. An [offline software draft](../work/scripts/scoring/README.md) has unit checks on invented inputs. The [S2 private checksum freeze](02-local-privacy.md#decision) is complete. [Part (d)](#result) met its synthetic thresholds. The unchanged scoring sheet is frozen. Parts (a)–(c) remain open. Private drafts only. No roster or framework trials yet. [Timing and owner checks](README.md#what-we-need-from-the-owner) and the [current handoff](../HANDOFF.md#next-step) govern execution. The [December 28 proposal](https://github.com/BrandeisPatrick/review-ontology/blob/1d51bb70262281b23afdc89caf57bee74203b1b1/checkpoints/02-questions-and-scoring.md) remains available for comparison.
 
 ## Question
 
@@ -86,6 +86,41 @@ These recipes need a separate starting record for each of 119 links and 40 notic
 
 **Decision.** None of the three restricted recipes suffices. The previous metadata findings stand. These restrictions favor simple names and titles. The reference screen can depend on private clues. Even a usable row cannot prove identity, necessity, absence or a valid business question. The results establish neither of the study's 150-question or 50-supplier stops. Continue independent source work within the original mix. No result for #2(a)–(c), procurement recommendation or paid test. Both independent result reviews and the separate goal check are complete.
 
+## Private draft results before allocation
+
+**January 2, 2027, 04:37 UTC · one local preparation at a4bf3c5 · $0.** The independent operator completed the [preparation](../plan/local-drafts.md) in 8.919 seconds with no truncation. All four [private files](../work/DATA.md#private-proposal-preparation) and 40 code and procedure hashes verified. The two separate capacity calculations agreed on **212 of 260 positions**, leaving **48** under this draft pool and its extra disjoint-row rule. One possible arrangement used 172 answer candidates and 40 unverified missing-year leads. The chosen arrangement was discarded. The same total as the earlier visible screen is coincidental. The methods and restrictions differ.
+
+* All 2,717 masked rows were available for collision checks, including the 1,242 practice records. There were 401 candidate firms. Of 715 rows held from contribution, overlapping flags included 662 without a clear firm under these rules, 96 near copies and nine edited rows.
+* The writer returned 3,036 drafts, each with three proposed wordings. Ten exposed a supplier cue before validation. The verifier checked 3,026 drafts on main and 1,619 additionally on practice. No returning status differed between sizes. Ten locator failures and nine unclear formation times were withheld. All 29 withheld drafts and reasons remain private.
+* Values matched for 2,693 drafts, including 37 terms at nominated offsets. Another 314 were possible missing-year requests, none proved absent. Of all 3,007 retained proposals, 1,706 use a named firm, 226 a title, 462 a dated title and 613 a dated excerpt. Excerpts quote the text. These counts do not establish equivalence of the three versions or meet the requirement for realistic descriptions.
+
+| Operation | Written | Value matched | Absence pending |
+|---|---:|---:|---:|
+| Formation day | 314 | 314 | 0 |
+| Fiscal payment | 612 | 612 | 0 |
+| Notice term | 37 | 37 | 0 |
+| Supplier formation | 202 | 200 | 0 |
+| Supplier payment | 383 | 377 | 0 |
+| Supplier date and payment | 376 | 370 | 0 |
+| Supplier total over two periods | 323 | 317 | 0 |
+| Named firm total over two periods | 466 | 466 | 0 |
+| Missing-year target | 323 | 0 | 314 |
+
+The 2,337 distinct resources comprise 2,170 category and contribution-row combinations plus 167 possible absence targets. They cannot all be used at once. The full pool includes the practice subset.
+
+| Pool | Field | Notice | Two records | Longer | Collection | Missing leads |
+|---|---:|---:|---:|---:|---:|---:|
+| Practice bundles | 522 | 6 | 164 | 184 | 261 | 101 |
+| Main bundles | 926 | 18 | 346 | 414 | 466 | 167 |
+| Practice firms | 185 | 5 | 51 | 36 | 115 | 101 |
+| Main firms | 318 | 15 | 87 | 59 | 204 | 167 |
+
+**Why more work is necessary.** The separate quota deficits of four practice notices and twelve main notices give a lower bound of 16. Since both draw on the same 18 notices and a contributing row can be used only once here, the combined deficit is at least 22 of 40. Even 40 entirely new notice slots free of conflicts could give at most 252 overall with the old non-notice pool. Removing notices from any such solution still leaves a feasible solution under the original ceilings and linked-firm floor, so at most 212 of the other 220 can fit. At least eight non-notice positions also need other opportunities. These bounds do not partition the 48.
+
+Of 346 two-record resource combinations, 310 also occur within longer ones. The 760 link bundles include 203 exact visible spellings and 557 variations after allowing only narrow normalization. These do not establish difficult identity joins. Up to 87 distinct firms could serve hidden links alone. Both joint calculations required at least 50. Even without reserving any for practice, 95 hidden links from 87 firms require at least eight firms to support two distinct linked roles each. Every firm reserved for practice tightens this requirement.
+
+**Decision.** Stop this exact procedure. Two independent reviews of the aggregate result and public implementation and a separate goal check support broader evidence preparation only. Keep the frozen results. No independent reviewer received actual drafts or records. No official roster, formal shortcut test, key audit, confirmed absence, framework comparison or business verdict. Neither the 150 provable hidden questions nor 50 qualifying linked suppliers has been established or ruled out under the approved full procedure.
+
 ## Next
 
-The local S2 seal has been reverified. The owner confirmed $0 local preparation on January 2. The single diagnostic is complete. Keep its shortfalls. The [new preparation step](../plan/local-drafts.md) evaluates dated starts and fixed terms in notice prose. The 62 public checks, 134 independent writer checks and isolated dry run passed on invented inputs. The single authorized preparation must use the pinned programs and [restricted inputs](../work/scripts/proposals/README.md). Additional suppliers, harder names and meaning checks remain open. Verify [private writer and source validator separation](../plan/proof-checks.md#keep-responsibilities-separate) before giving either local process its restricted view. A structural count cannot establish valid proofs. Preserve realistic self-contained requests, all quotas and the [separate conversation proposal](../plan/conversations.md). No private transfer, model dispatch or checkpoint 3 until the relevant requirements are met. Keep the 20-answer owner audit after #3.
+The local S2 seal has been reverified. The owner confirmed $0 local preparation on January 2. The single diagnostic is complete. Keep its shortfalls. The [new preparation step](../plan/local-drafts.md) evaluates dated starts and fixed terms in notice prose. The 62 public checks, 134 independent writer checks and isolated dry run passed on invented inputs. That preparation is complete. Review distinct permitted sources of notice facts and alternative links before using them. Preserve the shortage and every draft, including failures. Additional suppliers, harder names and meaning checks remain open. Verify [private writer and source validator separation](../plan/proof-checks.md#keep-responsibilities-separate) before giving either local process its restricted view. A structural count cannot establish valid proofs. Preserve realistic self-contained requests, all quotas and the [separate conversation proposal](../plan/conversations.md). No private transfer, model dispatch or checkpoint 3 until the relevant requirements are met. Keep the 20-answer owner audit after #3.

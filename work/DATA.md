@@ -150,3 +150,12 @@ The prospective [visible evidence check](../plan/visible-evidence.md) binds the 
 The [new local preparation](../plan/local-drafts.md) uses only the existing S2 marker, masked rows and restricted references. The role-specific code and invented tests for writing are kept under `.git/proof-drafting-v1/writer/` in the private project directory because a writing program can reveal the test language. No real studies, answers or receipts in this initial development step. [Public role interface](scripts/proposals/interface.md). A public clone cannot recover the private writing program.
 
 **Local roles bound before the attempt.** Read [the versioned fingerprints](scripts/proposals/roles.json). The protected writer code is 40,461 bytes, the associated invented tests 16,001 bytes. Both have file mode 0600. Preserve the directory `.git/proof-drafting-v1/attempt/` on first use. Receipt files bind the S2 revision, row projection and reference hashes, proposed requests, returned decisions and aggregate record. The only approved recovery check is the read-only [index procedure](scripts/proposals/README.md). Never expose the evidence itself to a remote agent or service.
+
+**Completed once on January 2, 2027 UTC at a4bf3c5adc8f95f6e7302bd815f180407c9acd9e.** Local-only history. No supplier allocation saved. The original four files and 40 pinned source and procedure files verified with the read-only index.
+
+| Under `.git/proof-drafting-v1/attempt/` | Bytes | SHA-256 |
+|---|---:|---|
+| started.json | 4575 | a610861b53db1f10f2577cd86b6d8e5a1611a1ce592674951fcc82c4bbcc9d28 |
+| drafts.json | 2047483 | 12427e2314ba94da414855811613ec1466e0b478bdabf9b2b5bc980c6d866e72 |
+| validation.json | 467090 | ebcf7ba424b9356a29ed16d0143cbb6197f119fa9100535f1d934e3b3b3f610e |
+| report.json | 1821 | 2891d7b7767564e5f35269371a830c5d59368be4065e0cd9a1675ac07689b009 |
