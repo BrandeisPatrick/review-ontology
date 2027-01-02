@@ -10,7 +10,6 @@ import confirm
 def summarize(rows,claims):
     firms={slot:set() for slot in QUOTAS}
     bundles={slot:set() for slot in QUOTAS}
-    locators=Counter()
     signatures=set()
     links=defaultdict(set)
     overlaps=set()
@@ -19,7 +18,6 @@ def summarize(rows,claims):
         refs=tuple(c['refs'])
         f=rows[refs[0]]['firm']
         require(c['small']==all(rows[i]['practice'] for i in refs))
-        locators[c['loc'][0]]+=1
         # Targeting different gaps at a firm cannot manufacture capacity.
         ids=(f,) if category=='missing' else tuple(sorted(refs))
         for side in ('practice','hidden'):

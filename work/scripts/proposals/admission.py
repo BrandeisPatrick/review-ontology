@@ -8,6 +8,18 @@ from isolate import OPS, require
 from fit import CATEGORY
 
 
+def no_inline_ids(rows,keys):
+    """Complement the S2 review of possible personal and legal identifiers."""
+    codes={n.casefold() for k in keys for n in k['company_numbers']}
+    rowids={r['id'].casefold() for r in rows}
+    require(all(x and len(x)>=5 for x in rowids|codes))
+    for r in rows:
+        s=r['text'].casefold()
+        require(codes.isdisjoint(re.findall(r'[a-z0-9]+',s)))
+        require(rowids.isdisjoint(re.findall(r'[a-z0-9_-]+',s)))
+        require(not any(x in s for x in rowids))
+
+
 def projection(rows,keys,near,modified):
     result=[]
     index={}
@@ -88,6 +100,21 @@ def unsafe(value):
         r'(?i)(?:https?://|www\.|\b(?:tel|telephone|mobile|e-?mail)\s*:|\b0[0-9 ]{9,14}\b)',value))
 
 
+def supplier_words(value):
+    seq=words(value.replace('&',' and '))
+    if seq and seq[0]=='the':
+        seq=seq[1:]
+    return tuple('limited' if u=='ltd' else u for u in seq)
+
+
+def literal(s,token):
+    if not token:
+        return False
+    before=r'(?<!\w)' if token[0].isalnum() else ''
+    after=r'(?!\w)' if token[-1].isalnum() else ''
+    return re.search(before+re.escape(token)+after,s) is not None
+
+
 def issue(code):
     return code,None
 
@@ -133,7 +160,7 @@ def assess(rows,c):
             required.append(field(r,'Start date' if r['source']=='contracts_register' else 'Published'))
         if op!='passage':
             for x in refs:
-                if any(contains(words(v),words(party(x))) for v in variants):
+                if any(contains(supplier_words(v),supplier_words(party(x))) for v in variants):
                     return issue('supplier_in_link')
     for rec in refs:
         if rec['source']=='payments':
@@ -143,7 +170,7 @@ def assess(rows,c):
             required.append(label(year))
     if op=='absent_year':
         required.append(label(c['year']))
-    if any(not q or any(q not in v for v in variants) for q in required):
+    if any(not q or any(not literal(v,q) for v in variants) for q in required):
         return issue('binding')
     claim={key:c[key] for key in ('op','refs','loc','year','span')}
     if op=='passage':
@@ -170,6 +197,18 @@ def assess(rows,c):
     return 'pending',claim
 
 
+def limited(drafts):
+    """Independent conservative size accounting, no requests in the report."""
+    if len(drafts)>=64000:
+        return True
+    est=0
+    for c in drafts:
+        strings=c['requests']+[c['loc'][1],c['span'],str(c['answer'])]
+        est+=384+sum(len(s)+s.count('"')+s.count('\\')+
+                     11*len(re.findall(r'[^\x20-\x7e]',s)) for s in strings)
+    return est>=89_900_000
+
+
 def precheck(rows,drafts):
     statuses,indices,claims=[],[],[]
     for i,c in enumerate(drafts):
@@ -193,6 +232,14 @@ def interpret(out,c):
     require(status in ('role','scope','collision','locator','term','format','arithmetic','period')
             and out['answer'] is None)
     return status
+
+
+def normalized_day(raw):
+    if '/' in raw:
+        d=raw.split('/')
+        if len(d)==3:
+            raw='-'.join(x.zfill(2) for x in reversed(d))
+    return raw if day(raw) else ''
 
 
 def references(rows,keys):
@@ -224,15 +271,17 @@ def references(rows,keys):
         # A claimed payment preceding a known incorporation day needs
         # individual tracing (e.g. a predecessor whose business was sold).
         for j in companies[n]:
-            raw=field(rows[j],'Formed on')
-            if '/' in raw:
-                d=raw.split('/')
-                if len(d)==3:
-                    raw='-'.join(x.zfill(2) for x in reversed(d))
-            if not day(raw):
+            raw=normalized_day(field(rows[j],'Formed on'))
+            if not raw:
                 if c['op']=='absent_year':
                     return 'time_unclear'
                 continue
+            first_row=rows[c['refs'][0]]
+            if first_row['source'] in {'contracts_register','contracts_finder','find_a_tender'}:
+                name='Start date' if first_row['source']=='contracts_register' else 'Published'
+                starts=normalized_day(field(first_row,name))
+                if starts and starts<raw:
+                    return 'anchor_predates_formation'
             years=[fy(rows[q]) for q in c['refs'] if rows[q]['source']=='payments']
             if c['op']=='absent_year':
                 years.append(c['year'])
@@ -246,7 +295,8 @@ def reconcile(rows,drafts,pre,checked,reference):
     statuses,indices,claims=pre
     require(len(statuses)==len(drafts) and len(set(indices))==len(indices))
     require(len(indices)==len(claims)==len(checked))
-    report={'drafts':len(drafts),'routed':len(indices),'small_checked':0,'sizes_differ':0}
+    report={'drafts':len(drafts),'routed':len(indices),'small_checked':0,'sizes_differ':0,
+            'stream_limit_reached':limited(drafts)}
     eligible=[]
     history=[dict(pre=s) for s in statuses]
     outcomes=collections.Counter()

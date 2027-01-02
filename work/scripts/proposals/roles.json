@@ -1,0 +1,14 @@
+{
+  "writer": {
+    "bytes": 40461,
+    "sha256": "60fdff3b9c2aea202fac0b7522bd788b63f288631684c3511f330209e02544b1"
+  },
+  "writer_tests": {
+    "bytes": 16001,
+    "sha256": "f319be736f8b006d321196a0b2b74f34477c4d007aa9be8bb7d11c7e0b722009"
+  },
+  "validator": {
+    "bytes": 16388,
+    "sha256": "b4c8ba2068572c13d8d05aa705376b6d59059cf36500282c9b09f4494a335f4c"
+  }
+}

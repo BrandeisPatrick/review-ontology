@@ -5,7 +5,7 @@ from hashlib import sha256
 import unittest
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-from admission import precheck, reconcile, projection, assess, references
+from admission import precheck, reconcile, projection, assess, references, no_inline_ids, literal
 from isolate import run
 from summary import summarize
 
@@ -120,10 +120,30 @@ class Binding(unittest.TestCase):
         rows.append(dict(rows[-1],flags=4,firm=None))
         keys.append(dict(company_numbers=['1','2']))
         self.assertEqual(references(rows,keys)(sample()),'official_ambiguity')
+        rows[1]['text']='Contract: C9\nSupplier: A1 Limited'
         rows[0]['text']='Name: A1 LTD\nFormed on: 2002-04-01'
         self.assertEqual(references(rows[:3],keys[:3])(sample()),'time_conflict')
         rows[0]['text']='Name: A1 LTD\nFormed on: 31/3/2002'
         self.assertEqual(references(rows[:3],keys[:3])(sample()),'ok')
+
+    def test_dates_names_and_inline_markers(self):
+        self.assertFalse(literal('11/4/2020','1/4/2020'))
+        self.assertFalse(literal('C99','C9'))
+        self.assertTrue(literal('(C9).','C9'))
+        bad=sample()
+        rows=fixtures()
+        rows[0]['text']='Name: A1 LTD\nFormed on: 2001-03-24'
+        self.assertEqual(references(rows,[dict(company_numbers=['1'])]*3)(bad),
+                         'anchor_predates_formation')
+        rows[0]['text']='Name: THE A1 LTD\nFormed on: 2000-03-24'
+        rows[1]['text']='Contract: C9\nSupplier: THE A1 LTD'
+        rows[2]['text']=rows[2]['text'].replace('A1 LTD','THE A1 LTD')
+        bad['requests'][-1]='C9 2001-02 A1 Limited'
+        self.assertEqual(assess(rows,bad)[0],'supplier_in_link')
+        for token in ['r00001','A0000001']:
+            with self.assertRaises(ValueError):
+                no_inline_ids([dict(id='r00001',text='0 '+token+'.')],
+                              [dict(company_numbers=['A0000001'])])
 
     def test_empty_is_not_a_result(self):
         report=summarize([],[])
