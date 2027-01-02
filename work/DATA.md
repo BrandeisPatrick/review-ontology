@@ -237,3 +237,7 @@ The [source check](../plan/ledger-audit.md) uses [pinned readers](scripts/ledger
 | drafts.json | 56020 | 40f66c53db3b05359dae464e1ab3b5abc437a524332122edf27cd5b6ef0d1fe3 |
 | validation.json | 76801 | 0aeba52b3074e44a0ef0bbf50633293bf441da902197b266f034f0f7368fb003 |
 | report.json | 3173 | a5ceb6074ee2ce292c122e283a162fb917c7c47e6ee5a9def3212d6804b94733 |
+
+## Independent reading preparation
+
+[Review purpose](../plan/independent-reading.md) · [instructions](scripts/reading/README.md). The [review records](scripts/reading/reading.py) have public, artificial [test cases](scripts/reading/test_reading.py) only. No reader enrollment, personal details, held-out questions, real review receipts, new copy of the data or proposed assignment. No live input or decision file created. The [local recovery aid](scripts/reading/history_index.py) compares the seven preceding four-file tables, as ordered in the code. The combined expected digest of the index list in compact sorted-key JSON is `b8a59c31beca53c26e0c89833e3ef0c7f3145a908b97bb281bfdf2e14d5540d5`. This is a check on inventory metadata, not a backup. Existing protected histories are available only on the original machine. The broader S2, #2(d), visible-source and earlier screening receipts have separate verification procedures.
