@@ -224,3 +224,7 @@ The [source check](../plan/ledger-audit.md) uses [pinned readers](scripts/ledger
 | drafts.json | 80651 | 9d1ce2a90447d996d14e65223416dd20ea3425032e17a0930793dd9b90e4a9bc |
 | validation.json | 7787942 | 37e4686195f01e24852702517de2a2a3881456fa1aedeaaf870161a027fa6e61 |
 | report.json | 4333 | 0ca238e8567c7a75693e3d68ea9fa7fbe6085a5798b8bb818e385b6e581f9104 |
+
+## Register date preparation
+
+[Scope and question](../plan/register-dates.md) · [local commands](scripts/register_dates/README.md). The [bindings](scripts/register_dates/versions.json) cover the two public readers, the private forms under `.git/proof-dates-v1/author/questions.json` (1,087 bytes, SHA-256 `29b8f1d92e91064a7e9ed847dafb57235469c688599d2f033262369c3ee0e459`) and the earlier unchanged template and topic files. Only the protected original machine holds these bindings and any real inputs and outputs. One `.git/proof-dates-v1/attempt/` for the start, observations, validation and totals. A reservation or incomplete receipt blocks any new attempt. Do not share, replay a previous role or use these unallocated drafts as trial data.
