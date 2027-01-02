@@ -144,3 +144,7 @@ The prospective [visible evidence check](../plan/visible-evidence.md) binds the 
 |---|---:|---|
 | started.json | 3782 | 619607729115eb24bd0e2376017e5cc5ce4e8417641c736f167c5b11c46d8534 |
 | aggregate.json | 1902 | f6b1300a08a05938e98a39023e562aed41535a3fdfcf2f512c766641f93ea1ea |
+
+### Private proposal preparation
+
+The [new local preparation](../plan/local-drafts.md) uses only the existing S2 marker, masked rows and restricted references. The role-specific code and invented tests for writing are kept under `.git/proof-drafting-v1/writer/` in the private project directory because a writing program can reveal the test language. No real studies, answers or receipts in this initial development step. [Public role interface](scripts/proposals/interface.md). A public clone cannot recover the private writing program.
