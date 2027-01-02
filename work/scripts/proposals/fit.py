@@ -12,7 +12,8 @@ from positions import LINKS, QUOTAS, require
 
 CATEGORY={'formed':'field','paid':'field','passage':'prose','supplier_date':'two',
           'supplier_spend':'two','supplier_pair':'longer','supplier_total':'longer',
-          'fiscal_total':'collection','absent_year':'missing'}
+          'fiscal_total':'collection','absent_year':'missing',
+          'term':'prose','age':'two'}
 
 
 def optimize(rows, claims):

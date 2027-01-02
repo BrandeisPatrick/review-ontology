@@ -159,3 +159,7 @@ The [new local preparation](../plan/local-drafts.md) uses only the existing S2 m
 | drafts.json | 2047483 | 12427e2314ba94da414855811613ec1466e0b478bdabf9b2b5bc980c6d866e72 |
 | validation.json | 467090 | ebcf7ba424b9356a29ed16d0143cbb6197f119fa9100535f1d934e3b3b3f610e |
 | report.json | 1821 | 2891d7b7767564e5f35269371a830c5d59368be4065e0cd9a1675ac07689b009 |
+
+### Supplementary local evidence
+
+The [additive drafting check](../plan/additional-evidence.md) uses the verified prior attempt by reference. Preserve its 3,036 drafts and the four original receipts. The controller may derive only the required bindings and earlier contribution indices in memory. No new submission or new role receives old proposals or evaluation evidence. The [additional role fingerprints](scripts/supplement/versions.json) bind the private writer, invented tests and topic list stored under `.git/proof-supplement-v1/author/` and `.git/proof-supplement-v1/terms/`. Only the original machine holds these. The [controller](scripts/supplement/dispatch.py) exclusively reserves `.git/proof-supplement-v1/attempt/` before any real data access, with protected start, draft, verification and count files. No source rows, request wording or allocation in Git.

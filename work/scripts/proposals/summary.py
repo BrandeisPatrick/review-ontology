@@ -49,7 +49,18 @@ def summarize(rows,claims):
         linked_classes.update(values)
     scope_maxima={k:len(v) for k,v in bundles.items()}
     absence_used=sum(verified_counts[s,'missing'] for s in ['practice','hidden'])
-    return dict(firm_pools=byside(firms),resource_pools=byside(bundles),
+    mix={}
+    for side in ('practice','hidden'):
+        items=[claims[i] for s,i in chosen if s==side]
+        counts=Counter(rows[c['refs'][0]]['firm'] for c in items)
+        anchor=Counter(rows[c['refs'][0]]['firm'] for c in items if CATEGORY[c['op']] in LINKS)
+        mix[side]=dict(quotas={k:verified_counts[s,k] for s,k in QUOTAS if s==side},
+                       operations=dict(Counter(c['op'] for c in items)),
+                       firms=len(counts),repeated_firms=sum(v>1 for v in counts.values()),
+                       linked_firms=len(anchor),repeated_linked_firms=sum(v>1 for v in anchor.values()))
+        require(sum(mix[side]['quotas'].values())==sum(mix[side]['operations'].values()))
+    require(mix['hidden']['linked_firms']>=floor)
+    return dict(firm_pools=byside(firms),resource_pools=byside(bundles),witness=mix,
                 distinct_resources=len(signatures),linked_spelling=dict(linked_classes),
                 shared_component_pairs=len(overlaps&{v for k,v in signatures if k=='two'}),
                 isolated_linked_firms=cap,required_floor=floor,filled=maximum,gap=n-maximum,

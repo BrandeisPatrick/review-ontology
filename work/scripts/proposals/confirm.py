@@ -27,6 +27,8 @@ _ROLES = {
     'supplier_total': (3, _START, _PAY, _PAY),
     'fiscal_total': (4, _PAY, _PAY),
     'absent_year': (5, _COMPANY),
+    'term': (1, _NOTICE),
+    'age': (2, _COMPANY, _PAY),
 }
 
 
