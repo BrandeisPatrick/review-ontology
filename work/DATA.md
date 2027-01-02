@@ -202,3 +202,12 @@ The [notice evidence procedure](../plan/notice-coverage.md) relies on both priva
 ## Supplier and payment check
 
 The [source check](../plan/ledger-audit.md) uses [pinned readers](scripts/ledger_audit/versions.json) and a [local controller](scripts/ledger_audit/README.md). Protected one-use directory `.git/proof-ledger-v1/attempt/`. The four standard receipt names separate the start, the agreed independent field readings, controller-only comparisons and aggregate result. No new drafts in this step. The earlier wording and evidence remain unchanged. Only the original machine can verify the private record. Never use a second checkout to retry.
+
+**Completed once at a7764c6dd2b21118324d64e5c1c633d2c57af311.** Confirmed all four local files and 78 original public bindings. No allocation retained. Local evidence only.
+
+| Under `.git/proof-ledger-v1/attempt/` | Bytes | SHA-256 |
+|---|---:|---|
+| started.json | 8813 | 2b87197910e9c6aad55c6ddd8598d33733c1ffa3246a94e3ced16826fdf73e05 |
+| drafts.json | 542988 | c91ba38ee27bc87abbd3c998160eac4ad8e81eac7aa8541d556515cf63fdeae7 |
+| validation.json | 405016 | f847c17355fb966562864cf4d8f733c3c76ab0d96f6e6f9797da668e5a265c05 |
+| report.json | 3113 | e6ff5e907b7df129dbf14830ce7bd7b3bbffe92e25945830c8cbe7368edc5580 |
